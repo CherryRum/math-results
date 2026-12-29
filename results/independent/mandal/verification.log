@@ -1,0 +1,313 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+proofs/AnalyticNumberTheory/SieveMethods/BrunTitchmarshFiniteRanges.lean:30:24: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+proofs/AnalyticNumberTheory/SieveMethods/BrunTitchmarshFiniteRanges.lean:30:24: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+proofs/AnalyticNumberTheory/SieveMethods/BrunTitchmarshFiniteRanges.lean:57:22: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+proofs/AnalyticNumberTheory/SieveMethods/BrunTitchmarshFiniteRanges.lean:57:26: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+proofs/AnalyticNumberTheory/SieveMethods/BrunTitchmarshFiniteRanges.lean:57:26: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Built AnalyticNumberTheory.SieveMethods.BrunTitchmarshFiniteRanges
+proofs/AnalyticNumberTheory/AnalyticTools/Summation/Abel.lean:1021:57: warning: Variable name `hC` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hC
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Built AnalyticNumberTheory.AnalyticTools.Summation.Abel
+Built AnalyticNumberTheory.AnalyticTools.Summation.EulerMaclaurin
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+Built AnalyticNumberTheory.DirichletLFunctions.Characters
+Built AnalyticNumberTheory.DirichletLFunctions.GaussSums
+Built AnalyticNumberTheory.DirichletSeries.Convergence
+proofs/AnalyticNumberTheory/SieveMethods/SelbergProgressionTranslations.lean:20:31: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+proofs/AnalyticNumberTheory/SieveMethods/SelbergProgressionTranslations.lean:54:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+proofs/AnalyticNumberTheory/SieveMethods/SelbergProgressionTranslations.lean:55:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+Built AnalyticNumberTheory.SieveMethods.SelbergProgressionTranslations
+proofs/AnalyticNumberTheory/DirichletSeries/EulerLogMoment.lean:38:12: warning: This simp argument is unused:
+  op_smul_eq_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [add_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/AnalyticNumberTheory/DirichletSeries/EulerLogMoment.lean:58:101: warning: This simp argument is unused:
+  op_smul_eq_smul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [F, hm hc, Real.log_mul (by exact_mod_cast hm' : (m : ℝ) ≠ 0) (by exact_mod_cast hn' : (n : ℝ) ≠ 0),
+    smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Built AnalyticNumberTheory.DirichletSeries.EulerLogMoment
+Built AnalyticNumberTheory.DirichletSeries.Operations
+Built AnalyticNumberTheory.DirichletSeries.EulerProductConvergence
+Built AnalyticNumberTheory.AnalyticTools.HarmonicRemainder
+Built AnalyticNumberTheory.AnalyticTools.SeparatedLaplaceSums
+proofs/AnalyticNumberTheory/AnalyticTools/WeightedHilbertMatrix.lean:32:0: warning: automatically included section variable(s) unused in theorem `AnalyticNumberTheory.AnalyticTools.weightedHilbertMatrix_isHermitian`:
+  [Fintype ι]
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+proofs/AnalyticNumberTheory/AnalyticTools/WeightedHilbertMatrix.lean:35:4: warning: This simp argument is unused:
+  map_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [conjTranspose_apply, weightedHilbertMatrix, star_mul', Complex.star_def, conj_I, conj_ofReal]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/AnalyticNumberTheory/AnalyticTools/WeightedHilbertMatrix.lean:38:8: warning: automatically included section variable(s) unused in theorem `_private.AnalyticNumberTheory.AnalyticTools.WeightedHilbertMatrix.0.AnalyticNumberTheory.AnalyticTools.splitDoublePole`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+proofs/AnalyticNumberTheory/AnalyticTools/WeightedHilbertMatrix.lean:84:0: warning: automatically included section variable(s) unused in theorem `AnalyticNumberTheory.AnalyticTools.hermitian_commutator_eigenvector`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Built AnalyticNumberTheory.AnalyticTools.WeightedHilbertMatrix
+Built AnalyticNumberTheory.PrimeDistribution.Chebyshev
+Built AnalyticNumberTheory.DirichletSeries.Perron
+Built AnalyticNumberTheory.AnalyticTools.SeparatedInversePowerSums
+Built AnalyticNumberTheory.DivisorProblems.DirichletHyperbola
+Built AnalyticNumberTheory.DirichletSeries.PerronRectangle
+Built AnalyticNumberTheory.AnalyticTools.HilbertKernelEstimates
+Built AnalyticNumberTheory.SieveMethods.CombinatorialSieve
+Built AnalyticNumberTheory.DirichletSeries.DivisorConvolutionMeans
+proofs/AnalyticNumberTheory/AnalyticTools/HilbertMixedForm.lean:48:42: warning: This simp argument is unused:
+  inv_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [div_eq_mul_inv, one_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/AnalyticNumberTheory/AnalyticTools/HilbertMixedForm.lean:49:43: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+proofs/AnalyticNumberTheory/AnalyticTools/HilbertMixedForm.lean:49:47: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+proofs/AnalyticNumberTheory/AnalyticTools/HilbertMixedForm.lean:49:47: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+proofs/AnalyticNumberTheory/AnalyticTools/HilbertMixedForm.lean:51:8: warning: automatically included section variable(s) unused in theorem `_private.AnalyticNumberTheory.AnalyticTools.HilbertMixedForm.0.AnalyticNumberTheory.AnalyticTools.real_quadratic_mono`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Built AnalyticNumberTheory.AnalyticTools.HilbertMixedForm
+proofs/AnalyticNumberTheory/AnalyticTools/SharpMixedHilbertKernel.lean:40:4: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+proofs/AnalyticNumberTheory/AnalyticTools/SharpMixedHilbertKernel.lean:40:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+proofs/AnalyticNumberTheory/AnalyticTools/SharpMixedHilbertKernel.lean:181:49: warning: This simp argument is unused:
+  neg_one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [div_eq_mul_inv, one_mul, neg_mul] at hm hmul ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/AnalyticNumberTheory/AnalyticTools/SharpMixedHilbertKernel.lean:191:49: warning: This simp argument is unused:
+  neg_one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [div_eq_mul_inv, one_mul, neg_mul] at hm hmul ⊢
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/AnalyticNumberTheory/AnalyticTools/SharpMixedHilbertKernel.lean:334:23: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+proofs/AnalyticNumberTheory/AnalyticTools/SharpMixedHilbertKernel.lean:334:51: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+proofs/AnalyticNumberTheory/AnalyticTools/SharpMixedHilbertKernel.lean:334:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+proofs/AnalyticNumberTheory/AnalyticTools/SharpMixedHilbertKernel.lean:334:51: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Built AnalyticNumberTheory.AnalyticTools.SharpMixedHilbertKernel
+Built AnalyticNumberTheory.PrimeDistribution.ArithmeticProgressions
+Built AnalyticNumberTheory.SieveMethods.BrunTitchmarshLargeRange
+proofs/AnalyticNumberTheory/AnalyticTools/WeightedHilbertInequality.lean:101:4: warning: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp [he, not_le_of_gt (hδ i)] at this
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+Built AnalyticNumberTheory.AnalyticTools.WeightedHilbertInequality
+Built AnalyticNumberTheory.SieveMethods.SelbergMeanCoefficients
+Built AnalyticNumberTheory.SieveMethods.SelbergEulerValues
+proofs/AnalyticNumberTheory/SieveMethods/LargeSieve.lean:3716:17: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+proofs/AnalyticNumberTheory/SieveMethods/LargeSieve.lean:3716:21: warning: Unused tactic linter: `exact_mod_cast ‹_›` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+proofs/AnalyticNumberTheory/SieveMethods/LargeSieve.lean:3716:21: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Built AnalyticNumberTheory.SieveMethods.LargeSieve
+proofs/AnalyticNumberTheory/SieveMethods/SelbergWeightMeans.lean:41:4: warning: This simp argument is unused:
+  (Nat.prime_of_mem_primeFactors hp).ne_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [sigma_apply, (Nat.prime_of_mem_primeFactors hp).divisors,
+    Ne.symm (Nat.prime_of_mem_primeFactors hp).ne_one, add_comm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Built AnalyticNumberTheory.SieveMethods.SelbergMonotonicity
+Built AnalyticNumberTheory.SieveMethods.SelbergWeightMeans
+proofs/AnalyticNumberTheory/SieveMethods/BrunTitchmarshReduction.lean:20:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+proofs/AnalyticNumberTheory/SieveMethods/WeightedPeriodicHilbert.lean:54:14: warning: This simp argument is unused:
+  norm_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [v, d, norm_zpow, copies_card, M]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/AnalyticNumberTheory/SieveMethods/WeightedPeriodicHilbert.lean:54:33: warning: This simp argument is unused:
+  copies_card
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [v, d, norm_mul, norm_zpow, M]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/AnalyticNumberTheory/SieveMethods/WeightedPeriodicHilbert.lean:79:28: warning: This simp argument is unused:
+  Complex.star_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [map_mul, map_zpow₀, map_neg, map_one, alternate_sign_sub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+proofs/AnalyticNumberTheory/SieveMethods/WeightedPeriodicHilbert.lean:81:80: warning: Unused tactic linter: `push_cast` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Built AnalyticNumberTheory.SieveMethods.WeightedPeriodicHilbert
+Built AnalyticNumberTheory.SieveMethods.BrunTitchmarshReduction
+Built AnalyticNumberTheory.SieveMethods.WeightedLargeSieve
+proofs/AnalyticNumberTheory/SieveMethods/SelbergDenominatorConstant.lean:15:46: warning: Variable name `hp` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hp
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+Built AnalyticNumberTheory.SieveMethods.SelbergDenominatorConstant
+proofs/AnalyticNumberTheory/SieveMethods/BrunTitchmarshWheel.lean:56:28: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+proofs/AnalyticNumberTheory/SieveMethods/BrunTitchmarshWheel.lean:56:28: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Built AnalyticNumberTheory.SieveMethods.BrunTitchmarshWheel
+Built AnalyticNumberTheory.SieveMethods.WeightedFareySieve
+Built AnalyticNumberTheory.SieveMethods.SelbergSharpInterval
+proofs/AnalyticNumberTheory/SieveMethods/BrunTitchmarshFinite.lean:37:101: warning: Unused tactic linter: `change Nat.primesLE 1 = ∅` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+proofs/AnalyticNumberTheory/SieveMethods/BrunTitchmarshFinite.lean:38:103: warning: Unused tactic linter: `change Nat.primesLE 2 = { 2 }` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+proofs/AnalyticNumberTheory/SieveMethods/BrunTitchmarshFinite.lean:39:105: warning: Unused tactic linter: `change Nat.primesLE 3 = { 2, 3 }` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+proofs/AnalyticNumberTheory/SieveMethods/BrunTitchmarshFinite.lean:40:109: warning: Unused tactic linter: `change Nat.primesLE 7 = { 2, 3, 5, 7 }` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+proofs/AnalyticNumberTheory/SieveMethods/BrunTitchmarshFinite.lean:41:116: warning: Unused tactic linter: `change Nat.primesLE 13 = { 2, 3, 5, 7, 11, 13 }` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Built AnalyticNumberTheory.SieveMethods.BrunTitchmarshFinite
+Built AnalyticNumberTheory.SieveMethods.SelbergSmallPrimeComparison
+Built AnalyticNumberTheory.SieveMethods.SelbergWeightedDenominator
+Built AnalyticNumberTheory.SieveMethods.SelbergSixHarmonics
+Built AnalyticNumberTheory.SieveMethods.WeightedRoughSieve
+Built AnalyticNumberTheory.SieveMethods.SelbergDenominatorFinite
+Built AnalyticNumberTheory.SieveMethods.SelbergEffectiveLower
+proofs/AnalyticNumberTheory/SieveMethods/BrunTitchmarshFull.lean:58:2: warning: Unused tactic linter: `change (q : ℝ) * (2 * u / log u) * log u = 2 * y` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Built AnalyticNumberTheory.SieveMethods.BrunTitchmarshFull
+Built APBounds
+Built SquareWeights
+Built PrimeSlices
+'Mandal.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mandal.question6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mandal.conjecture22' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mandal.admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mandal.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mandal.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mandal.excluded_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built MandalResults
+Verified dependency chain of Mandal.classification
+Verified dependency chain of Mandal.obstruction
+Verified dependency chain of Mandal.uniform
+Verified dependency chain of Mandal.conjecture22
+Verified dependency chain of Mandal.question6
+Mandal.uniform true
+Mandal.question6 true
+Mandal.admissible true
+Mandal.conjecture22 true
+Mandal.obstruction true
+Mandal.classification true
+Mandal.excluded_iff true
+AnalyticNumberTheory.SieveMethods.brun_titchmarsh_two true
+Nat.tendsto_card_prime_modEq_mul_log_div_atTop true
+Mandal.perSquare true
+Mandal.sumPrices true
+RiemannHypothesis false
+Lean.ofReduceBool false
+Lean.ofReduceNat false
+riemannHypothesis false
+sorryAx false
+Dependency closure of 7 targets, 75228 declarations
+Axioms [Quot.sound, Classical.choice, propext]
+Empty kernel replay and declaration comparison passed for 75228 entries
+PASS 50 proof modules, 1 replay

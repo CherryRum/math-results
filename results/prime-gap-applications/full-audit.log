@@ -1,0 +1,62 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+e6808d11ad030903b053dc1d0d0d7d02d83e4023153b7f62a03a34d4973dad68  GapConsequences.lean
+d5b3c9b86df5c9727e61cc2807c7adaf9bedcb0b40f0f5d74f982728309e3b73  UnderRH.lean
+0374b0b4c9aa98031b3dbd1e637633714f365b4e7517c3b52504f31b97d4b523  Linked.lean
+464fda64a03e82efaa89716a4c1b485ac6894e633f3dc344849c34b444f3001d  Replay.lean
+Matched catalogue type verbatim: Erdos233.erdos_233.variants.upper_bound_unconditional
+Matched catalogue type verbatim: CramerConjecture.cramer_conjecture.variants.baker_harman_pintz
+Matched catalogue type verbatim: Erdos462.erdos_462
+'GapConsequences.fourthLog_of_indexed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapConsequences.gap_of_small_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapConsequences.gap_above_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapConsequences.bhp_of_fourthLog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapConsequences.composite_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapConsequences.erdos462_of_composites' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapConsequences.UnderRH.erdos233_fourthLog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapConsequences.UnderRH.bhp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapConsequences.UnderRH.erdos462' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos233.erdos_233.variants.upper_bound_unconditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CramerConjecture.gap_above_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CramerConjecture.cramer_conjecture.variants.baker_harman_pintz' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Erdos462.erdos_462' depends on axioms: [propext, Classical.choice, Quot.sound]
+GapConsequences.fourthLog_of_indexed uses upstream RH term: false
+GapConsequences.gap_of_small_moment uses upstream RH term: false
+GapConsequences.gap_above_half uses upstream RH term: false
+GapConsequences.bhp_of_fourthLog uses upstream RH term: false
+GapConsequences.composite_lower uses upstream RH term: false
+GapConsequences.erdos462_of_composites uses upstream RH term: false
+GapConsequences.UnderRH.erdos233_fourthLog uses upstream RH term: false
+GapConsequences.UnderRH.bhp uses upstream RH term: false
+GapConsequences.UnderRH.erdos462 uses upstream RH term: false
+Erdos233.erdos_233.variants.upper_bound_unconditional uses upstream RH term: true
+CramerConjecture.cramer_conjecture.variants.baker_harman_pintz uses upstream RH term: true
+CramerConjecture.gap_above_half uses upstream RH term: true
+Erdos462.erdos_462 uses upstream RH term: true
+GapConsequences.fourthLog_of_indexed true
+GapConsequences.gap_of_small_moment true
+GapConsequences.gap_above_half true
+GapConsequences.bhp_of_fourthLog true
+GapConsequences.composite_lower true
+GapConsequences.erdos462_of_composites true
+GapConsequences.UnderRH.erdos233_fourthLog true
+GapConsequences.UnderRH.bhp true
+GapConsequences.UnderRH.erdos462 true
+Erdos233.erdos_233.variants.upper_bound_unconditional true
+CramerConjecture.cramer_conjecture.variants.baker_harman_pintz true
+CramerConjecture.gap_above_half true
+Erdos462.erdos_462 true
+primeGap true
+Nat.add_two_le_nth_prime true
+LocalLegendre.RunNori.indexed true
+LocalLegendre.RunAkkeshi.vanishing true
+PrimeGaps.realWeil_of_RH true
+riemannHypothesis true
+LocalLegendre.RunNori.applied_cramer true
+LocalLegendre.RunAkkeshi.improvement true
+Lean.ofReduceBool false
+Lean.ofReduceNat false
+sorryAx false
+Dependency closure of 13 targets, 222819 declarations
+Axioms [Quot.sound, Classical.choice, propext]

@@ -1,0 +1,1 @@
+'eighthPowers_of_fourthLog' depends on axioms: [propext, Classical.choice, Quot.sound]

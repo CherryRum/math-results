@@ -1,0 +1,30 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'GapConsequences.fourthLog_of_indexed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapConsequences.gap_of_small_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapConsequences.gap_above_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapConsequences.bhp_of_fourthLog' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapConsequences.composite_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GapConsequences.erdos462_of_composites' depends on axioms: [propext, Classical.choice, Quot.sound]
+GapConsequences.fourthLog_of_indexed uses upstream RH term: false
+GapConsequences.gap_of_small_moment uses upstream RH term: false
+GapConsequences.gap_above_half uses upstream RH term: false
+GapConsequences.bhp_of_fourthLog uses upstream RH term: false
+GapConsequences.composite_lower uses upstream RH term: false
+GapConsequences.erdos462_of_composites uses upstream RH term: false
+GapConsequences.fourthLog_of_indexed true
+GapConsequences.gap_of_small_moment true
+GapConsequences.gap_above_half true
+GapConsequences.bhp_of_fourthLog true
+GapConsequences.composite_lower true
+GapConsequences.erdos462_of_composites true
+primeGap true
+Nat.add_two_le_nth_prime true
+Lean.ofReduceBool false
+Lean.ofReduceNat false
+riemannHypothesis false
+RiemannHypothesis false
+PrimeGaps.realWeil_of_RH false
+sorryAx false
+Dependency closure of 6 targets, 18213 declarations
+Axioms [Quot.sound, Classical.choice, propext]
+Empty kernel replay and declaration comparison passed for 18213 entries

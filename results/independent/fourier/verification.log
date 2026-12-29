@@ -1,0 +1,70 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Built ConjectureLab.Base.PrimeIntervals
+Built ConjectureLab.Base.SquareCounts
+Built ConjectureLab.Brocard.Bandwidth
+Built ConjectureLab.Legendre.Statement
+Built ConjectureLab.Brocard.Statement
+Built ConjectureLab.Brocard.Fourier
+Built ConjectureLab.Brocard.Phase
+Built ConjectureLab.Brocard.Prefix
+Built ConjectureLab.Brocard.Spill
+Built ConjectureLab.Brocard.SpillSharp
+'ConjectureLab.Brocard.Spill.critical' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built Critical
+Built Wide
+'ConjectureLab.Brocard.Spill.signTwin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConjectureLab.Brocard.Spill.attains' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConjectureLab.Brocard.Spill.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built Beyond
+Built TwoGrids
+'ConjectureLab.Brocard.Spill.uniqueSubcritical' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built Unique
+'ConjectureLab.Brocard.Spill.supercriticalRay' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built Ray
+'ConjectureLab.Brocard.Spill.criticalBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConjectureLab.Brocard.Spill.criticalProduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built Quantitative
+'ConjectureLab.Brocard.Spill.witnessRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConjectureLab.Brocard.Spill.necessaryRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built Rate
+'ConjectureLab.Brocard.Spill.sharpWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConjectureLab.Brocard.Spill.costBounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ConjectureLab.Brocard.Spill.sharpLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built SharpRate
+Verified dependency chain of ConjectureLab.Brocard.Spill.full
+Verified dependency chain of ConjectureLab.Brocard.Spill.uniqueSubcritical
+Verified dependency chain of ConjectureLab.Brocard.Spill.necessaryRate
+Verified dependency chain of ConjectureLab.Brocard.Spill.sharpLimit
+Verified dependency chain of ConjectureLab.Brocard.Spill.witnessRate
+Verified dependency chain of ConjectureLab.Brocard.Spill.supercriticalRay
+ConjectureLab.Brocard.Spill.full true
+ConjectureLab.Brocard.Spill.critical true
+ConjectureLab.Brocard.Spill.attains true
+ConjectureLab.Brocard.Spill.signTwin true
+ConjectureLab.Brocard.Spill.uniqueSubcritical true
+ConjectureLab.Brocard.Spill.supercriticalRay true
+ConjectureLab.Brocard.Spill.interpolate true
+ConjectureLab.Brocard.Spill.criticalBound true
+ConjectureLab.Brocard.Spill.criticalProduct true
+ConjectureLab.Brocard.Spill.necessaryRate true
+ConjectureLab.Brocard.Spill.witnessRate true
+ConjectureLab.Brocard.Spill.sharpWitness true
+ConjectureLab.Brocard.Spill.costBounds true
+ConjectureLab.Brocard.Spill.sharpLimit true
+ConjectureLab.Brocard.Bandwidth.obstruction true
+ConjectureLab.Brocard.Spill.optimum true
+ConjectureLab.Brocard.Spill.exterior true
+ConjectureLab.Brocard.Spill.transformWide true
+ConjectureLab.Brocard.Spill.lincomb true
+Lean.ofReduceBool false
+Lean.ofReduceNat false
+RiemannHypothesis false
+riemannHypothesis false
+New.grh false
+New.zeta_zeros_on_line false
+sorryAx false
+Dependency closure of 14 targets, 53584 declarations
+Axioms [Quot.sound, Classical.choice, propext]
+Empty kernel replay and declaration comparison passed for 53584 entries
+PASS 19 proof modules, 1 replay

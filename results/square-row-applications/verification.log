@@ -1,0 +1,97 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+A111252.lean matched squares-v1.1.0 byte-for-byte. Reused its previously compiled object.
+06c861d1e8ddde32d03c7e5a33a8b5aa394e3b01602faaef3d294ab099233ef0  A111252.lean
+5f60b0eafe824b6c39caf084864a4c71b2f4ee99c7203831f343dd9a4519eff6  Applications.lean
+ff49e997f802759c79450a9f4bfd7893e9cb387607ba25b184bb57e3c051051a  PairRows.lean
+835d27ea1b3f3a205ad3d69663dbcf8c0206183e614efde78a1a10286d4b7ba2  Replay.lean
+lean -j2 -s131072 -DwarningAsError=true -o Applications.olean Applications.lean
+Try this:
+  [apply] ring_nf
+
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+'RichLabels.many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RichLabels.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RichLabels.quantitative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nearest.nearest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nearest.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nearest.estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nearest.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nearest.witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nearest.restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nearest.all_primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nearest.upper_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nearest.lower_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nearest.no_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nearest.uniform_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HilliardMonotone.upper_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HilliardMonotone.pi_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HilliardMonotone.triple_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HilliardMonotone.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HilliardMonotone.infinitely_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HilliardMonotone.refutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HilliardMonotone.log_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HalfRows.a069160_asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HalfRows.a069160_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HalfRows.three_intervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HalfRows.four_bisections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RichLabels.same_statement' depends on axioms: [propext]
+Applications.lean compiled, exit status 0
+lean -j2 -s131072 -DwarningAsError=true -o PairRows.olean PairRows.lean
+'PairRows.density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairRows.strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PairRows.weak_brocard' depends on axioms: [propext, Classical.choice, Quot.sound]
+PairRows.lean compiled, exit status 0
+lean -s131072 -j2 --run Replay.lean
+RichLabels.many true
+RichLabels.block true
+RichLabels.quantitative true
+Nearest.nearest true
+Nearest.bound true
+Nearest.estimate true
+Nearest.simultaneous true
+Nearest.witnesses true
+Nearest.restricted true
+Nearest.all_primes true
+Nearest.upper_limit true
+Nearest.lower_limit true
+Nearest.no_limit true
+Nearest.uniform_count true
+HilliardMonotone.upper_endpoint true
+HilliardMonotone.pi_difference true
+HilliardMonotone.triple_bound true
+HilliardMonotone.window true
+HilliardMonotone.infinitely_many true
+HilliardMonotone.refutation true
+HilliardMonotone.log_window true
+HalfRows.a069160_asymptotic true
+HalfRows.a069160_empty true
+HalfRows.three_intervals true
+HalfRows.four_bisections true
+SquareLabels.uniformVacancies true
+PairRows.density true
+PairRows.strong true
+PairRows.weak_brocard true
+RichLabels.same_statement true
+LocalLegendre.Hybrid.abundant_bound true
+LabelCount.bandLimit true
+LocalLegendre.Hybrid.local_bounds true
+RichLabels.supply true
+ConjectureLab.rows_lower_bound true
+LocalLegendre.Hybrid.square_gap_bound true
+Nearest.count_block true
+OMA.solution false
+OMA.S_oeis_a111252.main false
+OMA.S_oeis_a111213.main false
+LocalLegendre.RunAllStarts.longer false
+RiemannZeta.GuthMaynard.guthMaynardLargeValues_native false
+Lean.ofReduceBool false
+Lean.ofReduceNat false
+RiemannHypothesis false
+riemannHypothesis false
+sorryAx false
+Dependency closure of 30 targets, 83061 declarations
+Axioms [Quot.sound, Classical.choice, propext]
+Empty kernel replay and declaration comparison passed for 83061 entries

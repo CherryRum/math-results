@@ -1,0 +1,132 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+'LocalLegendre.RunChita.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunChita.cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunChita.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunChita.agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built RunChitaCut
+'LocalLegendre.RunChita.constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunChita.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunChita.affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunChita.add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunChita.times' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunChita.sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built RunChitaLinear
+'LocalLegendre.RunChita.head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunChita.start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunChita.recursion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunChita.shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built RunChitaMark
+'LocalLegendre.RunChita.remove' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunChita.deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunChita.many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunChita.missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built RunChitaDelete
+'LocalLegendre.RunChita.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunChita.weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunChita.weighted_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunChita.flow' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built RunChitaTwist
+'LocalLegendre.RunChita.telescope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunChita.geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunChita.formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built RunChitaGeometric
+'LocalLegendre.RunChita.length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunChita.abs_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunChita.phase_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunChita.decompose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunChita.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunChita.nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunChita.swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunChita.transform' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built RunChitaParity
+'LocalLegendre.RunChita.rest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunChita.blind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunChita.edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunChita.nil_prob' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunChita.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built RunChitaObserve
+'LocalLegendre.RunChita.distribute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunChita.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunChita.invisible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunChita.barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunChita.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built RunChitaBarrier
+'LocalLegendre.RunChita.count_cons' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunChita.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunChita.largest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunChita.exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built RunChitaLast
+'LocalLegendre.RunChita.local_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunChita.contrast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunChita.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built RunChitaResult
+Verified dependency chain of LocalLegendre.RunChita.many
+Verified dependency chain of LocalLegendre.RunChita.blind
+Verified dependency chain of LocalLegendre.RunChita.transform
+Verified dependency chain of LocalLegendre.RunChita.contrast
+Verified dependency chain of LocalLegendre.RunChita.threshold
+LocalLegendre.RunChita.cut true
+LocalLegendre.RunChita.cons true
+LocalLegendre.RunChita.compare true
+LocalLegendre.RunChita.agree true
+LocalLegendre.RunChita.constant true
+LocalLegendre.RunChita.positive true
+LocalLegendre.RunChita.affine true
+LocalLegendre.RunChita.add true
+LocalLegendre.RunChita.times true
+LocalLegendre.RunChita.sign true
+LocalLegendre.RunChita.head true
+LocalLegendre.RunChita.start true
+LocalLegendre.RunChita.recursion true
+LocalLegendre.RunChita.shrink true
+LocalLegendre.RunChita.remove true
+LocalLegendre.RunChita.deletion true
+LocalLegendre.RunChita.many true
+LocalLegendre.RunChita.missing true
+LocalLegendre.RunChita.factor true
+LocalLegendre.RunChita.weighted true
+LocalLegendre.RunChita.weighted_many true
+LocalLegendre.RunChita.flow true
+LocalLegendre.RunChita.telescope true
+LocalLegendre.RunChita.geometric true
+LocalLegendre.RunChita.formula true
+LocalLegendre.RunChita.length true
+LocalLegendre.RunChita.abs_phase true
+LocalLegendre.RunChita.phase_sum true
+LocalLegendre.RunChita.decompose true
+LocalLegendre.RunChita.unit true
+LocalLegendre.RunChita.nonneg true
+LocalLegendre.RunChita.swap true
+LocalLegendre.RunChita.transform true
+LocalLegendre.RunChita.rest true
+LocalLegendre.RunChita.blind true
+LocalLegendre.RunChita.edge true
+LocalLegendre.RunChita.nil_prob true
+LocalLegendre.RunChita.one true
+LocalLegendre.RunChita.distribute true
+LocalLegendre.RunChita.transfer true
+LocalLegendre.RunChita.invisible true
+LocalLegendre.RunChita.barrier true
+LocalLegendre.RunChita.optimal true
+LocalLegendre.RunChita.count_cons true
+LocalLegendre.RunChita.total true
+LocalLegendre.RunChita.largest true
+LocalLegendre.RunChita.exact true
+LocalLegendre.RunChita.local_data true
+LocalLegendre.RunChita.contrast true
+LocalLegendre.RunChita.threshold true
+Lean.ofReduceNat false
+RiemannHypothesis false
+Lean.ofReduceBool false
+riemannHypothesis false
+New.grh false
+PrimeGaps.realWeil_of_RH false
+PrimeGaps.gapProved false
+LocalLegendre.RunHanda.source false
+LocalLegendre.RunTokoname.disk false
+sorryAx false
+Dependency closure of 50 targets, 9748 declarations
+Axioms [Quot.sound, Classical.choice, propext]
+Empty kernel replay and declaration comparison passed for 9748 entries
+PASS 11 proof modules, 1 replay

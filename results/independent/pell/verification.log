@@ -1,0 +1,37 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Built ConjectureLab.LehmerTotient.Statement
+Built ConjectureLab.LehmerTotient.Structure
+Built ConjectureLab.LehmerTotient.PellHalf
+Built ConjectureLab.LehmerTotient.PellOrder
+Built ConjectureLab.LehmerTotient.PellTotient
+'Audit.Pell.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.Pell.four_or_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.Pell.three_or_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.Pell.negative_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.Pell.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.Pell.example17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.Pell.example99' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.Pell.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built Pell
+Verified dependency chain of Audit.Pell.classification
+Audit.Pell.obstruction true
+Audit.Pell.four_or_three true
+Audit.Pell.three_or_eight true
+Audit.Pell.negative_case true
+Audit.Pell.unique true
+Audit.Pell.example17 true
+Audit.Pell.example99 true
+Audit.Pell.classification true
+ConjectureLab.LehmerTotient.PellCut.half true
+ConjectureLab.LehmerTotient.PellCut.odd_power true
+RiemannHypothesis false
+Lean.ofReduceBool false
+Lean.ofReduceNat false
+riemannHypothesis false
+ConjectureLab.LehmerTotient.PellCut.totient_pell_iff false
+sorryAx false
+Dependency closure of 8 targets, 11546 declarations
+Axioms [Quot.sound, Classical.choice, propext]
+Empty kernel replay and declaration comparison passed for 11546 entries
+PASS 6 proof modules, 1 replay

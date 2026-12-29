@@ -1,0 +1,44 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+'LocalGoldbach.SignedWindowOptimization.threshold_weighted_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalGoldbach.SignedWindowOptimization.threshold_optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalGoldbach.SignedWindowOptimization.upper_cap_window_dual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Built Conjectures.Goldbach.LocalSignedWindowOptimization
+'LocalGoldbach.SignedWindowOptimization.optimal_fourier_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalGoldbach.SignedWindowOptimization.optimal_symmetric_laplace_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'LocalGoldbach.SignedWindowOptimization.optimal_one_sided_laplace_window' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Built Conjectures.Goldbach.LocalFourierLaplaceOptima
+'WindowAudit.cosine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowAudit.symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowAudit.oneSided' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built Windows
+Verified dependency chain of WindowAudit.cosine
+Verified dependency chain of WindowAudit.symmetric
+Verified dependency chain of WindowAudit.oneSided
+WindowAudit.cosine true
+WindowAudit.symmetric true
+WindowAudit.oneSided true
+WindowAudit.greatest_at_threshold true
+LocalGoldbach.SignedWindowOptimization.threshold_optimal true
+LocalGoldbach.SignedWindowOptimization.boxed_window_dual true
+Lean.ofReduceBool false
+Lean.ofReduceNat false
+RiemannHypothesis false
+riemannHypothesis false
+New.grh false
+New.zeta_zeros_on_line false
+sorryAx false
+Dependency closure of 3 targets, 41689 declarations
+Axioms [Quot.sound, Classical.choice, propext]
+Empty kernel replay and declaration comparison passed for 41689 entries
+PASS 3 proof modules, 1 replay

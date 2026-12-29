@@ -1,0 +1,14 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+OMA.solution true
+ConjectureLab.LehmerTotient.prime_of_card_le_fourteen true
+ConjectureLab.LehmerTotient.fifteen_le_card true
+ConjectureLab.LehmerTotient.index_two_check true
+OMA.R_oeis_a339907_R1.H1 true
+Lean.ofReduceBool false
+Lean.ofReduceNat false
+RiemannHypothesis false
+riemannHypothesis false
+sorryAx false
+Dependency closure of 1 targets, 10835 declarations
+Axioms [Quot.sound, Classical.choice, propext]
+Empty kernel replay and declaration comparison passed for 10835 entries

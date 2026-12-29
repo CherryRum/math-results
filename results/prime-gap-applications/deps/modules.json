@@ -1,0 +1,2837 @@
+{
+ "RunTulsiGeometry": [
+  "local",
+  "tools/legendre-certificates/RunTulsiGeometry.lean",
+  "14c8c4a4ae24071bfa26a88535e75f4d115a62542f86681564b97bb5b09bfaf2"
+ ],
+ "RunTulsiBudget": [
+  "local",
+  "tools/legendre-certificates/RunTulsiBudget.lean",
+  "f86d1580402f8fc3e041975294ced7c58378790db892694cf72246bdda6d55b5"
+ ],
+ "RunSoraScale": [
+  "local",
+  "tools/legendre-certificates/RunSoraScale.lean",
+  "a814f3014b421f7394be22fcb98f8b30afdf02d8498677e2fc2093531a1c98ac"
+ ],
+ "RunSoraResolution": [
+  "local",
+  "tools/legendre-certificates/RunSoraResolution.lean",
+  "94f1d0517f64370e04574e7eaf64a953e8d9fa4b4daaec2ab31933b73ce856e3"
+ ],
+ "RunSoraCost": [
+  "local",
+  "tools/legendre-certificates/RunSoraCost.lean",
+  "36d7d923d6894bfa9513a1850d4bbde52338abeba8b0aa6e75903e01f5ee3220"
+ ],
+ "RunSoraBudget": [
+  "local",
+  "tools/legendre-certificates/RunSoraBudget.lean",
+  "87e28c83f988c4288082ddbbf61641746ac28eb1316e1fa4dd20ad9c08ed6495"
+ ],
+ "RunHaruPlateau": [
+  "local",
+  "tools/legendre-certificates/RunHaruPlateau.lean",
+  "3aec57c4b83d57cf0bf2cddb4c3ae5925f390abb210b9c6340a04be2bfe46119"
+ ],
+ "RunHaruCover": [
+  "local",
+  "tools/legendre-certificates/RunHaruCover.lean",
+  "4913d98f6dbdbd6708810bf6f8713d402c6093e557e0225f32aa7067da71a191"
+ ],
+ "RunHaruSum": [
+  "local",
+  "tools/legendre-certificates/RunHaruSum.lean",
+  "6ad9d65b3925a9c7a77226f6c4e50b89e8135cc5cc509835f1aeff2800d068ca"
+ ],
+ "RunHaruGram": [
+  "local",
+  "tools/legendre-certificates/RunHaruGram.lean",
+  "276267ee553f4b8e6953472490798ade1777b6cf03c1e0ba04a9e056e679bf88"
+ ],
+ "RunKazeSmooth": [
+  "local",
+  "tools/legendre-certificates/RunKazeSmooth.lean",
+  "138084724dc8d335440d5ffe7a9a1bbf53c243bb1918d2f438b055ab567eebe3"
+ ],
+ "RunKazeSwap": [
+  "local",
+  "tools/legendre-certificates/RunKazeSwap.lean",
+  "fff7e478d6f63f34c37b0139e1fbcc6175394d99095ddeade56907dbe56dafab"
+ ],
+ "RunKazeEdges": [
+  "local",
+  "tools/legendre-certificates/RunKazeEdges.lean",
+  "44ed1fa72783886d0d91f25e2bb4093e64f1d848727018d6241da8aae49c28a1"
+ ],
+ "RunKazeCompare": [
+  "local",
+  "tools/legendre-certificates/RunKazeCompare.lean",
+  "31d64d1989f14dfb3c3601462fa5a815383897b837a9b022691cccf347ca22e8"
+ ],
+ "RunKazeSharp": [
+  "local",
+  "tools/legendre-certificates/RunKazeSharp.lean",
+  "0a9adecb99d7cc46982b0cf06cc2b65e62692f26eddfd54823f6df3f28cecfcf"
+ ],
+ "RunKazeDyadic": [
+  "local",
+  "tools/legendre-certificates/RunKazeDyadic.lean",
+  "cd72ace6f4123be1179f8ae3254df64d38681bc6a1f86af702c4096b9d5b4f84"
+ ],
+ "RunKazeMany": [
+  "local",
+  "tools/legendre-certificates/RunKazeMany.lean",
+  "c42ef4872fa53b20b936cad5fd612e3482bfb6664561ab8bd8be293615af026f"
+ ],
+ "RunNamiRadius": [
+  "local",
+  "tools/legendre-certificates/RunNamiRadius.lean",
+  "a90d2a51b4213fe6e0b5c8ec83b734912805bc45aac3ede2831def52983c01e5"
+ ],
+ "RunNamiSigns": [
+  "local",
+  "tools/legendre-certificates/RunNamiSigns.lean",
+  "bf9fcd596bfda3dbd977068e035a6e5f1f5608b6cced6583b7c3fdba6915bf55"
+ ],
+ "RunNamiGrid": [
+  "local",
+  "tools/legendre-certificates/RunNamiGrid.lean",
+  "e570562b6c3595555acd25d1f9abb633640cdb4518de06cabc7a4c9b1508357d"
+ ],
+ "RunNamiZone": [
+  "local",
+  "tools/legendre-certificates/RunNamiZone.lean",
+  "a42f6e2ad5db8b7a40b021cd74b7ad63a39a2526a31432be97d64035ecb647d5"
+ ],
+ "RunNamiPhysical": [
+  "local",
+  "tools/legendre-certificates/RunNamiPhysical.lean",
+  "f589bbe03db8c1d3a22a9d137f095964e6d002508bfe12d32c5409499e56f4a7"
+ ],
+ "RunNamiTrace": [
+  "local",
+  "tools/legendre-certificates/RunNamiTrace.lean",
+  "4799051c7de8efb48d9f2c63cc107dd637fcbaffe7e53eccd489881f623bb210"
+ ],
+ "RunNamiLocal": [
+  "local",
+  "tools/legendre-certificates/RunNamiLocal.lean",
+  "16e8dc5cd4d3d7258c5d3e6755980d4feb45e49466f65edf5317981da46bd469"
+ ],
+ "RunNamiDepth": [
+  "local",
+  "tools/legendre-certificates/RunNamiDepth.lean",
+  "afb01fbbb15c2f70e7b2881630c821cc4016cb2868d1e3a47eee50514d24dd8d"
+ ],
+ "RunNamiSharp": [
+  "local",
+  "tools/legendre-certificates/RunNamiSharp.lean",
+  "f2f3fd06b5ba24e8236cd57316e7aac216e5bde27439b899a1cb31d58ddbf2bb"
+ ],
+ "RunNamiHalf": [
+  "local",
+  "tools/legendre-certificates/RunNamiHalf.lean",
+  "f5422975773ca83d3ad4aafafc2fd9bf150da7a35d2c72facbfa3c39ca216ddc"
+ ],
+ "RunNamiIntegers": [
+  "local",
+  "tools/legendre-certificates/RunNamiIntegers.lean",
+  "1d05d074fcaa8afd71539ce04d934b02febdbf2fbf186b985c2d49581e1463c9"
+ ],
+ "RunHodakaEdges": [
+  "local",
+  "tools/legendre-certificates/RunHodakaEdges.lean",
+  "909f39bc6bdfa2cc00fe39afde5ef3c966166fd4d46b6f33dd6a258c0e17fd70"
+ ],
+ "RunHodakaResult": [
+  "local",
+  "tools/legendre-certificates/RunHodakaResult.lean",
+  "619f866aea4ea7dfb45d7a28d3f95f2047007ac5407386e238aca8ad4f385e3e"
+ ],
+ "RunKitadakeGeometric": [
+  "local",
+  "tools/legendre-certificates/RunKitadakeGeometric.lean",
+  "d3258fed8008ed319e4d555357eb62175de89896dff760a90e6fa12046da583a"
+ ],
+ "RunKitadakeResult": [
+  "local",
+  "tools/legendre-certificates/RunKitadakeResult.lean",
+  "ca9109b6ba63d92f8649e39eb3e18b7324e7913487089960a0d7be5c1c7d4a06"
+ ],
+ "RunAinodakeScale": [
+  "local",
+  "tools/legendre-certificates/RunAinodakeScale.lean",
+  "979bcd3999ff6b43c0a6ed49cc259d88b8bccc4384289dd5f133ed6b71e1ee00"
+ ],
+ "RunAinodakeEndpoints": [
+  "local",
+  "tools/legendre-certificates/RunAinodakeEndpoints.lean",
+  "c6a25a54ce6503d5f2b54fa7ce8440a9de34feac842a22208039404d52755a7f"
+ ],
+ "RunAinodakeResult": [
+  "local",
+  "tools/legendre-certificates/RunAinodakeResult.lean",
+  "58d59abc66a852a05719f3f0d4cd90bff2b61695d22471447e81a3002d507b9e"
+ ],
+ "RunShiomidakeWidth": [
+  "local",
+  "tools/legendre-certificates/RunShiomidakeWidth.lean",
+  "0c4e41142b5107fa216563d36fc556845ee677164b49a50c479c62f8383fc99c"
+ ],
+ "RunNamiHigher": [
+  "local",
+  "tools/legendre-certificates/RunNamiHigher.lean",
+  "61660409717a89e6ee3051377fff5d55e1de312b98e92590797c3b2a27a4b3f6"
+ ],
+ "RunNamiPrimes": [
+  "local",
+  "tools/legendre-certificates/RunNamiPrimes.lean",
+  "ffdf0dfaf61e9a7d437d1a795ee97740fd221c69505cf3d522f0bf1020d13aca"
+ ],
+ "RunNamiLength": [
+  "local",
+  "tools/legendre-certificates/RunNamiLength.lean",
+  "299c8f8be16cf36e3e76d4d6b14b5ee06bdb961dc14569de77654c84be9854d0"
+ ],
+ "RunShiomidakeFrame": [
+  "local",
+  "tools/legendre-certificates/RunShiomidakeFrame.lean",
+  "178e65737aae84b01c49c4bb4d5809f9740dc24d5cf2071256609d2d556c0a0d"
+ ],
+ "RunNamiDiscrepancy": [
+  "local",
+  "tools/legendre-certificates/RunNamiDiscrepancy.lean",
+  "13a2f78c73abdcda150f5c6b026827e1edede57e27fb55631997708fc21632c7"
+ ],
+ "RunArakawadakeCover": [
+  "local",
+  "tools/legendre-certificates/RunArakawadakeCover.lean",
+  "fb4eca1d24f84091e0580153b4448f191217a0c446093361698861472c850d42"
+ ],
+ "RunArakawadakeRows": [
+  "local",
+  "tools/legendre-certificates/RunArakawadakeRows.lean",
+  "27633feb42799167eb2e5571f1e5cdf0a47c6aa0443ecb58f8c8c23424bb485f"
+ ],
+ "RunArakawadakeResult": [
+  "local",
+  "tools/legendre-certificates/RunArakawadakeResult.lean",
+  "4186bd97d61d503a458733bfc59a927c86fa4c7b82e3254e49583abbe062dd7e"
+ ],
+ "RunWarusawaPrime": [
+  "local",
+  "tools/legendre-certificates/RunWarusawaPrime.lean",
+  "bae085db972c9950ce8c429e3b417c4aa3cbc87accb15bdfe8048e30529c74ea"
+ ],
+ "RunWarusawaBudget": [
+  "local",
+  "tools/legendre-certificates/RunWarusawaBudget.lean",
+  "2c34c0cefac647ede1d1a725aea3e32cf74dbc2398cca4613002268f6c215b91"
+ ],
+ "RunSenjogatakeCompare": [
+  "local",
+  "tools/legendre-certificates/RunSenjogatakeCompare.lean",
+  "6d805a5b38750f4a96b88b4e8438845f08c0099c119cdd9c5653de4da5e3e3e2"
+ ],
+ "RunSenjogatakeEnergy": [
+  "local",
+  "tools/legendre-certificates/RunSenjogatakeEnergy.lean",
+  "3f843bb7f260f561ebe33365d0299abd02aa31e63c70d5d98800a68fccc176fe"
+ ],
+ "RunSenjogatakeResult": [
+  "local",
+  "tools/legendre-certificates/RunSenjogatakeResult.lean",
+  "d08390b8b74fef0150f89b505aae083b2210db797452cc6f79b9dfdb83946e25"
+ ],
+ "RunShiomidakeResult": [
+  "local",
+  "tools/legendre-certificates/RunShiomidakeResult.lean",
+  "cc2169ce0e83e53685d732d5c4bbd61cad681700a99b2c599a343b2fb7d14db9"
+ ],
+ "RunWarusawaResult": [
+  "local",
+  "tools/legendre-certificates/RunWarusawaResult.lean",
+  "13ad1326394409cf8f61213cf2d346bd0221e10e204dde91c18bf5fa6bd9fb5e"
+ ],
+ "RunHiziridakeEdge": [
+  "local",
+  "tools/legendre-certificates/RunHiziridakeEdge.lean",
+  "7ddcc9dfd0ee9bd1a97858dfc3e10dd48b36de2ca8aed055bffa768955bc67e3"
+ ],
+ "RunHiziridakeSize": [
+  "local",
+  "tools/legendre-certificates/RunHiziridakeSize.lean",
+  "ae1b156a96cbce1256de3b0d0d7436f106ca8e9a435a142175ad8dfbebd00b15"
+ ],
+ "RunHiziridakeResult": [
+  "local",
+  "tools/legendre-certificates/RunHiziridakeResult.lean",
+  "e1dbb02e7d9fdc5c57466dc9aa181152ad863d0db52ea3bbd6c8a24d6f98ec2b"
+ ],
+ "RunHokendakeLog": [
+  "local",
+  "tools/legendre-certificates/RunHokendakeLog.lean",
+  "e2db1362b719f16f3e15c745dc9df3b6f953694ccfc3f488191b288a1cd6a1b0"
+ ],
+ "RunHokendakeBudget": [
+  "local",
+  "tools/legendre-certificates/RunHokendakeBudget.lean",
+  "f7ecc4544f83c7d1ae300c74cd3b4b1c95af0088f27c867378728a3db7072c64"
+ ],
+ "RunHokendakeResult": [
+  "local",
+  "tools/legendre-certificates/RunHokendakeResult.lean",
+  "ebde1fd5ab4fbbee4c159f1dd2728121a195ca8b7bdbd67390fd49dea8cf3ce2"
+ ],
+ "RunYakushidakeColumns": [
+  "local",
+  "tools/legendre-certificates/RunYakushidakeColumns.lean",
+  "fe4dd3913db2b23d5369748b91b4364e6f4dd6b14567fd49b48458b7f4fec697"
+ ],
+ "RunYakushidakeProduct": [
+  "local",
+  "tools/legendre-certificates/RunYakushidakeProduct.lean",
+  "5f0b0d53adcb436a793ae11e45fd85068d909dd8eed1dd8a07f14f90c285ede9"
+ ],
+ "RunYakushidakeNorm": [
+  "local",
+  "tools/legendre-certificates/RunYakushidakeNorm.lean",
+  "8102699b951200c5a65d6ba5d570d20b5655a5254c3e912372c579b3bec678d5"
+ ],
+ "RunYakushidakeResult": [
+  "local",
+  "tools/legendre-certificates/RunYakushidakeResult.lean",
+  "dcab4174b2e6d3c23e56b691f30c508adcca4e768e534373690a74701d2db8a9"
+ ],
+ "RunSaromaHalves": [
+  "local",
+  "tools/legendre-certificates/RunSaromaHalves.lean",
+  "e7e30f3a7b1dc32613439b3acbbd32f4070fde8564eee629b555fdc0dee1408a"
+ ],
+ "RunSaromaParts": [
+  "local",
+  "tools/legendre-certificates/RunSaromaParts.lean",
+  "49e5a39f5676599c04464d7d2f27b9224d13ec1d8d1310a93b6a5f994ff87080"
+ ],
+ "RunSaromaResult": [
+  "local",
+  "tools/legendre-certificates/RunSaromaResult.lean",
+  "55cefb0f7b7341d50abe36762013cc0806286c2762b3ce4b6dda3d47aca8e926"
+ ],
+ "RunMashuChange": [
+  "local",
+  "tools/legendre-certificates/RunMashuChange.lean",
+  "389566565de8640df92dcd41d05f058b2dc06fcee67415d94becbec89417accc"
+ ],
+ "RunMashuDyad": [
+  "local",
+  "tools/legendre-certificates/RunMashuDyad.lean",
+  "d8d1282f9a2265e857d98f4580a5dc753e73a4f4370c3d6472e48f823855a595"
+ ],
+ "RunMashuRange": [
+  "local",
+  "tools/legendre-certificates/RunMashuRange.lean",
+  "aeba6b0c4b9bb91e8d1c01200bef028e8aec7144c1e3fba9d728c3b18f6c6e82"
+ ],
+ "RunMashuResult": [
+  "local",
+  "tools/legendre-certificates/RunMashuResult.lean",
+  "aa91e88d8b81feff82801d75eb591fe921f142c24cae4fc6599bac8274f09f3b"
+ ],
+ "RunAkanCopies": [
+  "local",
+  "tools/legendre-certificates/RunAkanCopies.lean",
+  "1f5b019bc6c529c9ecb0018849eb5682fca1705bea5f6a7dc84325edac099033"
+ ],
+ "RunAkanMove": [
+  "local",
+  "tools/legendre-certificates/RunAkanMove.lean",
+  "3929f011e1d507b2fb720c01fb3b1298ddf8f40fb1703ea0eb7a576e1d1c5b90"
+ ],
+ "RunAkanResult": [
+  "local",
+  "tools/legendre-certificates/RunAkanResult.lean",
+  "fee0712516ca8f84da0f8055ead6016b4d7b0e303200f03df77e35fd641b3cc0"
+ ],
+ "RunKuttaraSpace": [
+  "local",
+  "tools/legendre-certificates/RunKuttaraSpace.lean",
+  "67f1ad3c7f1b0f662f57b53bb8822c07ffc55ac2a842a2fd8d65f73530043534"
+ ],
+ "RunKuttaraReach": [
+  "local",
+  "tools/legendre-certificates/RunKuttaraReach.lean",
+  "55accaecbd95e0e9c657a6d0ce66204854a744582d23907f5e756a3d4a90b3b2"
+ ],
+ "RunKuttaraResult": [
+  "local",
+  "tools/legendre-certificates/RunKuttaraResult.lean",
+  "5893e63a30fe738a37999dd33bd5903cbde82ac2ce0f77e1ef11db465c90c859"
+ ],
+ "RunAbashiriLocal": [
+  "local",
+  "tools/legendre-certificates/RunAbashiriLocal.lean",
+  "c4a82260dd0758e1dad7167851bb0cb7e84f29b0fd4adee736e4147bdd916d32"
+ ],
+ "RunAbashiriError": [
+  "local",
+  "tools/legendre-certificates/RunAbashiriError.lean",
+  "c3686e1bd0fd3193cc51b897c509adf98e2f00b95278f2f4766e0de741e79f51"
+ ],
+ "RunAbashiriResult": [
+  "local",
+  "tools/legendre-certificates/RunAbashiriResult.lean",
+  "9ef6d1c1782b3c1ab830f42ee48974a8a11b8873f1043fedf5bb375fbe83b143"
+ ],
+ "RunKussharoEnergy": [
+  "local",
+  "tools/legendre-certificates/RunKussharoEnergy.lean",
+  "b6765e989d23fc35f4ecea1626e4a576f17dc993c65d7ac338cde128f7938f7c"
+ ],
+ "RunKussharoResult": [
+  "local",
+  "tools/legendre-certificates/RunKussharoResult.lean",
+  "601f2501819b372d511a509c16dccd74aef9c90eb58621c0e0afc1355a92d17e"
+ ],
+ "RunShikotsuPack": [
+  "local",
+  "tools/legendre-certificates/RunShikotsuPack.lean",
+  "f979a7bcea5e90370d4971eccac5c7fdbd97300f5e6a11188ec56c6640dc1414"
+ ],
+ "RunShikotsuAccess": [
+  "local",
+  "tools/legendre-certificates/RunShikotsuAccess.lean",
+  "28167af7917121856ca7ef4397b567528601c46a74d6b396a987fef52a411e4b"
+ ],
+ "RunShikotsuHigh": [
+  "local",
+  "tools/legendre-certificates/RunShikotsuHigh.lean",
+  "8eac737becd528849a6818e5d0619f2c3d56ecf64f099744623f49db36541d92"
+ ],
+ "RunShikotsuLow": [
+  "local",
+  "tools/legendre-certificates/RunShikotsuLow.lean",
+  "ee4cea4da97f75656daf34ac5e7a322f578b5ada4afa189b8aa969d55fa60700"
+ ],
+ "RunShikotsuResult": [
+  "local",
+  "tools/legendre-certificates/RunShikotsuResult.lean",
+  "4cfd854be2bb56ea7e7d27ec69b71dff03b3dc1a631b475842c7f0f671ea3f98"
+ ],
+ "RunToyakoBand": [
+  "local",
+  "tools/legendre-certificates/RunToyakoBand.lean",
+  "7c311e3e720d8d402f4593fbb7118d9849da84e5c293a5c56875488892e351a6"
+ ],
+ "RunToyakoFinal": [
+  "local",
+  "tools/legendre-certificates/RunToyakoFinal.lean",
+  "506bd36a7521aa0477cf88f9918e63a0f12ba55365f3ea5911f2c6a43a516b6c"
+ ],
+ "RunToyakoResult": [
+  "local",
+  "tools/legendre-certificates/RunToyakoResult.lean",
+  "b81a3cb25e2222f9a1e4866a4b6c89e0a8d976ff4e08318aec306156676a15a9"
+ ],
+ "RunOnumakoScale": [
+  "local",
+  "tools/legendre-certificates/RunOnumakoScale.lean",
+  "0a7a3210145f768ebfaff5703b87d9fac0693474f65ebc1c29ca1db4ae903a73"
+ ],
+ "RunOnumakoSelect": [
+  "local",
+  "tools/legendre-certificates/RunOnumakoSelect.lean",
+  "dfd3f7a2c34fcc3135b2b6f01df1c7dc8273950006098d183427ee6ead4593a8"
+ ],
+ "RunOnumakoResult": [
+  "local",
+  "tools/legendre-certificates/RunOnumakoResult.lean",
+  "0fc101e4c8d8eaec298fe6e10d0f614645e6e419f1323d2f7a480e585795e959"
+ ],
+ "RunAsahidakeMesh": [
+  "local",
+  "tools/legendre-certificates/RunAsahidakeMesh.lean",
+  "42b48d6962eafa1707d9e20767666c532b68b6c8e5d9ea6e78316fccd8d29dbb"
+ ],
+ "RunAsahidakeLeaf": [
+  "local",
+  "tools/legendre-certificates/RunAsahidakeLeaf.lean",
+  "f64203e1beb071b420c0d1084096553e67119246cb420bd8245f311096373a04"
+ ],
+ "RunAsahidakeResult": [
+  "local",
+  "tools/legendre-certificates/RunAsahidakeResult.lean",
+  "0f4428032cd06d9c6b496ae11f9bc341a2ede6f745bb16ce65923b40f989ea96"
+ ],
+ "AnalyticNumberTheory.DirichletSeries.EulerProductConvergence": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/DirichletSeries/EulerProductConvergence.lean",
+  "2725dd0068f98351350fd4f985ed555078f14c97e87ce077451a00a85047872a"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.Summation.Abel": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/AnalyticTools/Summation/Abel.lean",
+  "0969f7a1aa6680fd039703d0b73377a21c0e722c56263da397a5eb4c38846d73"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.Summation.EulerMaclaurin": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/AnalyticTools/Summation/EulerMaclaurin.lean",
+  "bf1bdaff614fafc7fe0dac894a0f08b9a1552f753b08298e2c4e1a5591f24f37"
+ ],
+ "AnalyticNumberTheory.DirichletSeries.Operations": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/DirichletSeries/Operations.lean",
+  "f93692ac989ae58171fab8a3a2f67e2ff09812dadaef59e51476978cf41609b3"
+ ],
+ "AnalyticNumberTheory.DivisorProblems.DirichletHyperbola": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/DivisorProblems/DirichletHyperbola.lean",
+  "334a5f122bc370d913afd9cfd235646e840e13ea1a9e0fcbc9e60a45ece223ae"
+ ],
+ "AnalyticNumberTheory.DirichletSeries.DivisorConvolutionMeans": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/DirichletSeries/DivisorConvolutionMeans.lean",
+  "bfafd7b74a5adf053ed64192d321bb9b10ee8c5de595d26a741c6fbfde355753"
+ ],
+ "AnalyticNumberTheory.SieveMethods.SelbergMeanCoefficients": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/SelbergMeanCoefficients.lean",
+  "fe163ef2780b006dab3ddc8c86cc2dd282a9550900512957c9d103517c18a558"
+ ],
+ "AnalyticNumberTheory.DirichletSeries.EulerLogMoment": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/DirichletSeries/EulerLogMoment.lean",
+  "a750c1627960d7ca42bddf6e0000dde4cd0628bf7c0342bd951d496945bca894"
+ ],
+ "AnalyticNumberTheory.SieveMethods.SelbergEulerValues": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/SelbergEulerValues.lean",
+  "702b959b18216dffb1560183b8fd1cd87197fd9d260e4227596f7ce1c1aa7d57"
+ ],
+ "AnalyticNumberTheory.DirichletLFunctions.Characters": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/DirichletLFunctions/Characters.lean",
+  "5c3cb150687af4166c9a9782c1fa41ba73518a7bd9e54b7d70aa45def31c795a"
+ ],
+ "AnalyticNumberTheory.DirichletLFunctions.GaussSums": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/DirichletLFunctions/GaussSums.lean",
+  "31654dd634b04e4ad2841aa2ccdd55a67fde18c02e124486e14b22778b4d2645"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.Chebyshev": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/Chebyshev.lean",
+  "15d5e15270646d017b89d8a6417339cda491c54c872be154552ab8afd6e7c2bd"
+ ],
+ "AnalyticNumberTheory.DirichletSeries.Convergence": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/DirichletSeries/Convergence.lean",
+  "b709771e9d0cc068f9c8708dbb8c048fd8055de9e90850858d6e60e1a2b22458"
+ ],
+ "AnalyticNumberTheory.DirichletSeries.Perron": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/DirichletSeries/Perron.lean",
+  "1bcd9b6f7c7e8be9b123cac393a6376fc285ad5c7ab9e7cfcb4ff538c8fe32de"
+ ],
+ "AnalyticNumberTheory.DirichletSeries.PerronRectangle": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/DirichletSeries/PerronRectangle.lean",
+  "d1893973ea2caaa5a4ba55a073ed8d1553de42b17f71dc28f49abd4a69722dfd"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.ArithmeticProgressions": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/ArithmeticProgressions.lean",
+  "cfba1b4cfbbd932b7e0f1920669ffd5f404802c67a4355141be61efe9ab799c4"
+ ],
+ "AnalyticNumberTheory.SieveMethods.LargeSieve": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/LargeSieve.lean",
+  "15d3a1c0c8806450bcc30428d724a99b6805418dee3ffa45a05792ea47ac34fc"
+ ],
+ "AnalyticNumberTheory.SieveMethods.SelbergWeightMeans": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/SelbergWeightMeans.lean",
+  "6a7c1dc30d874a05229361632d96e2128304799675b109426a1a233f28f91f9e"
+ ],
+ "AnalyticNumberTheory.SieveMethods.PrimePairEulerCoefficients": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/PrimePairEulerCoefficients.lean",
+  "580f5614c8132cb40e63b2d3e9ea62d507800e186ff8ef808fc79e74049c7a9b"
+ ],
+ "AnalyticNumberTheory.SieveMethods.PrimePairDenominatorMean": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/PrimePairDenominatorMean.lean",
+  "3e3c3a964e9a048750b2ce095b8bea3847924b479fe111505ba4de2e0a5e99bb"
+ ],
+ "AnalyticNumberTheory.SieveMethods.PrimePairDenominator": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/PrimePairDenominator.lean",
+  "1fcfc2fbd856bfb76bd1847d88701ebee609da70ca44cafdfe6668fe4aeb5aa9"
+ ],
+ "AnalyticNumberTheory.SieveMethods.LinearSieveFunctions": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/LinearSieveFunctions.lean",
+  "beb76497cac601cfb7df47758158147eaf4ea956e2028cd89ca27bfb9589565b"
+ ],
+ "AnalyticNumberTheory.SieveMethods.DickmanFunction": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/DickmanFunction.lean",
+  "20d60d76a05a74857d927faf62de1a90f7cf6e1f3e25585982681ea6141d037b"
+ ],
+ "AnalyticNumberTheory.SieveMethods.BuchstabFunction": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/BuchstabFunction.lean",
+  "6f8dc968d0358711f90bdd1a378411240d52466f8260a6f024f3604535cc94c1"
+ ],
+ "AnalyticNumberTheory.SieveMethods.BuchstabLaplace": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/BuchstabLaplace.lean",
+  "6d0834f64d329ad8c76af50a10651011d399a5b33fa28b9d5e19dd4c6dd3c8b1"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.ExponentialIntegral": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/AnalyticTools/ExponentialIntegral.lean",
+  "cfbebb42eea2641a7a7c7bafa635afebc2af33ad57fa9cdf4638ef2dc4d596e3"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.ExponentialIntegralReal": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/AnalyticTools/ExponentialIntegralReal.lean",
+  "9e23daeae86e3bb939d0129cc1c12b6e25d2d6ffeec3fc129bdcfdad4ddedfe2"
+ ],
+ "AnalyticNumberTheory.SieveMethods.BuchstabNormalization": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/BuchstabNormalization.lean",
+  "9dfcf7a1a7a50edfe0b26b4e73eb705687ab04efc2e708646d867a289a474876"
+ ],
+ "AnalyticNumberTheory.SieveMethods.LinearSieveMonotonicity": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/LinearSieveMonotonicity.lean",
+  "0c3a4c754b84ddc796d640d6ae8a3bebdc2b08269f2529e71708325f5608c762"
+ ],
+ "AnalyticNumberTheory.SieveMethods.LinearSieveQuadrature": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/LinearSieveQuadrature.lean",
+  "d74cf04f846fee76f060c4d07435ebe8e93c3961d4ed07035aac16da6c9aedae"
+ ],
+ "AnalyticNumberTheory.SieveMethods.LinearSieveTransition": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/LinearSieveTransition.lean",
+  "f1ec2cdfd3cebcc36ae379819c6072a12da582cf569a5cd819aec3c22ff84e20"
+ ],
+ "AnalyticNumberTheory.SieveMethods.LinearSieveIteration": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/LinearSieveIteration.lean",
+  "3d7937cd8f6ce6140d3c6d3523be32f4df8aeb7a1cc9dabc829f87d75af6ca81"
+ ],
+ "AnalyticNumberTheory.SieveMethods.CombinatorialSieve": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/CombinatorialSieve.lean",
+  "123e4ef73761485ff2cf8a3f40f12ddf94b1bcbe344a0f6f97271d19840120a7"
+ ],
+ "AnalyticNumberTheory.SieveMethods.RosserRemainder": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/RosserRemainder.lean",
+  "7db9d625cd9b406f1a2d50dbc25c09823fe3b56ad0930089501a1d4171910f7e"
+ ],
+ "AnalyticNumberTheory.SieveMethods.RosserPrimeSpacing": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/RosserPrimeSpacing.lean",
+  "3315c8a0089788a2137d52a7273a97a54291a5fe25b0f5dc16acd78fb6e58250"
+ ],
+ "AnalyticNumberTheory.SieveMethods.RosserFactorBounds": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/RosserFactorBounds.lean",
+  "643d44ad15bda201a917da011c8142534c7960720febdbd6511d390087a2f6ab"
+ ],
+ "AnalyticNumberTheory.SieveMethods.RosserFundamentalLemma": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/RosserFundamentalLemma.lean",
+  "361ae836eee30d4bc68d10759ff4bd8abe92268bb1f577c422f9cdf9ac04f63c"
+ ],
+ "AnalyticNumberTheory.SieveMethods.RosserSiftedCount": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/RosserSiftedCount.lean",
+  "2a3a05299edde0a168b678fe883bb2e0236d1e69c37c091ab7e320847fb4b923"
+ ],
+ "AnalyticNumberTheory.SieveMethods.LinearSieveArithmetic": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/LinearSieveArithmetic.lean",
+  "cb22b384d77e54db96b18bf5b45186cd11a8018a9a8ffa7dc94f75f0c7c07ce5"
+ ],
+ "AnalyticNumberTheory.SieveMethods.LinearSieveSmallPrimes": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/LinearSieveSmallPrimes.lean",
+  "7efe788bb52b91168ca41eceb2e4cd73a995011ef321b1573f0ff2e139d62917"
+ ],
+ "AnalyticNumberTheory.SieveMethods.LinearSieveContractionRate": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/LinearSieveContractionRate.lean",
+  "9bcb0babc269fd83fa8c2ec72a906f2a180750391e6387f0bba68a1c8166a4ff"
+ ],
+ "AnalyticNumberTheory.SieveMethods.LinearSieveContraction": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/LinearSieveContraction.lean",
+  "ca44292cd56f768ead149b4b44d330970ddb416bc00b07c5cfedd1a4809f35a8"
+ ],
+ "AnalyticNumberTheory.SieveMethods.LinearSievePrimeContraction": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/LinearSievePrimeContraction.lean",
+  "d9af435781f1b17145ffeea62392501c51f373afa544688d8fd603b9c6a7f4bf"
+ ],
+ "AnalyticNumberTheory.SieveMethods.LinearSieveLayers": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/LinearSieveLayers.lean",
+  "ba5c2cad81489d8c05dc558a3d28cce89bcb9f332ed8b71ee1d57efaf39a9ea1"
+ ],
+ "AnalyticNumberTheory.SieveMethods.LinearSieveTerminal": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/LinearSieveTerminal.lean",
+  "b6b79e3d0c4032f3d6a04a74c21b7f48bffaf14bbd4c6f5b0ffc85e2572f368a"
+ ],
+ "AnalyticNumberTheory.SieveMethods.LinearSieveBranches": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/LinearSieveBranches.lean",
+  "99f7882b9af7077cab3a85c9a7617571dafa676c3681e2f041a8e28d92086e1c"
+ ],
+ "AnalyticNumberTheory.SieveMethods.LinearSieveComparison": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/LinearSieveComparison.lean",
+  "ea81226c071b8b56c6a939ff58692b1af7ba8ebb56934bff09fc7a16a16570c7"
+ ],
+ "AnalyticNumberTheory.SieveMethods.LinearSieveLogMass": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/LinearSieveLogMass.lean",
+  "fb7733209304a1a24f043c6d283991686fe2357ea43e2d24e319aa638a4b0bba"
+ ],
+ "AnalyticNumberTheory.SieveMethods.LinearSieveEulerProducts": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/LinearSieveEulerProducts.lean",
+  "ed5c384b24a19f23741fd7e40eccbcd391567cd99929e4122354a8bf6852afcc"
+ ],
+ "AnalyticNumberTheory.SieveMethods.LinearSieveEstimate": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/LinearSieveEstimate.lean",
+  "c5902a14a64b3ff0e8b9ce0663f9514c7c583af6163b8234302e5dee3e35fae4"
+ ],
+ "AnalyticNumberTheory.SieveMethods.LinearSieve": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/LinearSieve.lean",
+  "56bc2e3f46e5634890d02f94655ae71412eb30bc0c6ca63b1c3ef52c4c7e95fd"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.BorelCaratheodory": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/AnalyticTools/ComplexAnalysis/BorelCaratheodory.lean",
+  "f1675c12ecb682002d2f610ca4ae62ee10ba2e3e3a9ffcfd841063b3394f5c20"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.Transforms": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/AnalyticTools/Transforms.lean",
+  "8a4d3eaf8eb02ad874c544074ea85349ef3b8fcdc4e5c1d8702af366adf23bec"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.Gamma.Basic": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/AnalyticTools/Gamma/Basic.lean",
+  "4534a7cc4fa715479221691c5cebac13eb53483dd24993fe644849616f001aa7"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.Gamma.Stirling": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/AnalyticTools/Gamma/Stirling.lean",
+  "613307d2d1d748e52812caf43157589b11be834550f242f376afaa7b67cf7e14"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.EntireFunctions.Order": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/AnalyticTools/EntireFunctions/Order.lean",
+  "27fbe7f70dce47c28ebdcf1c76132d8dfaa17be5ad45175fbb9083fe00538d70"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.FunctionalEquation": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/RiemannZeta/FunctionalEquation.lean",
+  "9625ae4a756418e5c4834cc822b79787bff81a3e4652907ff705f002cac7dc5c"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.PhragmenLindelof": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/AnalyticTools/ComplexAnalysis/PhragmenLindelof.lean",
+  "67691861e774788b512281ec61310c92de67f62bd34523ceb15e79e83d7dc5c0"
+ ],
+ "AnalyticNumberTheory.DirichletSeries.VerticalOrder": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/DirichletSeries/VerticalOrder.lean",
+  "7b6efbdd72168983025bb22ddf0ba1926f466ae806db9b97ea7e339f37b6e242"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.PoleAndBounds": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/RiemannZeta/PoleAndBounds.lean",
+  "4490339684986fe5f9449edb16c7ff86c9dbfa4dffd55dd56e13b03eac4db54c"
+ ],
+ "AnalyticNumberTheory.DirichletSeries.HalfIntegerPerron": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/DirichletSeries/HalfIntegerPerron.lean",
+  "44f75191ce8b487869dd22f1d07cadc27587415b2d3a2009ff8c5db72916d030"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.TwistedPerron": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/TwistedPerron.lean",
+  "1070ff0058c91fe0c18790c5b38f4878ec1da00441566c8f1077ab60547b505c"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.PrimeNumberTheorem": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/PrimeNumberTheorem.lean",
+  "ee8511caba3ccf1e68a2cc7065ee5068228f7fdd0d7f77a75e0325cf60ecc247"
+ ],
+ "AnalyticNumberTheory.DirichletSeries.EulerProduct": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/DirichletSeries/EulerProduct.lean",
+  "35c6b779637e837ae30f9d509ecf4694b490d1dafc0a6621430848ff03236b0c"
+ ],
+ "AnalyticNumberTheory.DirichletLFunctions.CharacterSums": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/DirichletLFunctions/CharacterSums.lean",
+  "f23bfe168a09e8d5e379eebb4a6315aed0f046ca87b4ac40de08eab9ba137302"
+ ],
+ "AnalyticNumberTheory.DirichletLFunctions.FunctionalEquation": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/DirichletLFunctions/FunctionalEquation.lean",
+  "72b6ae87751a35f2d7bff38ef5cd0ab7e9b86fa545e354510d96878ba6e065c6"
+ ],
+ "AnalyticNumberTheory.DirichletLFunctions.ZeroFreeRegion": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/DirichletLFunctions/ZeroFreeRegion.lean",
+  "a4b512a8b56401fb2858960567bfdd65a162b00dda052dc31f6abcee6bbc9373"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.CharacterLogDerivRectangle": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/CharacterLogDerivRectangle.lean",
+  "95fd6aa83bb76d0a3284248115439c8d4a2fffa35754dfedea75d3bfa4bbabfe"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.SiegelWalfiszRegion": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/SiegelWalfiszRegion.lean",
+  "695c82fd1956b227b86f6ae6e5662b87cf7920cdf3182705ef7b853aa57707d6"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.SiegelWalfisz": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/SiegelWalfisz.lean",
+  "b26ee7982050ef047798f5e34d503c679a872640d2a8b69f242e30edc71a89e6"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.BombieriVinogradovSmallConductors": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/BombieriVinogradovSmallConductors.lean",
+  "81cfbcff02f00d74b62b5bf50c9f32253238b8d3d2037f448b9a1a223c834e3b"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.Jensen": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/AnalyticTools/ComplexAnalysis/Jensen.lean",
+  "c3075c1fa3981931bddac451e77df545c62ea2fd55fe2d92f49930cbf14b12e0"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.ShortIntervalsAndLinnik": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/ShortIntervalsAndLinnik.lean",
+  "a9247492a51f3eecbb163bce460c3f5feb48364a31a04b7372f11d8fdf1ebe49"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.BombieriVinogradovReduction": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/BombieriVinogradovReduction.lean",
+  "281c12daff3567a56e621b7ef640a67a3d991e8098c3a99bf8c5ed29af5c90cf"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.BombieriVinogradovBilinear": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/BombieriVinogradovBilinear.lean",
+  "badfe018524f1c88144b0e58ac285e0030c162a5e2ed55620d50670e1c12c20e"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.Summation.DivisorSums": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/AnalyticTools/Summation/DivisorSums.lean",
+  "e541d7efc77e644a1d5dc7c286ac698adb20fc201b17e605ff9ce80a0293e275"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VaughanIdentity": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/ExponentialSums/VaughanIdentity.lean",
+  "49afdcc73e94d6fd50166cc306a238fab2ccc2bfe87d01f910f99b926eea0934"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.BombieriVinogradovTypeI": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/BombieriVinogradovTypeI.lean",
+  "aa2843f4fc8858e03588bfcd02c26ceacbbf832361c18789c442c67ebb1e9500"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.BombieriVinogradovTypeII": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/BombieriVinogradovTypeII.lean",
+  "d265b4e5691ce6db47fd8351bcbb6018c8532f71862b51c84f8b7106e7bc289e"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.BombieriVinogradov": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/BombieriVinogradov.lean",
+  "c07914aea5118d27300053fec4a5c84a5e1327ac562ae7d6dab3fca90ef36ab7"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.BombieriVinogradovMaximal": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/BombieriVinogradovMaximal.lean",
+  "925e38099b944d7db2553386b171ca6a2947d0884ef309f28c109a1f814f8a5c"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.BombieriVinogradovPrimeCounting": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/BombieriVinogradovPrimeCounting.lean",
+  "e84386eeeb2387e443cb04ea998a021fd182b58cbe275703561684b1fd5d69ff"
+ ],
+ "AnalyticNumberTheory.SieveMethods.ShiftedPrimeDensity": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/ShiftedPrimeDensity.lean",
+  "c09792164e583bda8d7a8b2623933990ed0b6c61586b64db67b06d6be183b263"
+ ],
+ "AnalyticNumberTheory.SieveMethods.ShiftedPrimeProgressions": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/ShiftedPrimeProgressions.lean",
+  "9f2283bd895f044427ecc226db5ca86ca728a8d8f71a928f4e4b13329468ff15"
+ ],
+ "AnalyticNumberTheory.SieveMethods.SelbergSieve": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/SelbergSieve.lean",
+  "22286eb5297d84b470b52c43e07a142d150ca9665c4696fd532e5e2a04b5e9b8"
+ ],
+ "AnalyticNumberTheory.SieveMethods.PrimePairSelberg": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/PrimePairSelberg.lean",
+  "c2f396664b1bf7e8c6134684bce2c8718395b3341c07d4b9e7dc956479c9cb72"
+ ],
+ "AnalyticNumberTheory.SieveMethods.PrimePairMainTerm": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/PrimePairMainTerm.lean",
+  "9ac539831c54174fd3be60eeb7b117493b774b4d3fbf36b17e3af2c3bba5922a"
+ ],
+ "AnalyticNumberTheory.SieveMethods.PrimePairUpperBound": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/PrimePairUpperBound.lean",
+  "ed3680a71b1a3994d6dc4bea47b118f3149503560c6e90188ab734be5fdf2268"
+ ],
+ "AnalyticNumberTheory.SieveMethods.PrimePairPartialSums": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/PrimePairPartialSums.lean",
+  "fd886ce59aa57a3ee33499f9c73685266ea07f45bbd98a24e593428665bfc461"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.ProgressionCountingBounds": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/ProgressionCountingBounds.lean",
+  "82459c4b4cbcd1e49d2271bfbdc469e36a98d291492b721ea8f4cc2b2e6f12d9"
+ ],
+ "AnalyticNumberTheory.SieveMethods.SquarefreeDivisorMoments": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/SquarefreeDivisorMoments.lean",
+  "0a4ad031ca6190a678d56045655691333fe2d32e85cc0f8f223444c9f4b65d76"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.WeightedBombieriVinogradov": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/WeightedBombieriVinogradov.lean",
+  "14b1de7a3a3de1691ac38390dea72817dca6d3b887b56a425363f384b978e14d"
+ ],
+ "AnalyticNumberTheory.SieveMethods.PrimePairEight": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/PrimePairEight.lean",
+  "9a30eae0bb5e10d01b3fafe87403ca5417279058df03475075e83f4510354c82"
+ ],
+ "AnalyticNumberTheory.SieveMethods.LinearSieveRateParameters": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/LinearSieveRateParameters.lean",
+  "64fb92f20a333b79116a70c537a4dd047399a65ac2e3d2791fa9d6008e55cc58"
+ ],
+ "AnalyticNumberTheory.SieveMethods.LinearSieveRateCutoff": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/LinearSieveRateCutoff.lean",
+  "24f94ad4b76da07d58707c7dfe3876284e8e425a4beaa1a51d4d82a3342fd241"
+ ],
+ "AnalyticNumberTheory.SieveMethods.LinearSieveQuantitative": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/LinearSieveQuantitative.lean",
+  "bfadb540b3f979ff3eb2d1384b17d86afbc57ca6ec01a69ddb2a48ad8f2037cd"
+ ],
+ "Conjectures.Goldbach.LocalLegendreIntervalSieve": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreIntervalSieve.lean",
+  "b99f2bf2e508f87e1dbc6eb4597b618d465efb2df442a69bb33dc47bd9d0af49"
+ ],
+ "Conjectures.Goldbach.LocalLegendreMatchMeanEuler": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreMatchMeanEuler.lean",
+  "0aefe83fdd8d3052660bca80de30341e8b7d5ca7db5701295bcb84f0edfa9199"
+ ],
+ "Conjectures.Goldbach.LocalLegendreMatchMeanRows": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreMatchMeanRows.lean",
+  "37e0e9b77a672f8c9a82245f8e32bb4f8388f70caed99f349bff5bb4b92fd116"
+ ],
+ "Conjectures.Goldbach.LocalLegendreMatchMeanSplit": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreMatchMeanSplit.lean",
+  "94c5ce8365b083509b3830e026edce26771f306a3388a9bdcbf3aed47f3f636f"
+ ],
+ "Conjectures.Goldbach.LocalLegendreMatchMeanUniform": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreMatchMeanUniform.lean",
+  "9d6d98d304b2befa15afcb5e36d7b568199a531af6323ab9d222fd695bb1878c"
+ ],
+ "Conjectures.Goldbach.LocalLegendreMatchMeanTrack": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreMatchMeanTrack.lean",
+  "4e9bfed61c7ae467ed43aac8c3e40d41b506746863e02e1715dc8b8ae17cc589"
+ ],
+ "Conjectures.Goldbach.LocalLegendreMatchMeanProfile": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreMatchMeanProfile.lean",
+  "71046edb6cdae759ee6c4a1eec8c0df276c1822baf5ab359e74580e40e933ba7"
+ ],
+ "RunSounkyoGrid": [
+  "local",
+  "tools/legendre-certificates/RunSounkyoGrid.lean",
+  "743e4fecc401b774ca8f20d664a7b9032b5c25478515ad8ca278075aceb1678f"
+ ],
+ "RunSounkyoResult": [
+  "local",
+  "tools/legendre-certificates/RunSounkyoResult.lean",
+  "a5e8d59433041bb08abed1dde2e265cad2de01a4efafe0e2ad1aa1aa4eff3806"
+ ],
+ "RunUtonaiSwitch": [
+  "local",
+  "tools/legendre-certificates/RunUtonaiSwitch.lean",
+  "1267610fc8da70365aa12a7deb4ceb2a313f1526121318577ef46e58e0b50d3d"
+ ],
+ "RunUtonaiNatural": [
+  "local",
+  "tools/legendre-certificates/RunUtonaiNatural.lean",
+  "d0ad704afdc03e6e192b2c63b395b480c03e2c2f7b79a355a6cec5c72d7055d4"
+ ],
+ "RunUtonaiResult": [
+  "local",
+  "tools/legendre-certificates/RunUtonaiResult.lean",
+  "6e4e9cf105d766cfde85bca4e69f9280ae5a3ad3f9c4bbd1a4569b5bc8ea1af6"
+ ],
+ "RunFurenkoIntegral": [
+  "local",
+  "tools/legendre-certificates/RunFurenkoIntegral.lean",
+  "4c28d44fecfafba31b1c9c281d641762474dbac666daf51db103919edede12cc"
+ ],
+ "RunFurenkoResult": [
+  "local",
+  "tools/legendre-certificates/RunFurenkoResult.lean",
+  "e36773bddf8c1d866104bbc2e6d852d01399d0b5dbc6d7bf4d3dd2dd13839812"
+ ],
+ "RunTakkobuDomain": [
+  "local",
+  "tools/legendre-certificates/RunTakkobuDomain.lean",
+  "551875d62ac2df8812fd257cef5730a3dfbfa2f4de723e4030d2b5c9c066089f"
+ ],
+ "RunTakkobuSum": [
+  "local",
+  "tools/legendre-certificates/RunTakkobuSum.lean",
+  "5fe42cf80576acce47760790c4befc25fac4b00d7b961f7a547636a25dc56b6f"
+ ],
+ "RunTakkobuResult": [
+  "local",
+  "tools/legendre-certificates/RunTakkobuResult.lean",
+  "1a12650e41982545de94b6d1b28a8db461b86dbbe6c0e79c39aa8c463d4be597"
+ ],
+ "RunTakaozanSlide": [
+  "local",
+  "tools/legendre-certificates/RunTakaozanSlide.lean",
+  "c4fe7f394652457a5be54d8f84299aa6492b27ae93c8deecb6adc5c57b83d111"
+ ],
+ "RunTakaozanLower": [
+  "local",
+  "tools/legendre-certificates/RunTakaozanLower.lean",
+  "6eac1689a78cad0cc808c86accabc0c04510f6d38fe6a380fabc8c611bd28a5b"
+ ],
+ "RunTakaozanUpper": [
+  "local",
+  "tools/legendre-certificates/RunTakaozanUpper.lean",
+  "7b7210baeb97a64690c92bb63e007926f9bf16af43b8709db4ef82ec4b25e551"
+ ],
+ "RunTakaozanResult": [
+  "local",
+  "tools/legendre-certificates/RunTakaozanResult.lean",
+  "0c25f8a4a991a7e180d29ec392a85e9e0c71f24abba9995efa9b985f01800c9e"
+ ],
+ "RunKimuaneppuJoin": [
+  "local",
+  "tools/legendre-certificates/RunKimuaneppuJoin.lean",
+  "cb9b348eb193f731cf71e3f30535e8e976f84ec25bb1178e40468f46f0792661"
+ ],
+ "RunKimuaneppuUpper": [
+  "local",
+  "tools/legendre-certificates/RunKimuaneppuUpper.lean",
+  "71e68e29c274a02b0543b983518663d176be35e06f604044459c00d6c44b7dc9"
+ ],
+ "RunKimuaneppuResult": [
+  "local",
+  "tools/legendre-certificates/RunKimuaneppuResult.lean",
+  "eb92874008cf727cf19ce7b944c6f7ce0c40ad88422f0d48da5fe6182783b151"
+ ],
+ "RunKoshimizuBounds": [
+  "local",
+  "tools/legendre-certificates/RunKoshimizuBounds.lean",
+  "831981987df71f7218021fd79576e0cb8e70e9971bc6aaffaa8faf6c7812c2cf"
+ ],
+ "RunKoshimizuResult": [
+  "local",
+  "tools/legendre-certificates/RunKoshimizuResult.lean",
+  "11b3e72e699603394e33c20f4c2afcff60720f0af0bce8bc7e8dbda4f7a75dcc"
+ ],
+ "RunAkitaKomagatakeSetup": [
+  "local",
+  "tools/legendre-certificates/RunAkitaKomagatakeSetup.lean",
+  "3ca1d1bf4d6345a2d84275961757e1022f7d6522701198295e42dc408cdd3d96"
+ ],
+ "RunAkitaKomagatakeResult": [
+  "local",
+  "tools/legendre-certificates/RunAkitaKomagatakeResult.lean",
+  "8de4996c089c4ebfedfb86e3329030c21b6fbe364c6610c562d1c4c8d3613ba8"
+ ],
+ "RunNishiazumaSelect": [
+  "local",
+  "tools/legendre-certificates/RunNishiazumaSelect.lean",
+  "a4e806c85a3e1e2828a9a332b2fe81c5f2e726858aa9bc1eb094fcb7b0f99b30"
+ ],
+ "RunNishiazumaResult": [
+  "local",
+  "tools/legendre-certificates/RunNishiazumaResult.lean",
+  "e2220905fa811aecc2d2853c7d9372018e3a254b06e91df3eb618b9494894bc3"
+ ],
+ "RunNantaisanMap": [
+  "local",
+  "tools/legendre-certificates/RunNantaisanMap.lean",
+  "c5eb2f318785004f9d629c02488d48fb9bdf21edde92f8cc1440962f0d69c2ff"
+ ],
+ "RunNantaisanResult": [
+  "local",
+  "tools/legendre-certificates/RunNantaisanResult.lean",
+  "88d1fae3ea65849de7ee4f0ba93a99a5db9251872eb480e8f4615b5540961016"
+ ],
+ "RunNikkoshiranePrime": [
+  "local",
+  "tools/legendre-certificates/RunNikkoshiranePrime.lean",
+  "ac578a9f7dd45f44964db5814193d48bdc4d7a10437e9dc1b35f84333c4af282"
+ ],
+ "RunNikkoshiraneLarge": [
+  "local",
+  "tools/legendre-certificates/RunNikkoshiraneLarge.lean",
+  "b617712b6476a1b2d1cc2cfd031aa46f395867df3d2e7df5c3248f54d835ca20"
+ ],
+ "RunNikkoshiraneResult": [
+  "local",
+  "tools/legendre-certificates/RunNikkoshiraneResult.lean",
+  "9b1ae632c04ead63f7ae732ca5319c63a9407fe1f002158f27895d0c5027bcdc"
+ ],
+ "AnalyticNumberTheory.SieveMethods.KuhnWeights": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/KuhnWeights.lean",
+  "7cf9208e70a441e2da20714b08f8afc8179332d62374a638bfd1303f9182711f"
+ ],
+ "AnalyticNumberTheory.SieveMethods.KuhnRemainders": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/KuhnRemainders.lean",
+  "81146dd174e555717939d87757c57f546de9cd72bbc3c94a4a295a3b3f25816c"
+ ],
+ "AnalyticNumberTheory.SieveMethods.KuhnSieve": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/KuhnSieve.lean",
+  "dc265b3163797062bbac8cd500793a18836741ef391451ffaf34c1cceb22673b"
+ ],
+ "AnalyticNumberTheory.SieveMethods.KuhnAlmostPrimes": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/KuhnAlmostPrimes.lean",
+  "e6023f35a1c94d26bc3d4278a9c4a821a16f95b8e6ae1b4929378b13601e35c1"
+ ],
+ "Conjectures.Goldbach.LocalLegendreWeightedInterval": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreWeightedInterval.lean",
+  "883d64f680c964dd1442c6177a288290870ac05a75750e6bcabeab95da4321d6"
+ ],
+ "Conjectures.Goldbach.LocalLegendreConicDirections": [
+  "square",
+  "lean/Conjectures/Goldbach/LocalLegendreConicDirections.lean",
+  "9be0283d603ab519ea40bceb0136490e655982cc92a70d6fce0262ca066838db"
+ ],
+ "Conjectures.Goldbach.LocalLegendreConicBox": [
+  "square",
+  "lean/Conjectures/Goldbach/LocalLegendreConicBox.lean",
+  "09469a2948b4ad4ffc63be1af4e009bd1f2f715cb6dc77500f465ff97f56e017"
+ ],
+ "Conjectures.Goldbach.LocalLegendreConicBoxTest": [
+  "square",
+  "lean/Conjectures/Goldbach/LocalLegendreConicBoxTest.lean",
+  "e59c70b5ec337843ab403d467a815e6b53353a7ca40eb43e3323169d48118f7f"
+ ],
+ "Conjectures.Goldbach.LocalLegendreHyperbolaPrime": [
+  "square",
+  "lean/Conjectures/Goldbach/LocalLegendreHyperbolaPrime.lean",
+  "35e0ff07964a9f37c779cbcab81dd14a62b24a3bbd44a6b1a4bb70393418a266"
+ ],
+ "Conjectures.Goldbach.LocalLegendreHyperbolaScan": [
+  "square",
+  "lean/Conjectures/Goldbach/LocalLegendreHyperbolaScan.lean",
+  "4354710f55623664b13ab5f951620349199d68a29f0564feb1278f49dc1a20ea"
+ ],
+ "Conjectures.Goldbach.LocalLegendreEllipticTriples": [
+  "square",
+  "lean/Conjectures/Goldbach/LocalLegendreEllipticTriples.lean",
+  "ea5877977c4bba895c46ecfc34d4a41df2f4dbbc50845f5998ce10a6101fb98b"
+ ],
+ "Conjectures.Goldbach.LocalLegendreEllipticCertificate": [
+  "square",
+  "lean/Conjectures/Goldbach/LocalLegendreEllipticCertificate.lean",
+  "4b9c72fb04390ba7f6248dcbed161c199727160bcc1878c76c32e85166a15cb5"
+ ],
+ "Conjectures.Goldbach.LocalLegendreQuarticCard": [
+  "square",
+  "lean/Conjectures/Goldbach/LocalLegendreQuarticCard.lean",
+  "c6622d21a8ce857c88153abed364cbe36b77c9e0a38ebbc4f32080d033addba3"
+ ],
+ "Conjectures.Goldbach.LocalLegendreQuarticMoment": [
+  "square",
+  "lean/Conjectures/Goldbach/LocalLegendreQuarticMoment.lean",
+  "b363f4cfd5fdec2d5db9bc3c159a41a50e66e96c9cd20821a5461003b7ebd19f"
+ ],
+ "Conjectures.Goldbach.LocalLegendreQuarticOrders": [
+  "square",
+  "lean/Conjectures/Goldbach/LocalLegendreQuarticOrders.lean",
+  "b31e9899db0529d2d368557270209fcb74b02beff8ad276a409bc0d2a5fef893"
+ ],
+ "Conjectures.Goldbach.LocalLegendrePolynomialTrace": [
+  "square",
+  "lean/Conjectures/Goldbach/LocalLegendrePolynomialTrace.lean",
+  "a9971273c8e897072c6cb5a098107864954707afc50c77a1f5e354f477a60652"
+ ],
+ "Conjectures.Goldbach.LocalLegendreTwoHoles": [
+  "square",
+  "lean/Conjectures/Goldbach/LocalLegendreTwoHoles.lean",
+  "c938555e9afc7d54321d506cacba80ae99c01d4995bfe4e135759fc0ff77692e"
+ ],
+ "Conjectures.Goldbach.LocalLegendreGaussianPowers": [
+  "square",
+  "lean/Conjectures/Goldbach/LocalLegendreGaussianPowers.lean",
+  "ad02e89d490d02226ad00b2f365969f16082d09de1253aab3840ac12e6fa1963"
+ ],
+ "Conjectures.Goldbach.LocalLegendreGaussianPowerMass": [
+  "square",
+  "lean/Conjectures/Goldbach/LocalLegendreGaussianPowerMass.lean",
+  "251aff5455bf405db1fb9d242fa72b90b11d311bab2b396d51653ec1a1041596"
+ ],
+ "Conjectures.Goldbach.LocalLegendreGaussianPowerResidues": [
+  "square",
+  "lean/Conjectures/Goldbach/LocalLegendreGaussianPowerResidues.lean",
+  "7d6dfe12f0b1b885eb1a35d2885d97cfdd54c242fa7648501f320daadac9f981"
+ ],
+ "Conjectures.Goldbach.LocalLegendreGaussianHorizontal": [
+  "square",
+  "lean/Conjectures/Goldbach/LocalLegendreGaussianHorizontal.lean",
+  "01a2bd0ba870da0c55953a6233d68d5c83fdd8b5ea254be8af0625d2aebfa1b0"
+ ],
+ "Conjectures.Goldbach.LocalLegendreGaussianTangent": [
+  "square",
+  "lean/Conjectures/Goldbach/LocalLegendreGaussianTangent.lean",
+  "7bc53347b5ee032e7b4397a36b36c0389ba70cf13da1dcedda4d333d17e2f54b"
+ ],
+ "Conjectures.Goldbach.LocalLegendreJacobiIntervals": [
+  "square",
+  "lean/Conjectures/Goldbach/LocalLegendreJacobiIntervals.lean",
+  "0c7526329e5f0871d36e2eeda5dee32deddcda5135b15ff1b6bbc9cac567003e"
+ ],
+ "Conjectures.Goldbach.LocalLegendreSquarefreeRow": [
+  "square",
+  "lean/Conjectures/Goldbach/LocalLegendreSquarefreeRow.lean",
+  "d5f2ad2b315be8e953d8beee0e65e8e045ed2d543e6a1f71b262289326f001cd"
+ ],
+ "Conjectures.Goldbach.LocalLegendreTraceLaplace": [
+  "square",
+  "lean/Conjectures/Goldbach/LocalLegendreTraceLaplace.lean",
+  "926aa11c55196477817f6fcfeadd444d9d27f7d41635acf99cf5c647e76fb906"
+ ],
+ "Conjectures.Goldbach.LocalLegendreFactorVariance": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreFactorVariance.lean",
+  "06d0157a7158d7d48a0fbd439caa9a19957026d60f705ac2450a1974c84ea24f"
+ ],
+ "Conjectures.Goldbach.LocalLegendreSquareDivisorTail": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreSquareDivisorTail.lean",
+  "ad7e06925a3ea7e1d437ae312b4da1daac38496836f2867e7881c292f379e113"
+ ],
+ "Conjectures.Goldbach.LocalLegendreSquarefreeThree": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreSquarefreeThree.lean",
+  "b06b4e9ebda0834ba34d4e6d463e8747ac4f1481118a3b4a0c00c67b09635994"
+ ],
+ "Conjectures.Goldbach.LocalLegendreFactorTracks": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreFactorTracks.lean",
+  "1bba9380e38dd4be0e19181486d67277db12adf696a4fa914584a10983aa9f55"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRotatedFactors": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreRotatedFactors.lean",
+  "00ee5bd65efa1f6fb9233e81eb5a28e522fa632ec2a97e30e12c230f8fe6794d"
+ ],
+ "Conjectures.Goldbach.LocalLegendreCofactorWeights": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreCofactorWeights.lean",
+  "41fa2b20c5ca684ef579b81f97c95b599f9be52301b9f02662461e66b8d7997a"
+ ],
+ "Conjectures.Goldbach.LocalLegendreDiagonalLoss": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreDiagonalLoss.lean",
+  "00d2465c36a4c04ecc798f77dc94d84144b2fb171bb32f03b005301d2486cad4"
+ ],
+ "Conjectures.Goldbach.LocalLegendreDiagonalEscape": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreDiagonalEscape.lean",
+  "0e0f05572716f4a682af3d76f2278884f14bc5226179f20b6289d832d7533de6"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRationalEscape": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreRationalEscape.lean",
+  "efe1bda6fe4083fe06ef68be32b7a14318c618402bef55415c5132e4e2ac102e"
+ ],
+ "Conjectures.Goldbach.LocalLegendreSeparatedTrace": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreSeparatedTrace.lean",
+  "364a9884c7a92dd8e337395092011baff98291fb27a479bd3efcd2e3d2c62325"
+ ],
+ "Conjectures.Goldbach.LocalLegendreTraceInterpolation": [
+  "square",
+  "lean/Conjectures/Goldbach/LocalLegendreTraceInterpolation.lean",
+  "4d02f1058dd2501fb77d75573ddaa4b56200b9c091a2ddc05a11782f29523f59"
+ ],
+ "Conjectures.Goldbach.LocalLegendreJacobiTrace": [
+  "square",
+  "lean/Conjectures/Goldbach/LocalLegendreJacobiTrace.lean",
+  "f3741a20d8ee81d022c41cd85800920864a01cf96ebffb3d79408cbaf83ca67e"
+ ],
+ "Conjectures.Goldbach.LocalLegendreEllipticPeriod": [
+  "square",
+  "lean/Conjectures/Goldbach/LocalLegendreEllipticPeriod.lean",
+  "5ceba2811018284daf93e31406628bc8b86535f4c63d2947f1e17bc64fb1af36"
+ ],
+ "Conjectures.Goldbach.LocalLegendreEllipticBinary": [
+  "square",
+  "lean/Conjectures/Goldbach/LocalLegendreEllipticBinary.lean",
+  "3865b9b9234cd373d20b07f16a160a86256ad6a4a2907c1ebcc282c40357d521"
+ ],
+ "Conjectures.Goldbach.LocalLegendreEllipticProjective": [
+  "square",
+  "lean/Conjectures/Goldbach/LocalLegendreEllipticProjective.lean",
+  "506cd88dab55ff3807a5c4ab5751a80ca4ee3e7905d649b04bee1eb0a94f32da"
+ ],
+ "Conjectures.Goldbach.LocalLegendreQuarticCertificate": [
+  "square",
+  "lean/Conjectures/Goldbach/LocalLegendreQuarticCertificate.lean",
+  "361a8b17d2b12b22b5c4713c20bd35f7a60f81f95558e083354ffa8ab51f2f87"
+ ],
+ "Conjectures.Goldbach.LocalLegendreAdjacentWitness": [
+  "square",
+  "lean/Conjectures/Goldbach/LocalLegendreAdjacentWitness.lean",
+  "fb62ca0e23fd672a0042856b2d47eb20d6cd268be082233ad6e1d11495f77ac9"
+ ],
+ "Conjectures.Goldbach.LocalLegendreCertificates": [
+  "square",
+  "lean/Conjectures/Goldbach/LocalLegendreCertificates.lean",
+  "8d4d6cf39dbabb627c5d3e4d8add557d8b6e809eebe04bd9093db17c683702fb"
+ ],
+ "Conjectures.Goldbach.LocalGoldbachTranslateCover": [
+  "square",
+  "lean/Conjectures/Goldbach/LocalGoldbachTranslateCover.lean",
+  "e28f2ff4693fade6268920a4b47d57b1f1e02fc0a5c0cf422a085dafd740175e"
+ ],
+ "Conjectures.Goldbach.LocalLegendreAdjacentExample": [
+  "square",
+  "lean/Conjectures/Goldbach/LocalLegendreAdjacentExample.lean",
+  "aa2916903c0a978ce72192085725ade596abc7761d5c7c4af3c21df1153bd48d"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRowDecoder": [
+  "square",
+  "lean/Conjectures/Goldbach/LocalLegendreRowDecoder.lean",
+  "32e41b48d424e0609a9e700744414aef4797623da565575f0972fb642737988b"
+ ],
+ "Conjectures.Goldbach.LocalLegendreReverseMoments": [
+  "square",
+  "lean/Conjectures/Goldbach/LocalLegendreReverseMoments.lean",
+  "7b685d9d250fa653767351048739fd4590ca600aba61c6a3e1a4d96edfe0a6f1"
+ ],
+ "Conjectures.Goldbach.LocalLegendreDivisorReadout": [
+  "square",
+  "lean/Conjectures/Goldbach/LocalLegendreDivisorReadout.lean",
+  "6bcff09c7542c5eb63ebb85db2955fa3d8e2d963dd9acab1fd5b94d0d5e3c89e"
+ ],
+ "Conjectures.Goldbach.LocalLegendreFermatWindow": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreFermatWindow.lean",
+  "b5c7edc499d9a38c68f01a6ab2ae14356f5b0cf7c7dd4831d90754964c0be727"
+ ],
+ "Conjectures.Goldbach.LocalLegendreFermatPairs": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreFermatPairs.lean",
+  "50ecb349d2df7c9bd3bf32944b6df34dcd4dcfa3603198d9d8dd6c84caca979f"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRowLCM": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreRowLCM.lean",
+  "5013a4f6b8485db1d66ca99b9ec550744aabfa77a06a9372bd51f386ae682372"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRowAnchors": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreRowAnchors.lean",
+  "4b41d8f894d0ea3d837bcca459506f7a92fcd50338ebdf710322cd810df66a93"
+ ],
+ "Conjectures.Goldbach.LocalLegendreAnchorSurplus": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreAnchorSurplus.lean",
+  "343201698b44d5801114407c3635d6dc1c3807be28741f02fa97e40ff627454e"
+ ],
+ "Conjectures.Goldbach.LocalLegendreAnchorCorrection": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreAnchorCorrection.lean",
+  "1189775dc7239a4486b1abe788c538ed42adf844f17f9ee4d6e15dfc9ab6ec4b"
+ ],
+ "Conjectures.Goldbach.LocalLegendreScaledWindow": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreScaledWindow.lean",
+  "5899e8f062abdd97b5726088b509f899646cdb6e4a68d9160cd3a1e6bad97343"
+ ],
+ "Conjectures.Goldbach.LocalLegendreScaledMean": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreScaledMean.lean",
+  "666457ae047e958e1f9f077f383b8a5c246ee0d51b6d480970dfdac1ac88f64b"
+ ],
+ "Conjectures.Goldbach.DyadicCellShortPrimeFloor": [
+  "ga",
+  "lean/Conjectures/Goldbach/DyadicCellShortPrimeFloor.lean",
+  "b1d5cfee4fb5f70fa6d86cf15b1a5d92fb5cfcb4a4f89e025916f42504918c16"
+ ],
+ "Conjectures.Goldbach.LocalLegendreZeroDensity": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreZeroDensity.lean",
+  "f4f31ad13abe91edd69874404a844065e4b2feffbd87364457d90a376e172910"
+ ],
+ "Conjectures.Goldbach.LocalSquareGapGeometry": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalSquareGapGeometry.lean",
+  "f568129672abb2c9f3fbddc7cab7a48dda6a2a9997b13a9cc00827d9587c5bdc"
+ ],
+ "Conjectures.Goldbach.LocalSquareRichIntervals": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalSquareRichIntervals.lean",
+  "6f5b2e40fa63beb2ba77f117c84605a21f855ab392795782183db9f68183a251"
+ ],
+ "Conjectures.Goldbach.LocalLegendreSmoothedWindow": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreSmoothedWindow.lean",
+  "e8a6ef8cfa90004414c511e19bedbcaf3c4b625f141d481afab40131d9ce6a30"
+ ],
+ "Conjectures.Goldbach.LocalSquareClosePairs": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalSquareClosePairs.lean",
+  "b9b43d998974e74590d15e5133098fdabef687138a54573ff3bedf9bca8390c7"
+ ],
+ "Conjectures.Goldbach.MertensAbelBridge": [
+  "ga",
+  "lean/Conjectures/Goldbach/MertensAbelBridge.lean",
+  "465286dcd0cb1ecfaa5144d76390fb16ef89af0aca8eced64059cc37a19e7100"
+ ],
+ "Conjectures.Goldbach.EstermannAlmostAllPolylog": [
+  "ga",
+  "lean/Conjectures/Goldbach/EstermannAlmostAllPolylog.lean",
+  "75f5a5116112cba5344220d099f497e66618df419ead6ba0b26f6369e2fe9a22"
+ ],
+ "Conjectures.Cuts.Taskba08eb3c3998330911d98843": [
+  "ga",
+  "lean/Conjectures/Cuts/Taskba08eb3c3998330911d98843.lean",
+  "93e7d48b38a3e8b847a3d885bea7f2773bee5b02f05396d79076bb383e963657"
+ ],
+ "Conjectures.Goldbach.ReflectedMajorSharpFloor": [
+  "ga",
+  "lean/Conjectures/Goldbach/ReflectedMajorSharpFloor.lean",
+  "12758f1619ff9dbb3500ce79f38f65ff908e9d02f3cc3654c1c29e5f641d6576"
+ ],
+ "Conjectures.Goldbach.ReflectedShiftedPairMoment": [
+  "ga",
+  "lean/Conjectures/Goldbach/ReflectedShiftedPairMoment.lean",
+  "546ded4a3cf43e17e667ff33f7fcbf779678ecab8914e143ac00e80ca181644f"
+ ],
+ "Conjectures.Goldbach.ReflectedContinuousDistribution": [
+  "ga",
+  "lean/Conjectures/Goldbach/ReflectedContinuousDistribution.lean",
+  "89f3867e962973cb4d7e0ef1361234d41dd7962044b6ccffb15f83ea6e8b8a86"
+ ],
+ "Conjectures.Goldbach.ReflectedLowerTailDensity": [
+  "ga",
+  "lean/Conjectures/Goldbach/ReflectedLowerTailDensity.lean",
+  "68ed463427c5be4595fdf74e304447f907420821f21be40a6e01d73799db20a5"
+ ],
+ "Conjectures.Cuts.Task6a8e353356cd9be8910d6a57": [
+  "ga",
+  "lean/Conjectures/Cuts/Task6a8e353356cd9be8910d6a57.lean",
+  "7cc7b07b2af1ff7b02bffa1358e5c1ec18fc5e57d8a9246d1d9052a663c4ef32"
+ ],
+ "Conjectures.Goldbach.RhSchoenfeldPsi": [
+  "ga",
+  "lean/Conjectures/Goldbach/RhSchoenfeldPsi.lean",
+  "38c15e15136891a5b176ff2c76542d646740b7487c552f0c2000cdd0693641db"
+ ],
+ "Conjectures.Goldbach.ZetaTruncatedExplicitPsi": [
+  "ga",
+  "lean/Conjectures/Goldbach/ZetaTruncatedExplicitPsi.lean",
+  "392d822c5f1f4d82a0abd5272741f54cc026f085d5f8fa790965b1f09cb0d022"
+ ],
+ "Conjectures.Goldbach.ZetaZeroCountExplicit": [
+  "ga",
+  "lean/Conjectures/Goldbach/ZetaZeroCountExplicit.lean",
+  "92cd59f0b55d90d23acb43fad23b56bc5d42a941a76b54dfe5ab0a892de4a81f"
+ ],
+ "Conjectures.Cuts.Task636e1b9182c92dbd48d71a41": [
+  "ga",
+  "lean/Conjectures/Cuts/Task636e1b9182c92dbd48d71a41.lean",
+  "8100e094aa47a0018d8e48e503e6e2c47229adcf68f0a673d7a700e30dbffe1c"
+ ],
+ "Conjectures.Goldbach.LocalSquarePositiveFraction": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalSquarePositiveFraction.lean",
+  "a3750de25badf16a5ab268cdc5aa3b64529fac8d2540c784b2f200a9f8e4a827"
+ ],
+ "Conjectures.Goldbach.LocalLegendreMovingBlocks": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreMovingBlocks.lean",
+  "55d3bcd5937c50d2175398bf60db0a105c486930cb1dda7e2513be089e168bba"
+ ],
+ "Conjectures.Goldbach.LocalLegendreScaledCap": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreScaledCap.lean",
+  "a2340f8ae09fb81e7f38540b827d927e153fa3ee9d9159972b436adec58ee633"
+ ],
+ "Conjectures.Goldbach.LocalLegendreFermatCriterion": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreFermatCriterion.lean",
+  "735fb75bfef1876a8f73250bebf072348eca19c1faeb5c3a5e10570dc0824bb6"
+ ],
+ "Conjectures.Goldbach.LocalLegendreFermatResidueWheel": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreFermatResidueWheel.lean",
+  "b6032dd54fb5758c45dc76aa4e8174d52039641728cffaa40072d4d60145b6a1"
+ ],
+ "Conjectures.Goldbach.LocalLegendreCofactorCount": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreCofactorCount.lean",
+  "3c7a30e47d9108c71ec1a1984b09b7637a67b9d37130490504d3c517cdc1d76e"
+ ],
+ "Conjectures.Goldbach.LocalLegendreFixedWheelLimit": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreFixedWheelLimit.lean",
+  "d45ec1959cd0b43a2cedc60487913bab98061ba4dea5ae4c8beec8908aa4cffe"
+ ],
+ "Conjectures.Goldbach.LocalLegendreFermatAdaptive": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreFermatAdaptive.lean",
+  "d91960d5fc987a3da45f2242981106c2492677f21e9fc4a444111f9c3bb241f3"
+ ],
+ "Conjectures.Goldbach.LocalLegendreFermatExactFallback": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreFermatExactFallback.lean",
+  "d7ae4d93be74c0461ff6c6ca925c7bc0eba6d912eedb5772142e035e7c718bb6"
+ ],
+ "Conjectures.Goldbach.LocalLegendreFermatExtraColumns": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreFermatExtraColumns.lean",
+  "2131112df8da7b6241f6d0b6d81f1e589789b8a44bd12ba4623e55688ef7562a"
+ ],
+ "Conjectures.Goldbach.LocalLegendreFermatColumnDecoder": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreFermatColumnDecoder.lean",
+  "ef24496d7c53776173854efa0db7cde6d69af4bbfea2341353d70287baeac770"
+ ],
+ "Conjectures.Goldbach.LocalLegendreFermatColumnPacking": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreFermatColumnPacking.lean",
+  "39083cae2c43577d1586b4bdf7cbbc8209e9b6b0a402f7f939e32ec81e701889"
+ ],
+ "Conjectures.Goldbach.LocalLegendreFermatShortBlocks": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreFermatShortBlocks.lean",
+  "9e41d0046ae90b3d0083bbf1b37f454f8c4d8b953e9357668398e31e863a2e1e"
+ ],
+ "Conjectures.Goldbach.LocalLegendreFermatLargeBlock": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreFermatLargeBlock.lean",
+  "fc9ffc2779cad688ca697e56ff20ab53b7c346d244a40943437eb5741d559501"
+ ],
+ "Conjectures.Goldbach.LocalLegendreFermatColumnScale": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreFermatColumnScale.lean",
+  "01244c6522f12d2da44f7aca7642fba3ab72875523d3cf5400bf2007485cc453"
+ ],
+ "Conjectures.Goldbach.LocalLegendreFactorCensus": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreFactorCensus.lean",
+  "2acdd7505c58386dbf18b459132e5552097764eb8e52fba9f122470c02f2db50"
+ ],
+ "Conjectures.Goldbach.LocalLegendreBlockTrace": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreBlockTrace.lean",
+  "7c93ba4d9d2dd42d2c8f1da8d0aa502cdb3a05bdde54bec3bd47dd0ea60fc1e1"
+ ],
+ "AnalyticNumberTheory.SieveMethods.SelbergProgressionTranslations": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/SelbergProgressionTranslations.lean",
+  "118b6c48cf9308be56708118ecafade2615993ce5c815afd6f003a5967e43b6a"
+ ],
+ "AnalyticNumberTheory.SieveMethods.SelbergMonotonicity": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/SelbergMonotonicity.lean",
+  "51ef3e425d3440b1fc2761acb4bb1af1cd3ffdea23698189e67ced1b483386d9"
+ ],
+ "AnalyticNumberTheory.SieveMethods.BrunTitchmarshReduction": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/BrunTitchmarshReduction.lean",
+  "dc2e997355f8d761f9cccea2e2029d52fce7af6a91d006010f4bd78f6adc79d9"
+ ],
+ "AnalyticNumberTheory.SieveMethods.BrunTitchmarshWheel": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/BrunTitchmarshWheel.lean",
+  "86322e04c389ebe955f089ac2658f6f257dc725fa0968982babf98ee0ad8c5be"
+ ],
+ "AnalyticNumberTheory.SieveMethods.BrunTitchmarshFiniteRanges": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/BrunTitchmarshFiniteRanges.lean",
+  "91ee4303d40997ddad2006e651e62621d4255cd369530e09d3772236c19fd7f8"
+ ],
+ "AnalyticNumberTheory.SieveMethods.BrunTitchmarshFinite": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/BrunTitchmarshFinite.lean",
+  "89643c4d7cce24e426157471f9250d98a7b49841544f7976ef2a175a4a66a0d8"
+ ],
+ "AnalyticNumberTheory.SieveMethods.BrunTitchmarshLargeRange": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/BrunTitchmarshLargeRange.lean",
+  "8230182f38a4a5312a337e56845f6ddd55481d64fce8d713e776d49f77286d9f"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.SeparatedLaplaceSums": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/AnalyticTools/SeparatedLaplaceSums.lean",
+  "4b6e96043125a2204d31c10eff247285c02269c96264b3833273e8bb02449fdd"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.SeparatedInversePowerSums": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/AnalyticTools/SeparatedInversePowerSums.lean",
+  "6d099d2bc7aa4c8e273a40d322cfe0717adb3ecc38f47c149f5b287afc27c4e9"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.HilbertKernelEstimates": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/AnalyticTools/HilbertKernelEstimates.lean",
+  "a5262f49d8161c5245810c76ec9bcb3979d38aef6b78cd5c359e0ba8e222e210"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.SharpMixedHilbertKernel": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/AnalyticTools/SharpMixedHilbertKernel.lean",
+  "3d2003fb9334eccb1a485ccda81562febb11d87a839dfee96eb8580385064a62"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.WeightedHilbertMatrix": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/AnalyticTools/WeightedHilbertMatrix.lean",
+  "cc1f103fd63d4e246ed33a96f814a2056831e510860623c1552e421e0053f148"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.HilbertMixedForm": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/AnalyticTools/HilbertMixedForm.lean",
+  "c0d008f71d73b7fdbb2de989ccbbe695af9140d70cec324629e765683179b098"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.WeightedHilbertInequality": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/AnalyticTools/WeightedHilbertInequality.lean",
+  "0a0163533aa61b0a65ae417edfb548913e3f8338866100aaca0fe5e391ad865b"
+ ],
+ "AnalyticNumberTheory.SieveMethods.WeightedPeriodicHilbert": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/WeightedPeriodicHilbert.lean",
+  "c43a55373e9f82b063887a49038bccb9aebe90d6d65fa711d4d5edc61be313ca"
+ ],
+ "AnalyticNumberTheory.SieveMethods.WeightedLargeSieve": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/WeightedLargeSieve.lean",
+  "ab67e4b323f343a4bb7a37e587ee007bf440e17db82a7f2e0c08371feecf7298"
+ ],
+ "AnalyticNumberTheory.SieveMethods.WeightedFareySieve": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/WeightedFareySieve.lean",
+  "ae295a8997ea135278c9e4617cccd5d8d2a8f8ab3124716e2d0e64e456d55419"
+ ],
+ "AnalyticNumberTheory.SieveMethods.SelbergDenominatorConstant": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/SelbergDenominatorConstant.lean",
+  "8f49a8c5ddf845f4c9c876f018d8d393d4dc211ba296937716e6dc43035932fd"
+ ],
+ "AnalyticNumberTheory.SieveMethods.SelbergSharpInterval": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/SelbergSharpInterval.lean",
+  "66166924e888058e8c5adf8557f9708a3d98fc3b814fb2dd0db430bb7ef0c91f"
+ ],
+ "AnalyticNumberTheory.SieveMethods.SelbergWeightedDenominator": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/SelbergWeightedDenominator.lean",
+  "8ae5597f340a6a6c718e7b56b765d54becbb6ed20b82688f364dfcb931b8df30"
+ ],
+ "AnalyticNumberTheory.SieveMethods.WeightedRoughSieve": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/WeightedRoughSieve.lean",
+  "fe76d87a383147afed0626918799144705daecbcf3fcdf757faa4d3b5ac4450a"
+ ],
+ "AnalyticNumberTheory.SieveMethods.SelbergSmallPrimeComparison": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/SelbergSmallPrimeComparison.lean",
+  "449ab666da018bec239bcbc19de306d3b068bf2dee09f714509e52d269d87610"
+ ],
+ "AnalyticNumberTheory.SieveMethods.SelbergDenominatorFinite": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/SelbergDenominatorFinite.lean",
+  "0a2ce051880c609440ff4a87e3a2850531797f63f43e33784cc101ac5a01854d"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.HarmonicRemainder": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/AnalyticTools/HarmonicRemainder.lean",
+  "7534448768601abdea98c8cb01e116764f4235b94d42111da38feeb5a62356d6"
+ ],
+ "AnalyticNumberTheory.SieveMethods.SelbergSixHarmonics": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/SelbergSixHarmonics.lean",
+  "38e2a2a0e476efcaf05da8eb20826be8b633ec0e7d3d8f36b7349944aefcfce3"
+ ],
+ "AnalyticNumberTheory.SieveMethods.SelbergEffectiveLower": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/SelbergEffectiveLower.lean",
+  "5bb45bab9f829a08893e466cfcb74776fc9bf57546d80b9ffa76141b9453d1cd"
+ ],
+ "AnalyticNumberTheory.SieveMethods.BrunTitchmarshFull": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/BrunTitchmarshFull.lean",
+  "f3592b86a43bfbd2c94346309bf615c1fc7549b2257f9094ac962b29523055cf"
+ ],
+ "Conjectures.Goldbach.LocalLegendreBlockDensity": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreBlockDensity.lean",
+  "9493dfc933d70db4d0f72f83705865bb690f9b87e36bfa0ab282dc0c5ac97b1e"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovMeanValue": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/ExponentialSums/VinogradovMeanValue.lean",
+  "741ff2cb9af97fffd28b3ce19f96a356cf756f320deea1551b73099cd4d378f5"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovDiagonal": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/ExponentialSums/VinogradovDiagonal.lean",
+  "e3afa830fe4811e5c02cbb3ab4f0bb4ee26d1e6935599927b7be4be49d365198"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovLowerBounds": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/ExponentialSums/VinogradovLowerBounds.lean",
+  "fa3b21c2f1735de0a1239d4ddca6a4dc4edc5dd39968a1b5c392445f479365aa"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovShiftedCounts": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/ExponentialSums/VinogradovShiftedCounts.lean",
+  "0826ece62584cdd7f5ee464edff9bafdb9980103d471bffbaacb3eb1fdbeacef"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovTorus": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/ExponentialSums/VinogradovTorus.lean",
+  "53f80013f1a9580201a00a28df6d739a91a2bc078ed58398e38355fa10613f7e"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovMixedMoments": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/ExponentialSums/VinogradovMixedMoments.lean",
+  "1345fbab9424667d0b1252c602b5b2650153cce03927b110673eeb72d2da6321"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovAffine": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/ExponentialSums/VinogradovAffine.lean",
+  "18c34502d0a569760d27324fbd3419dec3e74493c68c75b53bb1ac1c25842838"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.LinearAndWeyl": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/ExponentialSums/LinearAndWeyl.lean",
+  "ce73f940224381706a2b4d17b7143082be6299bad7d4c8f15f6099ad1aff33a1"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovBilinearSums": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/ExponentialSums/VinogradovBilinearSums.lean",
+  "ce1d5f5f98c9d7fa4d0905339dc6d11ca17da4a752d5157d8119ac96b3c26b3a"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovLinearKernels": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/ExponentialSums/VinogradovLinearKernels.lean",
+  "ed84bea9ccd329329cee26de7e7c5083de4cb048f3df63da0f2c97570145c0b6"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovBilinearBounds": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/ExponentialSums/VinogradovBilinearBounds.lean",
+  "24aee18530fb3715f0b0829932f98468b81181630c039db001560251a6301d32"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovLogTaylor": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/ExponentialSums/VinogradovLogTaylor.lean",
+  "b4fb424486429d23f456191f93a413ac5bbafaa694dc66209893f7c06fd32f50"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovLogCoefficients": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/ExponentialSums/VinogradovLogCoefficients.lean",
+  "4f5bbd6750874b6c6fd67ef44cf348f8c6e3878338636a19ce0a83e93e14e77a"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovLogBilinear": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/ExponentialSums/VinogradovLogBilinear.lean",
+  "6af8fab14deda22195d02d9e08a1d7ee3407e2605c782d474a51949e64b9e138"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovLogShifts": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/ExponentialSums/VinogradovLogShifts.lean",
+  "3c7f7c9a74d4164e3261c7ae6cd096679c1cfb6561e43caa19d512eab1109df8"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovCongruenceRoots": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/ExponentialSums/VinogradovCongruenceRoots.lean",
+  "f1f45fbb566bb72eec3e5d584a6929f6aab951b244644bd50c0a9d317cc2b05b"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovCongruences": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/ExponentialSums/VinogradovCongruences.lean",
+  "9091006bcd6003c8b243a3df096d0101870d38341b930dfa0281f2f5d964aca6"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovConditionedCount": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/ExponentialSums/VinogradovConditionedCount.lean",
+  "10bd8958a42da6617741ab605a5f40232ae80f3ba55acdae761ce5bed1951f08"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovNonsingular": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/ExponentialSums/VinogradovNonsingular.lean",
+  "b69566344a282101ebea78e7d86f08542760405a795960bca7b6f22c3d531357"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovMarking": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/ExponentialSums/VinogradovMarking.lean",
+  "694fbb0d483c7adbd49df2e4c40d810874e554673d98e3c8537b20e421b27cc0"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovSingular": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/ExponentialSums/VinogradovSingular.lean",
+  "7c6f2cd1e464c60f97f2cbda121703702d5dd1d789ae208d039c5cd82caafae3"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovRecursion": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/ExponentialSums/VinogradovRecursion.lean",
+  "b036cdb29b8e4b6ba36cbba39f81b0c935de8e6c36b3a729f29f2e58bc706dec"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovScale": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/ExponentialSums/VinogradovScale.lean",
+  "046a09fc81686535865a7010931c67187a9948ebae00a2efc8e2620e8cd3d24a"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovIteration": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/ExponentialSums/VinogradovIteration.lean",
+  "629a28c5471f6b454c0c6108e84746655071e0c4d5daa2ab827df9a5ddf12ad0"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovDegreeBounds": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/ExponentialSums/VinogradovDegreeBounds.lean",
+  "5aefdcc496071e6a4afb35508e0e96b9b502d20379d7a97b1a45236e02804e88"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovLogBlocks": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/ExponentialSums/VinogradovLogBlocks.lean",
+  "4fad057c75844e17d288c764d7c210cc4748a25cdf1139c63a6481a15f7dfbc4"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.Summation.Poisson": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/AnalyticTools/Summation/Poisson.lean",
+  "6343d5098901257e48fbfd8cebf2dac59158569a97f419cb89d451bfcfe3d941"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VanDerCorput": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/ExponentialSums/VanDerCorput.lean",
+  "58979d5ee112bece2fe79052bbd50081d055d73cf9bf5809323058940d48257f"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.LogarithmicPhases": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/ExponentialSums/LogarithmicPhases.lean",
+  "9ca6211e5df10a36c29ca358b44e96cc582a166cbc44daec6d6ef4f7d51d64ba"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.LogPhaseDifferences": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/ExponentialSums/LogPhaseDifferences.lean",
+  "3db8a02964e0aa0f09d311f5b2b84296f702d908214fe0f666e8a8731c2f8bf9"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.DifferencingBounds": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/ExponentialSums/DifferencingBounds.lean",
+  "3100049b3c1a1949a4ffe0ebcb106a69269efa5405738f7959de12cbf80a169a"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.HigherLogarithmicBlocks": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/ExponentialSums/HigherLogarithmicBlocks.lean",
+  "211828ef34fb09c0b80e42a7dd96b6789f8c0fc8a2dd84028138458f3e17e718"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovLogarithmicSums": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/ExponentialSums/VinogradovLogarithmicSums.lean",
+  "a51544bb3a99feac822d447547f2569045850e476ffbdc6471e54673de1d3bfd"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.AsymptoticsAndMeans": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/RiemannZeta/AsymptoticsAndMeans.lean",
+  "6e0b7f6c1c18d825c256a82837fee8822051ead6870217c03eb922df372cd65a"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.Summation.DyadicBlocks": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/AnalyticTools/Summation/DyadicBlocks.lean",
+  "e5ce617e2b78ce7ed6fdc90d5f60e2d1840417685267f65175b92905c44c454e"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.LogarithmicBlockGrowth": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/RiemannZeta/LogarithmicBlockGrowth.lean",
+  "cc31297eb309d04e2bf3050c4cf2b7047600a289a603d7309075d21db4dc5f1d"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.VinogradovKorobovGrowth": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/RiemannZeta/VinogradovKorobovGrowth.lean",
+  "5ceb812ccf43a143fc92785fed719bdd78038fda2d2e5ea8fecc016ba700edb4"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.ZeroFreeRegion": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/RiemannZeta/ZeroFreeRegion.lean",
+  "6d3a5aa1b7d1b01342ad9cb3db8022ffaad31c9fa7d17b5196df0618dfd0685f"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.LittlewoodZeroFreeRegion": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/RiemannZeta/LittlewoodZeroFreeRegion.lean",
+  "dd2e6395ff35edb2f9a55af5fa8bffb67641fc9c9a44cdef7f74ea6e93eee119"
+ ],
+ "AnalyticNumberTheory.DivisorProblems.GaussCircle": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/DivisorProblems/GaussCircle.lean",
+  "bdf67c5ea5ef5d8462ffa9bcd64df7d8e94b7f3ef07d7195a5a833c70209ed6c"
+ ],
+ "AnalyticNumberTheory.DivisorProblems.TwoSquares": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/DivisorProblems/TwoSquares.lean",
+  "87b965e976e6feae2e2247fd058489d22df9f61d45a2113ce363e8956f4898e9"
+ ],
+ "AnalyticNumberTheory.DivisorProblems.SawtoothErrors": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/DivisorProblems/SawtoothErrors.lean",
+  "896770f3de692307d65c79fdc69c9d215d0bc19b57ecdb9ee9ca14bc0203b4ef"
+ ],
+ "AnalyticNumberTheory.DivisorProblems.SawtoothApproximation": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/DivisorProblems/SawtoothApproximation.lean",
+  "6a6b5d1904743c8ae133ed134a1dfbb06255e8dec72fbb2e59d4c403b7375bf7"
+ ],
+ "AnalyticNumberTheory.DivisorProblems.DyadicDivisorEstimates": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/DivisorProblems/DyadicDivisorEstimates.lean",
+  "3067014ef77c4d34a3d8b624f216abedf0242b01be9fcb5d834f8ff9a7a20d87"
+ ],
+ "AnalyticNumberTheory.DivisorProblems.DivisorCubeRoot": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/DivisorProblems/DivisorCubeRoot.lean",
+  "8776a00373316fbfae453d7389e43b19d29f346d029370408f02122827677e36"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.ZetaZeroDetector": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/ZetaZeroDetector.lean",
+  "a4d6111ffb7d19a731f36176ed5d22dd839ad192ce80989094a841540837a421"
+ ],
+ "AnalyticNumberTheory.DirichletLFunctions.Truncation": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/DirichletLFunctions/Truncation.lean",
+  "63c1ae8e35a7cca7638892ab89cc7cd4e7860a2cee1f3fd83c2277ae7d3dcfb1"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.DirichletZeroDetector": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/DirichletZeroDetector.lean",
+  "881e9b5c52a6038937342bf24fb503778de2fe20c2b6dcc2e3bed5e07c149ede"
+ ],
+ "AnalyticNumberTheory.SieveMethods.DirichletPolynomials": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/DirichletPolynomials.lean",
+  "067a925330c08949374cc5a1df45656839f62a7b2754971bf514a1451df5f203"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.RectangleIntegrals": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/AnalyticTools/ComplexAnalysis/RectangleIntegrals.lean",
+  "4c26e568ba47b4b1f3845da2db5c91edd56b9751b052ed009e79b73dee7eae40"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.SymmetricIntegrals": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/AnalyticTools/SymmetricIntegrals.lean",
+  "180d1bb1fafa1259d2003dbc8427a072219e919d5a011bfc340e18b3508c8ad0"
+ ],
+ "AnalyticNumberTheory.DirichletSeries.PerronKernelUniform": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/DirichletSeries/PerronKernelUniform.lean",
+  "7873191356db8188bef8ba1b2f1601d0595c16d97010505fd685b83d6cf11a1e"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.Gamma.InfiniteProducts": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/AnalyticTools/Gamma/InfiniteProducts.lean",
+  "bcdae2fc20b9dc81afed703cfca6dc79b6b7b9c956e8c157bfee133cdb3e6264"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.EntireFunctions.HadamardFactorization": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/AnalyticTools/EntireFunctions/HadamardFactorization.lean",
+  "a916b675dd43c766e6edfd15e0cadcec276713caeb9fee783f19f40ae7d2c3a1"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.ExplicitFormula": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/ExplicitFormula.lean",
+  "8d5bfc27534e5abb68d481630f66bc48332a54aae2d2518dabe16b1903b139c7"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.DirichletPolynomialSampling": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/DirichletPolynomialSampling.lean",
+  "d6815a154a2f94fae935c7aae1da80fb37a2becad6e02ffaab8bf50227511d60"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.CharacterPolynomialSampling": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/CharacterPolynomialSampling.lean",
+  "04968eec4f6b2797e58c2f7e92e40ecdc73d40ea9647d72fb69a67fa7ef5158c"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.ZeroDetectorBlocks": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/ZeroDetectorBlocks.lean",
+  "0efe63775dcd3901b8bb1ccca7102b361f2d4b29c9daf2715554419e6154564d"
+ ],
+ "AnalyticNumberTheory.DirichletLFunctions.ZeroExpansion": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/DirichletLFunctions/ZeroExpansion.lean",
+  "ea3e1e488244cfa312f470ed02470d934d2f4b8a8cb22ea23c811c3ca9c8adb4"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.DirichletZeroDensity": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/DirichletZeroDensity.lean",
+  "3ba450eefe4addf211b8de3c57c8fa623205df5d6fce1d6b89eea55820db6370"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.DirichletZeroCountDensity": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/DirichletZeroCountDensity.lean",
+  "350ca4b3a6e0fc4350e8cdbf98f6d55eaece5be75c78612f6891352759af10fd"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.ZeroDensityIntegration": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/ZeroDensityIntegration.lean",
+  "6339328e37cb73c4732259b7d308043257b1f8f12b01011b59c028980af4fb09"
+ ],
+ "AnalyticNumberTheory.SieveMethods.FrequencyWindows": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/FrequencyWindows.lean",
+  "4dfd6992e5727abf0588c02a8d4ee6a14e144a4614f9df4f52a9088359d42ff1"
+ ],
+ "AnalyticNumberTheory.SieveMethods.PrimeCharacterSieve": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/PrimeCharacterSieve.lean",
+  "38519da4ae52a582ec7e9f7770de301195fd0e1fb179ea0f75e7641625e08b51"
+ ],
+ "AnalyticNumberTheory.SieveMethods.PrimeHybridSieve": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/PrimeHybridSieve.lean",
+  "0526bda33167e004ad56ffda14ca9a13ac10e1eeddf02f06250977ac134a9627"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.LocalPowerSums": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/AnalyticTools/ComplexAnalysis/LocalPowerSums.lean",
+  "c3d59d18ee53f845be3c40d5d686d2c1e8a82e487f5165bf00a85c294472e280"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.LocalZeroMass": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/AnalyticTools/ComplexAnalysis/LocalZeroMass.lean",
+  "7a79202fe9ca454e3a6c29effac6fca37f78afd3eaf6931f72b3ef2e1559a5f2"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.TuranPowerSums": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/AnalyticTools/ComplexAnalysis/TuranPowerSums.lean",
+  "0b3933909fb87e539dea0f7168525f23c4568aafc365868e685edda6228392bb"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.TuranLargeValues": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/AnalyticTools/ComplexAnalysis/TuranLargeValues.lean",
+  "3a3abd415de432260f6a5a904786962f1dc235d5e0e068b42a310b7352fdc7b2"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.LogDerivativeDetection": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/AnalyticTools/ComplexAnalysis/LogDerivativeDetection.lean",
+  "f9d94d1e030d8f2549ae4245cd6cc15a86f2b720206bd7c77b07b8932a2f4b04"
+ ],
+ "AnalyticNumberTheory.DirichletLFunctions.LogDerivativePowerSums": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/DirichletLFunctions/LogDerivativePowerSums.lean",
+  "2c31133507975eedb4d007d9a83260bf4a9aff8e079f74f9de575222f8b30a55"
+ ],
+ "AnalyticNumberTheory.DirichletLFunctions.TuranZeroDetection": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/DirichletLFunctions/TuranZeroDetection.lean",
+  "019acb906cfe78918c7c9a1a4362be092508088e28b736b98ef7c103ba1a2916"
+ ],
+ "AnalyticNumberTheory.DirichletLFunctions.TuranWeights": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/DirichletLFunctions/TuranWeights.lean",
+  "d35bd4041acbb772da275868e2ee98482796b81cf634b894b0589fe54cb03659"
+ ],
+ "AnalyticNumberTheory.DirichletLFunctions.TuranPrimeWindow": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/DirichletLFunctions/TuranPrimeWindow.lean",
+  "dfa40b41e7e04ef6d590debbb43b8d193805ea6d409e9d1b9a8bc68c3ed7c5eb"
+ ],
+ "AnalyticNumberTheory.SieveMethods.TuranPrimeMean": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/TuranPrimeMean.lean",
+  "6ca7d8abcd10ce8d0290fd9308041e09f78ac78fb0f21aeda2ef92c47a56f6d7"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.LogFreeZeroDensity": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/LogFreeZeroDensity.lean",
+  "8658fb249fca7030d516871d0a89b59da9e06d7ebac88ecf9212993c3519ad69"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.TuranDetection": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/RiemannZeta/TuranDetection.lean",
+  "0ec90fa20ec2afc29d57144952fe72d1c00ecd88db06bca1315d0fd75dc30361"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.ZetaLogFreeDensity": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/ZetaLogFreeDensity.lean",
+  "346a241aad8bdf545a01ec0101de5672aeb8a652b873121bfaad89404d636b37"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.DensityPowerSums": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/DensityPowerSums.lean",
+  "4dfd62e2f51cdb46e782b9e6364bd39161dc3d926766f4aeeb759f151d10b4f1"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.HoheiselZeroSums": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/HoheiselZeroSums.lean",
+  "2ac50a2689265e7259a94c1bed5f9ff12e684923005f9cf2338ed266631108e7"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.VinogradovKorobovWidth": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/VinogradovKorobovWidth.lean",
+  "e8a1d2d07bc0745a0f3fbd251919cd13092e5be9aefe163c74df95974aa1d0c9"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.VinogradovKorobovApplications": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/VinogradovKorobovApplications.lean",
+  "27aa94a295c31864b5899ea62fdc3f920545cb29455682ff7ce975765661383c"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.VinogradovKorobovZeroFree": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/RiemannZeta/VinogradovKorobovZeroFree.lean",
+  "19f890b1c7d62d3a6f9c2d974aab55082f0e3583c71a2792e4173dc78f4bd0a6"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.VinogradovKorobov": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/RiemannZeta/VinogradovKorobov.lean",
+  "5ee3be21c54f7a4e79e7e07a79562b8cba8e1e9cc59c956ad5bc68661c4da9ed"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.HuxleyCutoffConditions": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/HuxleyCutoffConditions.lean",
+  "7ed8bea93d3a4041a545793ab827b9c98fddc386196a2c070daaed529c26592a"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.HuxleyBalance": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/HuxleyBalance.lean",
+  "ec67e400db689be84b718438db44a9a0d0d85fc399f20486eefc278c57fbd1ef"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.InghamBalance": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/InghamBalance.lean",
+  "24367b1aa09e3a06e9622d7ddd65bc7a032de905b2f22996f942a1879549e327"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.HuxleyRationalBalance": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/HuxleyRationalBalance.lean",
+  "b9f233b3b896cab0164a03e918d9cc99974a7db57b7fe3a65cf4599ec2f57812"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.InghamTypeI": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/InghamTypeI.lean",
+  "43310b4ea5d025b0961368b964039dd8f8759219808012146773985e425888d4"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.LogPhaseCorrelations": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/ExponentialSums/LogPhaseCorrelations.lean",
+  "18006107274311f4728c216862222c2022a74cae3f23b768c422fad13fb3c2ea"
+ ],
+ "AnalyticNumberTheory.SieveMethods.HalaszMontgomery": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/HalaszMontgomery.lean",
+  "16cc7f3c05f1bdab579c71fa741750fffb9187b0f011e700fda1a04aabf0079c"
+ ],
+ "AnalyticNumberTheory.SieveMethods.HuxleyLocalMean": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/HuxleyLocalMean.lean",
+  "91dc66e1549013d94438ca87f5d619e2ae92104c12315f743548ba84b6e2b866"
+ ],
+ "AnalyticNumberTheory.SieveMethods.HuxleyLargeValues": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/HuxleyLargeValues.lean",
+  "fdd21af78fd0812898054e03b1e61b57cf06cbc231588947fd620107c9534984"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.HuxleyTypeI": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/HuxleyTypeI.lean",
+  "cbd33aa41c1aaaf64e8adf3d0c275cf0b57999b98b49bba02ec34a19900190fc"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.FamilyIntegralMoments": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/AnalyticTools/FamilyIntegralMoments.lean",
+  "21c58e613ffa4fcd8c5ff523356c964f55187f74c8ffba8f854dd5237103b63d"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.Gamma.VerticalDecay": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/AnalyticTools/Gamma/VerticalDecay.lean",
+  "2bc4280ccda049884e65206d2dde09b48e47494069cd2df0a92e59cbaa014f4e"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.VerticalCauchy": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/AnalyticTools/ComplexAnalysis/VerticalCauchy.lean",
+  "6e12a657ad99afa0e7cd619ce80232d9a3d0a97f20a952b943e66c2795c172c5"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.VerticalLineShift": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/AnalyticTools/ComplexAnalysis/VerticalLineShift.lean",
+  "e0a09f343ef1ea9b58d2d5ccf8b9756a427b0e5af45ab948b5be5263e0665105"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.SmoothedFunctionalEquation": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/RiemannZeta/SmoothedFunctionalEquation.lean",
+  "cdff9d13fee1675268842d35462c50133d8b6c34c75c83ea468c758324a9678a"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.SmoothedDirichletSums": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/RiemannZeta/SmoothedDirichletSums.lean",
+  "cec10dac4ea17480b3ca58bada3b41421cac1df2989178bd28a40775b85da8e5"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.GaussianWeights": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/RiemannZeta/GaussianWeights.lean",
+  "f8e9ba1fa5d60928d98b9b7a1a8cb343533a048ce55524e4b4b38badd3e7c65e"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.GaussianWeightShift": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/RiemannZeta/GaussianWeightShift.lean",
+  "463dee09d01538821ae72f3ccec46767b41d75cd4b00841aca2b304d259f801f"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.GaussianWeightResidue": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/RiemannZeta/GaussianWeightResidue.lean",
+  "8b8f20938bf6882c2f040d15907ae3741bd7747e33f3df19e64053c3d43cbfd6"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.GaussianMeans": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/AnalyticTools/GaussianMeans.lean",
+  "8646ac9e67998dca1f70d3a495bcaaecacaa1e606619f29d076fd6cf793cb2cd"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.DivisorPolynomialMoments": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/RiemannZeta/DivisorPolynomialMoments.lean",
+  "31ac7bfe63f96e82dd189dfbdc42f36ee833bddd6ba1743c1c0db44b49794e82"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.FourthMomentApproximation": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/RiemannZeta/FourthMomentApproximation.lean",
+  "a1a58c555750304b1a95fe74b520e9c7d6ad33ca6c5538d456a6a88c509fbb0b"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.GeometricMeanSquares": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/AnalyticTools/GeometricMeanSquares.lean",
+  "74be49bf18ba97c336b2c265fd6805b67b4cc55cf6b2696f76fbf6e864e2f622"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.FourthMomentMainTerms": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/RiemannZeta/FourthMomentMainTerms.lean",
+  "9a229d11eb4da6a4b0d1c8aae1791ab0bb7f246fc08b9bcd91cf11006ac9ff35"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.DivisorPolynomialDiagonals": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/RiemannZeta/DivisorPolynomialDiagonals.lean",
+  "e3b16f0af643e9e713379bda53c67263f381d5d221ccf1c9d8f3701ed1ea4b98"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.DyadicIntegrals": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/AnalyticTools/DyadicIntegrals.lean",
+  "e6e7ec2d566a0e1fa6029d8c1b3e948a7cd04fa99fae745ce5c286fb3048b98e"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.FourthMoment": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/RiemannZeta/FourthMoment.lean",
+  "c207aece83a9f67f14dc5275e8af71d09b50e783b899c42b9baf56745a243884"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.FourthMomentLog": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/RiemannZeta/FourthMomentLog.lean",
+  "79513631c8485a6c01146619f7d65bc900a9d63430a89b7f7de10f112e4e2dd7"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.InghamMomentBounds": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/InghamMomentBounds.lean",
+  "f6494e8e723a4c88fecfe5cec9b1d9e142dec310beafa11c1aeceba213782d68"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.InghamKernel": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/InghamKernel.lean",
+  "da709a1a3802857b7d897cc6a4bcc4645d6573763b6c9e11bd205bdc33da0b9e"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.InghamTypeII": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/InghamTypeII.lean",
+  "0e9e293aa9d66b45fb6c9363573f3066855771111b280c753edb60ab6e1c214e"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.MixedWeakMoments": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/AnalyticTools/MixedWeakMoments.lean",
+  "60702632d8f793487500a8b58207d57e68da072a7c80409542df3a1c28cca368"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.HuxleyMomentBalance": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/HuxleyMomentBalance.lean",
+  "c716b07fa29e0dc71d68dc71168f479182578e1dac81cad06c190a24ccd3bd5b"
+ ],
+ "AnalyticNumberTheory.DirichletSeries.RieszKernelBounds": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/DirichletSeries/RieszKernelBounds.lean",
+  "09aa2d78aeacaa1c215455b1f4bc449d96fe20d30806e30c859c17e14a6c05a0"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.RieszDetectorKernel": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/RiemannZeta/RieszDetectorKernel.lean",
+  "5c398a9151eb4fe56209c9e29d3ae78fde86cada15d2f8913d54e6234af7be1f"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.HuxleyTypeII": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/HuxleyTypeII.lean",
+  "2e195c79e7e0e02d0dcf388332e22a3604c59e901f4539a41a9fd093f4e45fe8"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.HuxleyMobiusDistribution": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/HuxleyMobiusDistribution.lean",
+  "93c4f924efc2b001d612300c5bfea5a8b10d9327c7ba51552e6263e54cd7c60f"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.InghamRieszInversion": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/InghamRieszInversion.lean",
+  "204ed7a4115bc52fc2edc86603630397580b375d84cc0ce415f41be686f44d4c"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.InghamDetectorPolynomial": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/InghamDetectorPolynomial.lean",
+  "e420124d18e3cc0beb209d65bfc96c2d3182488dfdf8d335ad0bbc7428cbc5b5"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.RieszDetectorShift": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/RiemannZeta/RieszDetectorShift.lean",
+  "020501701030334096f26ffafe1f240e6dd27e6228a87710fbe372c59f670b33"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.RieszCriticalKernel": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/RiemannZeta/RieszCriticalKernel.lean",
+  "6bacac432b013b407c85d1de57cf2ce09fe8b566417bfe2d3c6933e14f0e8d54"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.RieszDetectorBound": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/RiemannZeta/RieszDetectorBound.lean",
+  "7fc9d3e15dd46b6d537b45161d5a24f1a9a1651bfc8cbaefa921d8d2519d67b2"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.InghamZeroDetector": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/InghamZeroDetector.lean",
+  "61fc097e80beedbfd812e107115a99c7ca08b616f16942b679566fac5280ddab"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.HuxleyZeroDetector": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/HuxleyZeroDetector.lean",
+  "fed67e31173eddcb96cb64c894feb9a6bc572a2cad210f8272aadfe67b9dc79c"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.StripSampling": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/AnalyticTools/StripSampling.lean",
+  "0caddb69413844cd2cbdde5df385bf5dbeb63f9d6fc12080a7b6cd2260eb5a9b"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.DyadicCharacterSampling": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/DyadicCharacterSampling.lean",
+  "148edded9f62c6d5202596bd043fac8c60ba930013379beed898ffbf7dea2805"
+ ],
+ "AnalyticNumberTheory.SieveMethods.SeparatedMeanValues": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/SeparatedMeanValues.lean",
+  "1c044dfde353582f232be0bc1b293b744f8acf79a2b594ac6ea466569a2ac20f"
+ ],
+ "AnalyticNumberTheory.SieveMethods.WeightedMeanValues": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/WeightedMeanValues.lean",
+  "6f58b7de6b68b9183a916031307968187bd2d63157843b792c144dd726b4d46f"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.HurwitzApproximation": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/RiemannZeta/HurwitzApproximation.lean",
+  "69f90a93fb81ea1babcbe444714924e8a54c1b05853bc6043acea5b9c2024baa"
+ ],
+ "AnalyticNumberTheory.DirichletLFunctions.PeriodicApproximation": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/DirichletLFunctions/PeriodicApproximation.lean",
+  "a020697702d2a057ac54a0aed1638ef2d22face29b175cc4444efaaf98c020b6"
+ ],
+ "AnalyticNumberTheory.DirichletLFunctions.CharacterMomentOrthogonality": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/DirichletLFunctions/CharacterMomentOrthogonality.lean",
+  "9419f846b0fdd97926862eac513077c03c37f19f17078b4b354e91fb10e08309"
+ ],
+ "AnalyticNumberTheory.SieveMethods.FixedModulusHybridMean": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/SieveMethods/FixedModulusHybridMean.lean",
+  "64866164f4211330a9699622d9f4b6346a45e5052ea1c4d9d99f1033d7343e9c"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.CharacterTypeIMeans": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/CharacterTypeIMeans.lean",
+  "59bd72d773c25057c09cadd840c39e83f10cc70755ae542f54337c43c4d6501b"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.CharacterInghamTypeI": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/CharacterInghamTypeI.lean",
+  "2cd3b71f4dd7cec1398b6718b308bbe7623d040fd62921e2c479417e4fdd9f58"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.InghamDyadic": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/InghamDyadic.lean",
+  "817e8666577b83ed66a2b9e915b679bbe0cc03e896914d98934057b6441ba9a4"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.ZetaZeroDensity": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/ZetaZeroDensity.lean",
+  "031762a4bf319732942aec7a98c0f1be6b1ded4d4d46cce871e280c3dcd64eaa"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.ShortIntervalEstimates": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/ShortIntervalEstimates.lean",
+  "ac4b86d8cef4ae9a7ce0753891338e842f1779405b899519560070d0edd4cead"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.ShortIntervalPrimeCounts": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/ShortIntervalPrimeCounts.lean",
+  "f37aa5ab3bdf896055a8b78abb1cefe52ef07311d990e52c18e956b6358ba4e3"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.InghamApplications": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/InghamApplications.lean",
+  "5755286e0c5c2e18eb7190e125167d90d5b5c1a5faea3ccb97c484de0da0a8b6"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.InghamDensity": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/InghamDensity.lean",
+  "4f1d661ef024c3c128fff76459a46ac88a5eb61e0dd4c6962e1650f678b6c33c"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.HuxleyDensity": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/HuxleyDensity.lean",
+  "e0636d30b35d74d20abc06b859112133a93501d393211bcc6fbf5215c7048828"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.ShortIntervalZeroSums": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/ShortIntervalZeroSums.lean",
+  "ee70138ebf7223ecc926f5d226356ac668abf1de2ce207e4ecc194a496c16755"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.HuxleyZeroSums": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/HuxleyZeroSums.lean",
+  "d18123890cf3e32183738e21087bce75d1905a6c970ec4659a126e3a6d84a3d9"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.HuxleyIntervalParameters": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/HuxleyIntervalParameters.lean",
+  "f3032b85c31bf1da602d3552daedda10318d826c1ae273193db2e9083f5755bf"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.HuxleyPrimeIntervals": [
+  "ga",
+  "lean/Migrated/lixiang90/AnalyticNumberTheory-Lean/AnalyticNumberTheory/PrimeDistribution/HuxleyPrimeIntervals.lean",
+  "6ffe964f86c5b0a6bd0d27a068401a7e544266f6a9cc7fe6cccb0fb90f8b9094"
+ ],
+ "Conjectures.Goldbach.LocalLegendreHuxleyBlocks": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreHuxleyBlocks.lean",
+  "6e2bdf6ce4c16fa66dcac060a77c4dd028eacf94117c137e9239fb8cccef3ae5"
+ ],
+ "Conjectures.Goldbach.LocalLegendreSlidingVariance": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreSlidingVariance.lean",
+  "569454582789d57cd3b7b8f40cc345d132612b2584d6ba40e4d4c1c84dc663dc"
+ ],
+ "Conjectures.Goldbach.LocalLegendreHalfWindowHaar": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreHalfWindowHaar.lean",
+  "c7a50359fe21337ab7c9be54f74e1a3bf21774bbe58ea62998bee9175a024cb2"
+ ],
+ "Conjectures.Goldbach.LocalLegendreHaarJump": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreHaarJump.lean",
+  "51763076a680e179a7ecb9ea5fbbe1d6d8e9f951d80595bb6149b759cd08d74a"
+ ],
+ "Conjectures.Goldbach.LocalLegendreWindowFringe": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreWindowFringe.lean",
+  "99847fbfdd7d041e35337cf1450f0af69bb74ac26d482f79dca8520867f78842"
+ ],
+ "Conjectures.Goldbach.LocalLegendreFringeBudget": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreFringeBudget.lean",
+  "7d3e3f7a382513758f78918f0a06047fff29c0d9ed4555800c3b0a47f3bf45c7"
+ ],
+ "Conjectures.Goldbach.LocalLegendreHaarSpread": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreHaarSpread.lean",
+  "790b1b22c51276d271a343d3bbfbddede0dc8b3add51471cb5dc3a433b44d6e7"
+ ],
+ "Conjectures.Goldbach.LocalLegendreHaarFourth": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreHaarFourth.lean",
+  "42b287dc0ffb24bc7a82c0e3d98c831dddd9d03dee337ffeaaba138b0fa430f6"
+ ],
+ "Conjectures.Goldbach.LocalLegendreHaarLogGap": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreHaarLogGap.lean",
+  "b9f622e3b589a87fc03822cdb8b6e0bc676d1aeff4ecfc4cef3231f7a564ec00"
+ ],
+ "Conjectures.Goldbach.LocalLegendreHaarSignal": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreHaarSignal.lean",
+  "4e6ee2e320e2445c39be3a889170ea3de38c50c15580c4b9acdc9c417f49ab88"
+ ],
+ "Conjectures.Goldbach.LocalLegendreHaarSigned": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreHaarSigned.lean",
+  "cb0a4b707413242a6b322c28ca9001b32971dec54c617ca2b1c1a64245ad21a5"
+ ],
+ "Conjectures.Goldbach.LocalLegendreTent": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreTent.lean",
+  "6534842657f819eb2bdfad1c839ea550e2c9135cfbed9402059743fff35c2470"
+ ],
+ "Conjectures.Goldbach.FourierInversion": [
+  "ga",
+  "lean/Conjectures/Goldbach/FourierInversion.lean",
+  "927f66908d42b59589cb17d17999593de2d5c609e54b0c28ef76d598c9a389e7"
+ ],
+ "Conjectures.Goldbach.LocalLegendreTentFourier": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreTentFourier.lean",
+  "3ebe359c9010c696b9c0bca480763ec1748f878510f490475bb0256c8fe474ae"
+ ],
+ "Conjectures.Goldbach.LocalLegendreDilation": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreDilation.lean",
+  "54c86a257fa83b265ecf8ea3a8d90c759eafe4f739b634d78745b5e8523bbddf"
+ ],
+ "Conjectures.Goldbach.LocalLegendreDilationDivisor": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreDilationDivisor.lean",
+  "d65131a847cebcaa1fcc8d0db41cd3ade7bf5f45dcd567179760e6a3b98bb0f0"
+ ],
+ "Conjectures.Goldbach.LocalLegendreDilationSquareTail": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreDilationSquareTail.lean",
+  "88962a07b0d102b989f7b7d1dd124d1f3933fa4c0803b6bfd1719153c2e9d9dd"
+ ],
+ "Conjectures.Goldbach.LocalLegendreDilationSquarefree": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreDilationSquarefree.lean",
+  "f253db4478d17f8a810e5c95015bf4829f890d4b06a324163c08959a4cf4e704"
+ ],
+ "Conjectures.Goldbach.QuarticSquareSlice": [
+  "ga",
+  "lean/Conjectures/Goldbach/QuarticSquareSlice.lean",
+  "772dce406077b0820010ea5af5c7f89699cf47d58ebeeb9a66230b3864bebcf4"
+ ],
+ "Conjectures.Goldbach.LocalLegendreEffectiveBlocks": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreEffectiveBlocks.lean",
+  "00cea1c48bddff6fa8403fb54f15abf64fcb33ba8d6c6363271d86b0e9752bb3"
+ ],
+ "Conjectures.Goldbach.LocalLegendreHaarSupply": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreHaarSupply.lean",
+  "6b2f69147a485337cbd9731d8023c2fcb9777682c2bd2407a6df71dcd2932339"
+ ],
+ "Conjectures.Goldbach.LocalLegendreTentSupply": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreTentSupply.lean",
+  "84cdf5c9fe067c5d2ce6470e4de217b59cee243b1ffe01f250a9a8bcc47bc835"
+ ],
+ "Conjectures.Goldbach.LocalSquareFourierExampleData": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalSquareFourierExampleData.lean",
+  "886a81848ad2f02fe43037606ec131bbbfcb0a6f545f9887d24538bc49e17e74"
+ ],
+ "Conjectures.Goldbach.LocalSquareFourierBatchData": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalSquareFourierBatchData.lean",
+  "680300e1da175af00afe8271665c4e77966f951f856c2aa90be5375a82b505dd"
+ ],
+ "Conjectures.Goldbach.LocalSquareFourierScaleData": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalSquareFourierScaleData.lean",
+  "6c029173d54813556ae70a0321f0f7c3d3ad0e8c8f3014b74f47e27053c83dc4"
+ ],
+ "Conjectures.Goldbach.LocalLegendrePackedRows": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendrePackedRows.lean",
+  "3d0f6e1410d934bc5f554562c43e97fc2927d04aae6fe94aebe69a3783bac716"
+ ],
+ "Conjectures.Goldbach.LocalLegendreFinite": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreFinite.lean",
+  "a6b6310fd80335e97cd9d3ffa03e45ba38e7279f47199d20509fbb1e21f4537b"
+ ],
+ "Conjectures.Goldbach.LocalLegendreHaarPrefix": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreHaarPrefix.lean",
+  "fc9288993404e595245041d4545f5397e2b0d19751f2c4143cc0f566d9563da0"
+ ],
+ "Conjectures.Goldbach.LocalLegendreTentRoute": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreTentRoute.lean",
+  "6d174bd9f06d7598e08f5d2cb8dada7e5762a9017b760d5f16d58ce858cc315b"
+ ],
+ "Conjectures.Goldbach.LocalLegendreTentBulk": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreTentBulk.lean",
+  "ad35daa4aa4c607ec130e43af3307a535978c83cb9b9651262a1e3eab37d16f9"
+ ],
+ "Conjectures.Goldbach.LocalLegendreDilationRoute": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreDilationRoute.lean",
+  "356eb1332448c7e8f9f49256a95b456356cf84d748db347e60d2cd0fd4d42568"
+ ],
+ "Conjectures.Goldbach.LocalLegendreDilationWidth": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreDilationWidth.lean",
+  "2b528748033477eff570030fe59786323aae4da64ffb563badc8cb2fe995aa83"
+ ],
+ "Conjectures.Goldbach.LocalLegendreDilationMirror": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreDilationMirror.lean",
+  "8258387bc41edcf253f1a1d98c0f12b0d8c5e7dc426e47d25f2729c92bfb58bb"
+ ],
+ "Conjectures.Goldbach.LocalLegendreDilationAggregate": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreDilationAggregate.lean",
+  "683c2f570c3ef9017b09d5f2f315e2b8001be5d2d81ff075312550911b70c148"
+ ],
+ "Conjectures.Goldbach.LocalLegendreDilationSquareSaving": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreDilationSquareSaving.lean",
+  "23ecb15ffd884a4b0fb5495c0c5185cb154b2500f25bdcb006ceeb725ce74b4a"
+ ],
+ "Conjectures.Goldbach.LocalLegendreDilationDistinctRoute": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreDilationDistinctRoute.lean",
+  "cca03677b946146cb537f418e5b12be9b958a0b38de71693e9a45702af915851"
+ ],
+ "Conjectures.Goldbach.LocalLegendreDilationFactorCount": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreDilationFactorCount.lean",
+  "c8ac0ac746b4be3b19ce75170ced173574d66f96b7838e7560fd21e757386c27"
+ ],
+ "Conjectures.Goldbach.FareyInitialSieveLower": [
+  "ga",
+  "lean/Conjectures/Goldbach/FareyInitialSieveLower.lean",
+  "8af96cd6a20ad0e623ef692d8c7e9e6cf7e554ea70d808d748a5bcd03049002b"
+ ],
+ "Conjectures.Goldbach.LocalLegendreDilationBrun": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreDilationBrun.lean",
+  "a1f01d281d7e8a43fcbc80da1b27456e5a6a73922f596efe487692b8a2afb9ef"
+ ],
+ "Conjectures.Goldbach.LocalLegendreDilationRoughScale": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreDilationRoughScale.lean",
+  "87a368dd566fded7fa2305a5bfbaefe220d6273539d84ccd2c062794616abbe9"
+ ],
+ "Conjectures.Goldbach.LocalLegendreDilationRoughSquares": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreDilationRoughSquares.lean",
+  "08447cc93f85c25ca67f5291464e4f6e62f6aae77bbee88942a26eaf047df3f1"
+ ],
+ "Conjectures.Goldbach.LocalLegendreDilationRoughRoute": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreDilationRoughRoute.lean",
+  "57b06a9cf40417c8bf70eb55ea12ebb670464f4d29afef9c0cdf41cdf4daea09"
+ ],
+ "Conjectures.Goldbach.LocalLegendreDilationFactorRoute": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreDilationFactorRoute.lean",
+  "feca295e45bc37c8a4743ac82576df197ba795a933797c9e32cafdb78feb892c"
+ ],
+ "Conjectures.Goldbach.LocalLegendreDilationRoughCore": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreDilationRoughCore.lean",
+  "a74c6c901f0fffda0e765985c3649d8fdff91418e598e82a5d0ea7c578774047"
+ ],
+ "Conjectures.Goldbach.LocalLegendreDilationEndpointMask": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreDilationEndpointMask.lean",
+  "daf9f7f935a95ae8994cfad24895131fa283c533a56474c7ad26472daf115b8b"
+ ],
+ "Conjectures.Goldbach.LocalLegendreDilationCoreEndpoints": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreDilationCoreEndpoints.lean",
+  "53f0b9b0b30b4db59d79da545d38c2798bc804cb44e45a83b8ebed26853f43f0"
+ ],
+ "Conjectures.Goldbach.LocalLegendreDilationWideSawtooth": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreDilationWideSawtooth.lean",
+  "16c30e92222fd1f8d0d45c4d6150ae17dcbcea70825298a2d511e1ab3f2597a9"
+ ],
+ "Conjectures.Goldbach.LocalLegendreDilationHyperbolaPanel": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreDilationHyperbolaPanel.lean",
+  "001d2bdda29d35385256b97bad5a61c73dcb8940a52522db6fe5a724f0a772d2"
+ ],
+ "Conjectures.Goldbach.LocalLegendreDilationFixedPanel": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreDilationFixedPanel.lean",
+  "87f44b7e9c05f186956141fe3108b70cded7330a4bb97eb534be9b3015ef8c53"
+ ],
+ "Conjectures.Goldbach.LocalLegendreDilationTensorSieve": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreDilationTensorSieve.lean",
+  "4d692a9473d17656377828b0fe9dc60ae2afa673da37ebbf35d2d86094a8a077"
+ ],
+ "Conjectures.Goldbach.LocalLegendreDilationPrimePanel": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreDilationPrimePanel.lean",
+  "86e06cbdced2002279d65d202813f72028007d0436cd10dc53230cf1b8f05782"
+ ],
+ "Conjectures.Goldbach.LocalLegendreDilationPrimePanelSaving": [
+  "local",
+  "lean/Conjectures/Goldbach/LocalLegendreDilationPrimePanelSaving.lean",
+  "438459a69e414fa50b3bd04dcf874669659c551a0d8bbb25c45cf8707dcedbf4"
+ ],
+ "RunSatsumaiwojimaFactor": [
+  "local",
+  "tools/legendre-certificates/RunSatsumaiwojimaFactor.lean",
+  "e1e4c0dbf70fd4156154bea166156e2201dce8423ec52984cf16fa28c0841782"
+ ],
+ "RunSatsumaiwojimaBlock": [
+  "local",
+  "tools/legendre-certificates/RunSatsumaiwojimaBlock.lean",
+  "81b336b84ee5af66bab69de6a2f297cc86f4f290144366ee85033c70c977606f"
+ ],
+ "RunSatsumaiwojimaResult": [
+  "local",
+  "tools/legendre-certificates/RunSatsumaiwojimaResult.lean",
+  "b372b05a8a65b46f0d708def485a214e42447a24bbb52e396dcd14592479e953"
+ ],
+ "RunNakakoshikiLight": [
+  "local",
+  "tools/legendre-certificates/RunNakakoshikiLight.lean",
+  "daeec19ebc887b1b78fb76e5064f2f0d28d09540771ce2eff98c8db82e277987"
+ ],
+ "RunNakakoshikiResult": [
+  "local",
+  "tools/legendre-certificates/RunNakakoshikiResult.lean",
+  "eecca6375b46c9b5f85aa31c827b62cbe59b022d3fe51799bd9c9a72bb3a3c64"
+ ],
+ "RunHiuchigatakeRows": [
+  "local",
+  "tools/legendre-certificates/RunHiuchigatakeRows.lean",
+  "cc0b0dfb0c8e926c2339918af21e2484f063b9f807ae6ca8dec4ba64ad4e67cd"
+ ],
+ "RunHiuchigatakeResult": [
+  "local",
+  "tools/legendre-certificates/RunHiuchigatakeResult.lean",
+  "b97e4a47bf9c16e5369d62a138692940d8d8dda68d60f9ac0ec33a410037c296"
+ ],
+ "RunUtoroLength": [
+  "local",
+  "tools/legendre-certificates/RunUtoroLength.lean",
+  "d43574e6b75334aa03010974823a68a361cb510709c0a9aa554ace89feadd58e"
+ ],
+ "RunUtoroBounds": [
+  "local",
+  "tools/legendre-certificates/RunUtoroBounds.lean",
+  "1171bf9583a04aa0982206d7014429c9c1a46ccbff4a22f1fc1424c606078eec"
+ ],
+ "RunUtoroResult": [
+  "local",
+  "tools/legendre-certificates/RunUtoroResult.lean",
+  "8e99df80dad4b0d8a7dac2a880c69368b8556e361b57a427a4610a19aac244ef"
+ ],
+ "RunTakamatsudakeLower": [
+  "local",
+  "tools/legendre-certificates/RunTakamatsudakeLower.lean",
+  "71c13f352dacd0fd3444b19167d14358aa67e152f3f9a3732189c8564851f50c"
+ ],
+ "RunNorikuraKogenScale": [
+  "local",
+  "tools/legendre-certificates/RunNorikuraKogenScale.lean",
+  "a9ec5981854b5dff8169c66244603273bcf68d2e68622c46602c44d9dc53e410"
+ ],
+ "RunNorikuraKogenRate": [
+  "local",
+  "tools/legendre-certificates/RunNorikuraKogenRate.lean",
+  "100f998a6337a539e67259832382c4ac534e4ca8db304e0aef513b7979d16d75"
+ ],
+ "RunNorikuraKogenSize": [
+  "local",
+  "tools/legendre-certificates/RunNorikuraKogenSize.lean",
+  "cb605a012c9395676228a8ce57f4cfc8b595c4aaa154ce6cbc20c4b5c05e6f45"
+ ],
+ "RunNorikuraKogenResult": [
+  "local",
+  "tools/legendre-certificates/RunNorikuraKogenResult.lean",
+  "90148063765d8024191ac7ebfa2316be80f7b56d954292fcdd3fc0c05c3b745a"
+ ],
+ "RunKurobegoroEndpoints": [
+  "local",
+  "tools/legendre-certificates/RunKurobegoroEndpoints.lean",
+  "2d2e14fbda5b2211b93ec5dfa3ad784689efeedb9ea3375aeea9b1edeb0c2cf2"
+ ],
+ "RunShibetsuRoot": [
+  "local",
+  "tools/legendre-certificates/RunShibetsuRoot.lean",
+  "c1f93583bd18f95e929d99cfb3ef79da3303f478c704204cd5c2460375aff639"
+ ],
+ "RunShibetsuResult": [
+  "local",
+  "tools/legendre-certificates/RunShibetsuResult.lean",
+  "87a7334d9128c04393c1d2ae43fb70ec51202c54259f93ac2dbc45968fafb1d5"
+ ],
+ "RunNotsukeReduce": [
+  "local",
+  "tools/legendre-certificates/RunNotsukeReduce.lean",
+  "0483fa8104054d4ff604b05044da2d1942b6641a5dca9c403c7ef4a518445a75"
+ ],
+ "RunNotsukeResult": [
+  "local",
+  "tools/legendre-certificates/RunNotsukeResult.lean",
+  "293bc5acaa51cfe5c0c9e3b4d0afd224c7e37e507199c05f546972c9a9ce1e71"
+ ],
+ "RunAkkeshiLog": [
+  "local",
+  "tools/legendre-certificates/RunAkkeshiLog.lean",
+  "d657a6415372160c29b58f66d5a454ea1aec5214c1befdf2fcfe46c2b128d190"
+ ],
+ "RunAkkeshiRate": [
+  "local",
+  "tools/legendre-certificates/RunAkkeshiRate.lean",
+  "4b520162495c9e2edb41bae9a7a4aa489e7eb31d237bba053a68af5c506cb1f5"
+ ],
+ "RunAkkeshiApplied": [
+  "local",
+  "tools/legendre-certificates/RunAkkeshiApplied.lean",
+  "c888aa8822b00f1086b9a792e0d32c037f2f6e17a84a221f49e92fe835257b29"
+ ]
+}

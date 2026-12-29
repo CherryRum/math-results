@@ -1,0 +1,26 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+'LehmerStepAudit.a339907_R1_H1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LehmerStepAudit.a215486_R1_H2_R1_H2_R1_H1' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built LehmerCases
+Built Residue
+ConjectureLab.LehmerTotient.thirty_one_le_of_three_dvd true
+ConjectureLab.LehmerTotient.thirty_one_le_of_large_index true
+ConjectureLab.LehmerTotient.fifteen_le_card true
+ConjectureLab.LehmerTotient.prime_of_card_le_fourteen true
+ConjectureLab.LehmerTotient.ten_pow_26_lt true
+ConjectureLab.LehmerTotient.prime_of_le_ten_pow_26 true
+LehmerStepAudit.a339907_R1_H1 true
+LehmerStepAudit.a215486_R1_H2_R1_H2_R1_H1 true
+LehmerResidue.small_rank true
+LehmerResidue.extra_at_fifteen true
+LehmerResidue.residue true
+Lean.ofReduceBool false
+Lean.ofReduceNat false
+RiemannHypothesis false
+riemannHypothesis false
+sorryAx false
+Dependency closure of 11 targets, 11122 declarations
+Axioms [Quot.sound, Classical.choice, propext]
+Empty kernel replay and declaration comparison passed for 11122 entries
+PASS 2 proof modules, 1 replay

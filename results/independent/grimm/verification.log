@@ -1,0 +1,42 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+'MorePrimeProjects.matching_iff_hall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MorePrimeProjects.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MorePrimeProjects.matching_iff_repeated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MorePrimeProjects.weight_hall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MorePrimeProjects.matching_of_peel_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MorePrimeProjects.fractional_hall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MorePrimeProjects.matching_of_peel_shortfall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MorePrimeProjects.grimm_of_shortfall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MorePrimeProjects.positive_shortfall_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MorePrimeProjects.strict_threshold_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MorePrimeProjects.interval524' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MorePrimeProjects.interval11744' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built Grimm
+MorePrimeProjects.matching_iff_hall true
+MorePrimeProjects.obstruction true
+MorePrimeProjects.matching_iff_repeated true
+MorePrimeProjects.weight_hall true
+MorePrimeProjects.matching_of_peel_weight true
+MorePrimeProjects.fractional_hall true
+MorePrimeProjects.matching_of_peel_shortfall true
+MorePrimeProjects.grimm_of_shortfall true
+MorePrimeProjects.positive_shortfall_example true
+MorePrimeProjects.strict_threshold_example true
+MorePrimeProjects.interval524 true
+MorePrimeProjects.interval11744 true
+MorePrimeProjects.Matching true
+MorePrimeProjects.factors true
+MorePrimeProjects.peel true
+MorePrimeProjects.share true
+MorePrimeProjects.weight true
+Finset.all_card_le_biUnion_card_iff_existsInjective' true
+Lean.ofReduceBool false
+Lean.ofReduceNat false
+RiemannHypothesis false
+riemannHypothesis false
+sorryAx false
+Dependency closure of 12 targets, 8243 declarations
+Axioms [Quot.sound, Classical.choice, propext]
+Empty kernel replay and declaration comparison passed for 8243 entries
+PASS 1 proof modules, 1 replay

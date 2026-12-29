@@ -1,0 +1,43 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Built ConjectureLab.LehmerTotient.PellTrace
+Built Products
+Built ConjectureLab.LehmerTotient.PellResidue
+Built Regulator
+Built Gaps
+Built Rank
+'TotientGap.minus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotientGap.plus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotientGap.minusGrowth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotientGap.plusGrowth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotientGap.uniformPell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotientGap.uniformNegativePell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotientGap.rates' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built Denominators
+Verified dependency chain of TotientGap.rates
+Verified dependency chain of TotientGap.uniformNegativePell
+Verified dependency chain of TotientGap.minusGrowth
+Verified dependency chain of TotientGap.uniformPell
+Verified dependency chain of TotientGap.plusGrowth
+TotientGap.minus true
+TotientGap.plus true
+TotientGap.minusGrowth true
+TotientGap.plusGrowth true
+TotientGap.uniformPell true
+TotientGap.uniformNegativePell true
+TotientGap.rates true
+ConjectureLab.LehmerTotient.PellCut.residue true
+ConjectureLab.LehmerTotient.PellCut.even_trace true
+TotientGap.Forms.witness true
+TotientGap.Close.bound true
+TotientGap.Pr.fourth true
+TotientGap.rank true
+RiemannHypothesis false
+Lean.ofReduceBool false
+Lean.ofReduceNat false
+riemannHypothesis false
+sorryAx false
+Dependency closure of 7 targets, 25411 declarations
+Axioms [Quot.sound, Classical.choice, propext]
+Empty kernel replay and declaration comparison passed for 25411 entries
+PASS 7 proof modules, 1 replay
