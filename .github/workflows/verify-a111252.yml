@@ -1,0 +1,108 @@
+name: Verify A111252 release ZIPs
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { variant: Standalone, lean: 4.33.1 }
+          - { variant: Standalone, lean: 4.36.0 }
+          - { variant: OMA, lean: 4.33.1 }
+    name: ${{ matrix.variant }} with Lean ${{ matrix.lean }}
+    env:
+      VARIANT: ${{ matrix.variant }}
+      LEAN_VERSION: ${{ matrix.lean }}
+      RELEASE: https://github.com/CherryRum/math-results/releases/download/squares-v1.1.0
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - name: Download public ZIPs and check hashes
+        run: |
+          for name in SHA256SUMS A111252-{Standalone-4.33.1,Standalone-4.36.0,OMA-4.33.1}.zip; do
+            curl --retry 4 -fsSL "$RELEASE/$name" -o "$name"
+          done
+          echo 'a74603e584d8b29ab89e43edc087b59dd7102fd60ad18aa85c40890589829b62  SHA256SUMS' | sha256sum -c -
+          sha256sum -c SHA256SUMS
+          unzip -q "A111252-Standalone-$LEAN_VERSION.zip" -d proof
+          (cd proof && sha256sum -c SHA256SUMS)
+          if [[ "$VARIANT" == OMA ]]; then
+            unzip -q "A111252-OMA-$LEAN_VERSION.zip" -d oma
+            (cd oma && sha256sum -c SHA256SUMS)
+          fi
+          sha256sum "A111252-$VARIANT-$LEAN_VERSION.zip" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Set up pinned Lean and Mathlib
+        working-directory: proof
+        run: |
+          curl --retry 4 -fsSL https://github.com/leanprover/elan/releases/download/v4.5.0/elan-x86_64-unknown-linux-gnu.tar.gz -o elan.tar.gz
+          echo '797beeb1244d07a6887942f85b32b5c03339c5a69adbb24ffa6ca747eb6bd5e4  elan.tar.gz' | sha256sum -c -
+          tar xzf elan.tar.gz elan-init
+          ./elan-init -y --default-toolchain none --no-modify-path
+          export PATH="$HOME/.elan/bin:$PATH"
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          test "$(cat lean-toolchain)" = "leanprover/lean4:v$LEAN_VERSION"
+          lean --version
+          # Fetch only the commits pinned in the release, without repository histories.
+          jq -r '.packages[] | [.name,.url,.rev] | @tsv' lake-manifest.json |
+          while read -r name url rev; do
+            dir=".lake/packages/$name"
+            git init -q "$dir"
+            git -C "$dir" remote add origin "$url"
+            git -C "$dir" fetch -q --depth=1 origin "$rev"
+            git -C "$dir" checkout -q --detach "$rev"
+          done
+          lake exe cache get
+          lake env lean --version
+          df -h .
+
+      - name: Compile from ZIP and replay the complete proof in an empty kernel
+        if: matrix.variant == 'Standalone'
+        working-directory: proof
+        run: |
+          sh check.sh | tee check.log
+          grep -Fx 'OMA.solution true' check.log
+          grep -Fx 'sorryAx false' check.log
+          msg=$(grep -F 'Empty kernel replay and declaration comparison passed for' verification.log)
+          grep -Fx "$msg" check.log >> "$GITHUB_STEP_SUMMARY"
+          grep -F 'Axioms [' check.log >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Recheck the OMA file with the upstream lint and statement guard
+        if: matrix.variant == 'OMA'
+        run: |
+          export ELAN_TOOLCHAIN="$(cat proof/lean-toolchain)"
+          export LEAN_PATH="$PWD/oma:$(cd proof && lake env printenv LEAN_PATH)"
+          cd oma
+          upstream=https://raw.githubusercontent.com/lefttosolve2/open-math-agents/679dbb7dac523501765353a59093f935ac9ae432
+          mkdir -p tools data statements OMAStatements
+          for f in tools/{lint.py,large_proofs.txt,oma_guard.lean} statements/oeis-a111252.lean data/{catalog,extra,extra2,twins,placeholders}.json; do
+            curl --retry 4 -fsSL "$upstream/$f" -o "$f"
+          done
+          jq -r '.sha256 | to_entries[] | "\(.value)  \(.key)"' guard.json | sha256sum -c -
+          python3 -I tools/lint.py proofs/oeis-a111252.lean data/catalog.json | tee actual-lint.json
+          jq -e '.ok == true and .theorem == "OMA.solution"' actual-lint.json
+          # The statement file has an upstream placeholder. Only its type may be used.
+          cp statements/oeis-a111252.lean OMAStatements/S_oeis_a111252.lean
+          lean -o OMAStatements/S_oeis_a111252.olean OMAStatements/S_oeis_a111252.lean
+          {
+            head -1 proofs/oeis-a111252.lean
+            tail -n +2 tools/oma_guard.lean
+            tail -n +2 proofs/oeis-a111252.lean
+            echo '#oma_guard proof OMA.solution @OMA.S_oeis_a111252.main'
+            echo '#print axioms _root_.OMA.solution'
+          } > Guarded.lean
+          lean -j4 --json Guarded.lean | tee messages.jsonl
+          jq -s -e --slurpfile expected guard.json '
+            all(.[]; .severity != "error") and
+            (.[-2:] | map(.data)) == $expected[0].messages
+          ' messages.jsonl
+          tail -2 messages.jsonl | jq -r .data >> "$GITHUB_STEP_SUMMARY"
+          echo 'Independent GitHub run. No submission to Left to Solve.' >> "$GITHUB_STEP_SUMMARY"
