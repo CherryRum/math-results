@@ -1,0 +1,35 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+'LocalLegendre.RunNori.log_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunNori.count_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunNori.nth_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'History.Parity.rise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'History.Parity.prime_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'History.Parity.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'History.Parity.ratio_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built Parity
+Verified dependency chain of History.Parity.ratio_limit
+Verified dependency chain of History.Parity.prime_le
+History.Parity.add_counts true
+History.Parity.criterion true
+History.Parity.evenGap true
+History.Parity.odd_le true
+History.Parity.prime_le true
+History.Parity.toll true
+History.Parity.bound true
+History.Parity.root_limit true
+History.Parity.density true
+History.Parity.ratio_limit true
+History.Parity.rise true
+LocalLegendre.RunNori.nth_limit true
+Nat.isEquivalent_primeCounting true
+Lean.ofReduceBool false
+Lean.ofReduceNat false
+riemannHypothesis false
+PrimeGaps.realWeil_of_RH false
+RiemannHypothesis false
+sorryAx false
+Dependency closure of 11 targets, 72227 declarations
+Axioms [Quot.sound, Classical.choice, propext]
+Empty kernel replay and declaration comparison passed for 72227 entries
+PASS 1 proof module, 1 replay

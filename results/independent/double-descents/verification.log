@@ -1,0 +1,34 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+'Audit.Zhu.ratios_reversed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.Zhu.all_words' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.Zhu.no_duplicates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Audit.Zhu.count2' depends on axioms: [propext]
+'Audit.Zhu.count3' depends on axioms: [propext]
+'Audit.Zhu.count4' depends on axioms: [propext]
+'Audit.Zhu.count5' depends on axioms: [propext]
+'Audit.Zhu.count6' depends on axioms: [propext]
+'Audit.Zhu.counterexample' depends on axioms: [propext]
+Built Zhu
+Audit.Zhu.all_words true
+Audit.Zhu.no_duplicates true
+Audit.Zhu.count2 true
+Audit.Zhu.count3 true
+Audit.Zhu.count4 true
+Audit.Zhu.count5 true
+Audit.Zhu.count6 true
+Audit.Zhu.counterexample true
+Audit.Zhu.ratios_reversed true
+Audit.Zhu.centers true
+Audit.Zhu.words true
+Audit.Zhu.d true
+Audit.Zhu.EvenBranch true
+Lean.ofReduceBool false
+Lean.ofReduceNat false
+RiemannHypothesis false
+riemannHypothesis false
+sorryAx false
+Dependency closure of 9 targets, 5725 declarations
+Axioms [Quot.sound, Classical.choice, propext]
+Empty kernel replay and declaration comparison passed for 5725 entries
+PASS 1 proof modules, 1 replay

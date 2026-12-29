@@ -1,0 +1,31 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+'TotientNeighbor.even_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotientNeighbor.decrease' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotientNeighbor.at_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotientNeighbor.rise_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotientNeighbor.equality_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotientNeighbor.only_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TotientNeighbor.not_infinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built TotientNeighbor
+TotientNeighbor.even_bound true
+TotientNeighbor.odd_prime_bound true
+TotientNeighbor.decrease true
+TotientNeighbor.at_three true
+TotientNeighbor.rise_iff true
+TotientNeighbor.equality_iff true
+TotientNeighbor.only_two true
+TotientNeighbor.not_infinite true
+Nat.totient true
+Nat.totient_prime true
+Nat.totient_two_mul_of_even true
+Nat.totient_two_mul_of_odd true
+Lean.ofReduceBool false
+Lean.ofReduceNat false
+RiemannHypothesis false
+riemannHypothesis false
+sorryAx false
+Dependency closure of 8 targets, 8629 declarations
+Axioms [Quot.sound, Classical.choice, propext]
+Empty kernel replay and declaration comparison passed for 8629 entries
+PASS 1 proof module, 1 replay

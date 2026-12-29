@@ -1,33 +1,65 @@
-# 数学成果
+# 数学研究与 Lean 证明
 
-**Yulin Liu · 独立研究者**　[English](README.md)
+**Yulin Liu**　独立研究者　[English](README.md)　[全部版本](https://github.com/CherryRum/math-results/releases)
 
-这里按研究问题收录可公开的结果。每个版本都附有源码、复验方法、参考文献和结论的适用范围。
+## 素数与排列三则
 
-## [本次发布的 11 个 ZIP](https://github.com/CherryRum/math-results/releases/tag/studies-v1.0.0)
+[中英对照 PDF](results/independent/Three-notes.pdf)　[十一组证明目录](results/independent/README.zh-CN.md)　[下载本版源码和核验记录](https://github.com/CherryRum/math-results/releases/tag/studies-v1.1.0)
 
-### 八组可以独立复验的结果
+### 01　[连续三个素数给出的余数](results/independent/prime-remainders/README.zh-CN.md)
 
-[每组都有单独下载链接](results/independent)。八组均用 Lean 4.36.0 编译，在空内核中重放各自目标的依赖并逐项比对，都不依赖黎曼猜想。建议先读前三组，每一组都回答了一个完整的分类或最值问题。
+依次取连续三个素数，将前两个的乘积除以第三个。前五个余数为 $1,1,2,12,7$。奇数项与偶数项的个数之比从第 4 项的 $1$ 升至第 5 项的 $3/2$。继续往后，这个比值会趋于多少？
 
-| 成果 | 证明了什么 |
-|---|---|
-| [傅里叶变换与带限函数](results/independent/fourier) | 指定函数类中，归一化区间外正质量的下确界为 $\max(1-2d,0)$。仅在 $d=1/2$ 时无法取得，逼近临界值的代价首项常数为 $1/(4\pi)$。 |
-| [Mandal 修正欧拉函数](results/independent/mandal) | 对每个非负整数 $q$，方程 $\varphi^+(n)+q=2p$ 有无穷多组解的充要条件是 $q\not\equiv2\pmod4$，其中 $p$ 为素数。还给出了允许 $q$ 随范围增长的计数下界。 |
-| [Pell 方程的乘数分类](results/independent/pell) | 当 $x^2-2y^2=1$ 且 $\varphi(x)\mid my$ 时，非平凡自然数解只有 $(3,2)$ 的充要条件是 $4\nmid m$ 且 $6\nmid m$。 |
-| [欧拉函数商的分母](results/independent/denominators) | $(n^2-1)/\varphi(n)^2$ 和 $(n^2+1)/\varphi(n)^2$ 约分后的分母都趋于无穷。 |
-| [一个消失矩下的最优积分](results/independent/one-moment) | 求出余弦、双曲余弦和指数三种核的积分最大值及其对偶最小值，构造了取到等号的函数。 |
-| [随机拆分与线性恢复](results/independent/marked-cycles) | 在递归拆分模型里，标记长度预算从 $n-2$ 增至 $n-1$，最优平均绝对误差从 $1/n$ 降为零。 |
-| [Lehmer 必要条件](results/independent/lehmer) | 合数反例必须大于 $10^{26}$，至少有 15 个不同的素因子，且除以 131072 余 1。仍有更大范围待排除。 |
-| [Grimm 匹配判据](results/independent/grimm) | 删去有独占素因子的行后，若剩余各行的权重总缺口小于 1，即可为原来各数分配不同的素因子。尚未证明所有合数段都满足这个条件。 |
+从 $p_0=2$ 开始给素数编号，记前 $N$ 个余数中奇数和偶数的个数为 $O_N$ 和 $E_N$。我们证明了
 
-### 平方区间扩展、素数间隔与网站提交
+$$
+O_N\le 4\sqrt{p_{N+1}},\qquad
+\lim_{N\to\infty}\frac{O_N}{E_N}=0.
+$$
 
-[平方区间扩展](results/square-row-applications/README.zh-CN.md)复用 A111252 的证明，不依赖黎曼猜想。把 $(k^2,(k+1)^2)$ 叫作第 $k$ 行。固定一个既约剩余类，取其中 $2N<p\le4N$ 的素数。对几乎所有这样的 $p$，从 $\lfloor p/2\rfloor$ 和 $p$ 开始的两组行，直到平移 $\lfloor N^{1/5}\rfloor$ 为止，每一行都含有素数。还能证明任给固定 $K$，有无穷多对相邻素数的平方之间至少有 $K$ 个素数。此处不能把“无穷多对”换成“每一对”。
+这个估计允许出现无穷多个奇数项。
 
-[素数间隔应用](results/prime-gap-applications/README.zh-CN.md)涵盖 Erdős 233 的四次对数上界、Baker–Harman–Pintz 的 0.525 指数和 Erdős 462。独立推论把分析估计列为前提，完整应用接入第三方 RH 形式化。完整依赖沿用编译缓存做了公理审计，尚未从零重放。
+### 02　[七阶排列中的双下降](results/independent/double-descents/README.zh-CN.md)
 
-[网站提交清单](results/left-to-solve-steps)列出七份通过网站检查器本地核验的 Lean 4.33.1 文件。其中 A339907 的一份分题证明以及 Lehmer、Grimm 的两份归约已通过 [PR #403124](https://github.com/lefttosolve2/open-math-agents/pull/403124) 提交。归约把目标化为若干条件，仍须逐一证明。网站收录状态以实际合并记录为准。
+若 $w_{i-1}>w_i>w_{i+1}$，就说排列在位置 $i$ 有双下降。对 $1$ 至 $7$ 的所有排列，按唯一双下降出现的位置计数，依次得到
+
+$$
+\begin{array}{c|rrrrr}
+i&2&3&4&5&6\\\hline
+d(7,i)&426&363&462&363&426
+\end{array}
+$$
+
+因而 $426/363<462/363$，与 Zhu 猜想 6.3 的偶数分支方向相反。Yufeng Liu 的预印本也列出了同一例外。这里用 Lean 核验了全部 $5\,040$ 个排列。
+
+### 03　[素数及其后继数的欧拉函数值](results/independent/totient-neighbors/README.zh-CN.md)
+
+对素数 $p$，普通欧拉函数从 $p$ 到 $p+1$ 只在 $p=2$ 时增大，在 $p=3$ 时相等，在 $p>3$ 时减小。这个区别关系到如何读 Mandal 论文中的一个式子。以 $p=5$ 为例，普通函数和修正函数的变化方向恰好相反。
+
+$$
+\begin{aligned}
+\varphi(5)&=4>2=\varphi(6),\\
+\varphi^+(5)&=5<6=\varphi^+(6).
+\end{aligned}
+$$
+
+## 其他独立证明
+
+以下八组与上面三则均可单独复验，全部使用 Lean 4.36.0，不依赖黎曼猜想。
+
+**傅里叶分析与积分**　[带限函数的正部积分](results/independent/fourier/README.zh-CN.md)给出下确界 $\max(1-2d,0)$，并刻画临界半径 $d=1/2$ 附近的极值行为。[消失矩问题](results/independent/one-moment/README.zh-CN.md)求出余弦、双曲余弦和指数三个核的积分极值。
+
+**欧拉函数与丢番图方程**　[修正欧拉函数](results/independent/mandal/README.zh-CN.md)和[佩尔方程](results/independent/pell/README.zh-CN.md)分别给出无穷多解及唯一解的参数条件。[既约分母](results/independent/denominators/README.zh-CN.md)研究两个欧拉函数商的增长。[Lehmer 问题](results/independent/lehmer/README.zh-CN.md)给出合数反例的大小、素因子个数与同余限制。
+
+**组合与概率**　[随机拆分](results/independent/marked-cycles/README.zh-CN.md)确定线性恢复误差何时降为零。[Grimm 匹配判据](results/independent/grimm/README.zh-CN.md)给出连续合数能分配到互异素因子的充分条件。
+
+## 素数间隔与平方区间
+
+[平方区间扩展](results/square-row-applications/README.zh-CN.md)复用 A111252 的证明。固定一个既约剩余类。对其中几乎所有满足 $2N<p\le4N$ 的素数 $p$，从 $\lfloor p/2\rfloor$ 和 $p$ 开始的两组平方区间，直到平移 $\lfloor N^{1/5}\rfloor$ 为止，每个区间都含有素数。
+
+[素数间隔应用](results/prime-gap-applications/README.zh-CN.md)讨论 Erdős 233 的四次对数上界、Baker–Harman–Pintz 的 0.525 指数和 Erdős 462。独立推论明列所需的分析估计。完整应用使用第三方黎曼猜想形式化，沿用编译缓存核查了公理依赖，尚未从零重放。
+
+[网站分题与归约](results/left-to-solve-steps/README.zh-CN.md)收录七份通过本地检查的 Lean 4.33.1 文件，其中三份见 [PR #403124](https://github.com/lefttosolve2/open-math-agents/pull/403124)。
 
 ## P-0117 · 几乎所有短区间都含有素数
 

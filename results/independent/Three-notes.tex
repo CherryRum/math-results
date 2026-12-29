@@ -1,0 +1,92 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,top=19mm,bottom=19mm,left=22mm,right=22mm]{geometry}
+\usepackage{fontspec,amsmath,amssymb,xcolor,hyperref}
+\setmainfont{Palatino}
+\newfontfamily\zh{Songti SC}
+\newfontfamily\headzh{PingFang SC}
+\newfontfamily\headen{Helvetica Neue}
+\newfontfamily\mono{Menlo}
+\definecolor{ink}{HTML}{142C3B}
+\definecolor{link}{HTML}{006A61}
+\definecolor{mid}{HTML}{435D68}
+\definecolor{rulec}{HTML}{B4C7C7}
+\hypersetup{colorlinks=true,urlcolor=link,pdftitle={Three notes on primes and permutations},pdfauthor={Yulin Liu},pdfsubject={Lean 4.36.0}}
+\pagestyle{empty}
+\raggedbottom
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\newcommand{\edition}{https://github.com/CherryRum/math-results/tree/studies-v1.1.0/results/independent/}
+\newcommand{\source}[2]{\href{\edition#1}{#2}}
+\newcommand{\linebar}{\par\noindent{\color{rulec}\rule{\linewidth}{0.45pt}}\par}
+\newcommand{\startpage}[2]{{\mono\fontsize{9}{12}\selectfont\color{mid}YULIN LIU\hfill LEAN 4.36.0\quad / \quad 2026.12.29}\par\vspace{10pt}
+ {\fontsize{22}{29}\selectfont\bfseries #1\par}\vspace{3pt}
+ {\fontsize{10}{14}\selectfont\color{mid}#2\par}\vspace{4pt}\linebar}
+\newcommand{\statpair}[2]{\makebox[15pt][r]{#1}\quad/\quad\makebox[33pt][r]{#2}}
+\newcommand{\entry}[4]{\par\vspace{9pt}\noindent
+ \makebox[29pt][l]{\mono\color{link}\fontsize{10}{16}\selectfont #1}
+ {\fontsize{14}{19}\selectfont\bfseries\source{#2}{#3}}\hfill
+ {\mono\fontsize{8.5}{12}\selectfont\color{mid}#4}\par\vspace{5pt}}
+\newcommand{\counts}{\[
+ \begin{array}{c|rrrrr}
+ i&2&3&4&5&6\\\hline
+ d(7,i)&426&363&462&363&426
+ \end{array}\qquad\qquad
+ \frac{426}{363}<\frac{462}{363}.
+\]}
+\newcommand{\footnoteinfo}[2]{\par\vfill\linebar\vspace{5pt}{\fontsize{9}{13}\selectfont\color{mid}#1\hfill{\mono #2}\par}}
+\newcommand{\ratio}{\[
+   O_N\le 4\sqrt{p_{N+1}},\qquad\quad
+   \lim_{N\to\infty}\frac{O_N}{E_N}=0 .
+\]}
+\newcommand{\totient}{\[
+ \varphi(2)<\varphi(3)=\varphi(4),\qquad
+ \varphi(p+1)\le\frac{p+1}{2}<p-1=\varphi(p)\quad (p>3).
+\]}
+\newcommand{\displays}{\setlength{\abovedisplayskip}{9pt}\setlength{\belowdisplayskip}{9pt}
+ \setlength{\abovedisplayshortskip}{7pt}\setlength{\belowdisplayshortskip}{7pt}}
+\begin{document}
+\color{ink}
+\begingroup
+\zh\fontsize{11}{18.5}\selectfont\displays
+\XeTeXlinebreaklocale "zh"
+\XeTeXlinebreakskip=0pt plus 0.5pt
+\startpage{\headzh 素数与排列三则}{正文标题链接至证明及复验记录。右侧依次列出目标定理数和内核重放的声明数。}
+\entry{01}{prime-remainders}{\headzh 连续三个素数给出的余数}{\statpair{11}{72,227}}
+从 $p_0=2$ 开始，依次取连续三个素数，计算余数
+$r_i=(p_i p_{i+1})\bmod p_{i+2}$。在前 $N$ 个余数中，奇数与偶数的个数分别记为 $O_N$ 和 $E_N$。
+\href{https://math.stackexchange.com/questions/2711319/why-this-behaviour-of-primes}{\headen Shalom} 在 2018 年问，奇数项与偶数项的个数之比趋于多少？
+\ratio
+设 $x<y<z$ 是这三个素数。若 $(z-x)(z-y)<z$，余数就等于这个偶数。否则，
+$z\le (z-x)^2$，故 $\sqrt z-\sqrt x\ge 1/2$。把这些平方根之差沿素数列求和，中间各项相消，就得到上界。再用素数定理便得到极限。这个估计仍允许出现无穷多个奇数项。
+\par\vfill
+\entry{02}{double-descents}{\headzh 七阶排列中的双下降}{\statpair{9}{5,725}}
+若排列满足 $w_{i-1}>w_i>w_{i+1}$，则在位置 $i$ 有一次双下降。记 $d(n,i)$ 为仅在位置 $i$ 有双下降的排列数。\href{https://arxiv.org/pdf/1910.12818v2\#page=13}{\headen Zhu} 的猜想 6.3 在 $n=7$、$i=2$ 时要求下式左边较大。对全部 $5\,040$ 个排列逐一计数，结果恰好相反。
+\counts
+两边的分母相同，故只需比较 $426$ 和 $462$。\href{https://aixiv.online/abs/2612.10947}{\headen Yufeng Liu} 的预印本也列出了这一例外。这里仅核验这个反例。
+\par\vfill
+\entry{03}{totient-neighbors}{\headzh 从素数到它的后继数}{\statpair{8}{8,629}}
+对素数 $p$，欧拉函数值从 $p$ 到 $p+1$ 只在 $p=2$ 时增加。若 $p$ 是奇素数，与偶数 $p+1$ 互素的剩余类只能由奇数代表。因此
+\totient
+\href{https://nntdm.net/papers/nntdm-31/NNTDM-31-4-899-907.pdf\#page=8}{\headen Mandal} 论文第 906 页定理 2.12 前的一句叙述使用了普通欧拉函数 $\varphi$。同页的问题 6 使用修正函数 $\varphi^+$。两者在 $p=5$ 时变化相反，$\varphi(5)>\varphi(6)$，而 $\varphi^+(5)<\varphi^+(6)$。
+\footnoteinfo{三则证明均不依赖黎曼猜想。{\headen OpenAI Codex} 协助了形式化、核验和写作。}{01 / 02}
+\endgroup
+\newpage
+\begingroup\fontsize{10.9}{16}\selectfont\displays
+\startpage{Three notes on primes and permutations}{Titles link to the proofs. The figures at right count theorem targets and declarations replayed.}
+\entry{01}{prime-remainders}{Remainders from three consecutive primes}{\statpair{11}{72,227}}
+Number the primes starting at $p_0=2$ and put $r_i=(p_i p_{i+1})\bmod p_{i+2}$. Let $O_N$ and $E_N$ count odd and even terms among the first $N$ remainders. In 2018, \href{https://math.stackexchange.com/questions/2711319/why-this-behaviour-of-primes}{Shalom} asked about the limit of their ratio. A finite bound gives the answer.
+\ratio
+Write $x<y<z$ for the three primes. If $(z-x)(z-y)<z$, the remainder equals this even product. Otherwise $z\le (z-x)^2$, so $\sqrt z-\sqrt x\ge 1/2$. Summing the differences of square roots along the primes gives a telescoping sum and hence the bound. The prime number theorem gives the limit. The bound does not imply that the odd terms eventually disappear.
+\par\vfill
+\entry{02}{double-descents}{Double descents on seven letters}{\statpair{9}{5,725}}
+A double descent at $i$ means $w_{i-1}>w_i>w_{i+1}$. Let $d(n,i)$ count permutations whose only double descent is at $i$. For $n=7$ and $i=2$, \href{https://arxiv.org/pdf/1910.12818v2\#page=13}{Zhu's Conjecture 6.3} predicts that the first ratio below is larger. Enumerating all $5{,}040$ permutations gives the reverse inequality.
+\counts
+The denominators coincide, so the comparison reduces to $426<462$. The same case appears in \href{https://aixiv.online/abs/2612.10947}{Yufeng Liu's preprint}. This note verifies just this counterexample.
+\par\vfill
+\entry{03}{totient-neighbors}{The totient at a prime and its successor}{\statpair{8}{8,629}}
+The only prime $p$ for which Euler's totient increases from $p$ to $p+1$ is 2. If $p$ is odd, every integer coprime to $p+1$ must be odd. Thus
+\totient
+The sentence preceding Theorem 2.12 on \href{https://nntdm.net/papers/nntdm-31/NNTDM-31-4-899-907.pdf\#page=8}{page 906 of Mandal's paper} uses the ordinary totient $\varphi$. Question 6 on the same page uses the modified totient $\varphi^+$. At $p=5$ they move in opposite directions, with $\varphi(5)>\varphi(6)$ and $\varphi^+(5)<\varphi^+(6)$.
+\footnoteinfo{All three proofs are independent of RH. OpenAI Codex assisted with formalization, checks and writing.}{02 / 02}
+\endgroup
+\end{document}

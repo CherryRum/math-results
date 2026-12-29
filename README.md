@@ -1,27 +1,63 @@
-# Mathematical results · 数学成果
+# Mathematical studies in Lean
 
-Selected research by **Yulin Liu**, independent researcher. Each entry has a dated release with source files, verification instructions and a statement of scope. [中文说明](README.zh-CN.md)
+**Yulin Liu** · Independent researcher · [中文](README.zh-CN.md) · [Releases](https://github.com/CherryRum/math-results/releases)
 
-## Lean studies · [Download the 11 archives](https://github.com/CherryRum/math-results/releases/tag/studies-v1.0.0)
+## Three notes on primes and permutations
 
-The [eight stand-alone studies](results/independent) include proof sources, dependency pins, scripts and empty-kernel replay logs. None uses the Riemann hypothesis. The first three give exact classifications or sharp extrema.
+[Bilingual PDF](results/independent/Three-notes.pdf) · [Eleven independent proofs](results/independent) · [Source and verification archives](https://github.com/CherryRum/math-results/releases/tag/studies-v1.1.0)
 
-| Study | Scope |
-|---|---|
-| [Bandlimited functions](results/independent/fourier) | Exterior positive mass has sharp infimum $\max(1-2d,0)$, unattained only at $d=1/2$. The critical cost has leading constant $1/(4\pi)$. |
-| [Mandal's modified totient](results/independent/mandal) | For $q\ge0$, infinitely many solutions to $\varphi^+(n)+q=2p$ with prime $p$ exist exactly for $q\not\equiv2\pmod4$. |
-| [Pell multipliers](results/independent/pell) | For $x^2-2y^2=1$ with $\varphi(x)\mid my$, uniqueness of the nontrivial natural solution is equivalent to $4\nmid m$ and $6\nmid m$. |
-| [Totient denominators](results/independent/denominators) | Both reduced denominators of $(n^2\pm1)/\varphi(n)^2$ tend to infinity. |
-| [One vanishing moment](results/independent/one-moment) | Exact values and attainment for three constrained integral problems and their duals. |
-| [Marked parts](results/independent/marked-cycles) | In a recursive splitting model, one additional unit in the marking budget changes the optimal linear recovery error from $1/n$ to zero. |
-| [Lehmer restrictions](results/independent/lehmer) | A composite counterexample must exceed $10^{26}$, have at least 15 distinct prime factors and equal 1 modulo 131072. |
-| [Grimm matchings](results/independent/grimm) | A sufficient criterion via fractional weights. Its applicability to all composite runs is open. |
+### 01　[Remainders from three consecutive primes](results/independent/prime-remainders)
 
-### Three companion archives
+Multiply two consecutive primes and divide by the next prime. The first five remainders are $1,1,2,12,7$. The ratio of odd to even terms rises from $1$ to $3/2$ at the fifth term. What happens to this ratio in the limit?
 
-- [Square intervals](results/square-row-applications) · For almost every prime $2N<p\le4N$ in a fixed reduced residue class, both blocks of square intervals starting at $\lfloor p/2\rfloor$ and $p$ contain a prime in each row through offset $\lfloor N^{1/5}\rfloor$. This extends the A111252 project without RH. It implies an infinitely-often version of Brocard's conjecture.
-- [Prime-gap applications](results/prime-gap-applications) · Erdős 233 (fourth-log bound), Erdős 462 and the 0.525 exponent. The archive separates conditional implications from the applications linked to a third-party RH development.
-- [Left to Solve](results/left-to-solve-steps) · Seven local checker records using Lean 4.33.1. [PR #403124](https://github.com/lefttosolve2/open-math-agents/pull/403124) submits one subproblem proof and two reductions.
+Number the primes starting at $p_0=2$. If $O_N$ and $E_N$ count odd and even remainders among the first $N$ terms, then
+
+$$
+O_N\le 4\sqrt{p_{N+1}},\qquad
+\lim_{N\to\infty}\frac{O_N}{E_N}=0.
+$$
+
+The estimate leaves open the possibility of infinitely many odd terms.
+
+### 02　[Double descents on seven letters](results/independent/double-descents)
+
+A double descent at $i$ means $w_{i-1}>w_i>w_{i+1}$. Counting the permutations on seven letters with a single double descent according to its position gives
+
+$$
+\begin{array}{c|rrrrr}
+i&2&3&4&5&6\\\hline
+d(7,i)&426&363&462&363&426
+\end{array}
+$$
+
+The inequality $426/363<462/363$ reverses the prediction in the even branch of Zhu’s Conjecture 6.3. Yufeng Liu’s preprint identifies the same exception. Lean checks all $5{,}040$ permutations here.
+
+### 03　[Euler’s totient at a prime and its successor](results/independent/totient-neighbors)
+
+The ordinary totient increases from $p$ to $p+1$ only for the prime $p=2$. It stays constant at $p=3$ and decreases for every prime $p>3$. This distinction clarifies a formula in Mandal’s paper. At $p=5$ the ordinary and modified totients move in opposite directions.
+
+$$
+\begin{aligned}
+\varphi(5)&=4>2=\varphi(6),\\
+\varphi^+(5)&=5<6=\varphi^+(6).
+\end{aligned}
+$$
+
+## Other independent proofs
+
+All eleven studies use Lean 4.36.0. Each can be checked separately without assuming the Riemann hypothesis.
+
+**Fourier analysis and integration.** The [bandlimited function problem](results/independent/fourier) has sharp infimum $\max(1-2d,0)$ with a transition at $d=1/2$. The [vanishing moment problem](results/independent/one-moment) gives exact extrema for cosine, hyperbolic cosine and exponential kernels.
+
+**Totients and Diophantine equations.** The [modified totient equation](results/independent/mandal) and [Pell equation](results/independent/pell) give parameter classifications for infinitude and uniqueness, respectively. The [denominator estimates](results/independent/denominators) treat two totient quotients. The [Lehmer bounds](results/independent/lehmer) restrict the size, prime factors and residue of a hypothetical composite solution.
+
+**Combinatorics and probability.** The [recursive splitting model](results/independent/marked-cycles) has a sharp threshold for exact linear recovery. The [Grimm matching criterion](results/independent/grimm) gives a sufficient condition for assigning distinct prime divisors to consecutive composites.
+
+## Square intervals and prime gaps
+
+- [Square intervals](results/square-row-applications) · For almost every prime $2N<p\le4N$ in a fixed reduced residue class, both blocks starting at $\lfloor p/2\rfloor$ and $p$ contain a prime in each row through offset $\lfloor N^{1/5}\rfloor$. The proof extends the A111252 development without RH.
+- [Prime-gap applications](results/prime-gap-applications) · Erdős 233 (fourth-log bound), Erdős 462 and the 0.525 exponent. The linked proofs use a third-party RH development. The audit reused cached dependencies. The standalone implications were replayed in an empty kernel.
+- [Left to Solve](results/left-to-solve-steps) · Seven files passed the local checker for Lean 4.33.1. [PR #403124](https://github.com/lefttosolve2/open-math-agents/pull/403124) contains one subproblem proof and two reductions.
 
 ## Earlier releases
 
