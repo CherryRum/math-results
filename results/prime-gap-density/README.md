@@ -38,7 +38,11 @@ lake exe cache get
 sh check.sh
 ```
 
-For the larger Lean 4.36.0 build, see [source reconstruction](full-4.36.0/deps/) and the [local audit](full-4.36.0/verification.log). The build uses external repositories pinned by revision and content hashes. For this audit all 1,003 source dependencies were matched, the 36 local modules and the final theorem were recompiled, and cached third-party compiled objects were reused. The two theorem closures together contain 221,457 declarations. Only `propext`, `Classical.choice` and `Quot.sound` were found as axioms. This is a local formal verification record. It does not establish independent peer review or a site verdict.
+For the larger Lean 4.36.0 build, see [source reconstruction](full-4.36.0/deps/) and the [local audit](full-4.36.0/verification.log). The build uses external repositories pinned by revision and content hashes. For this audit 1,003 source dependencies outside Mathlib and its packages were matched, the 36 local modules and the final theorem were recompiled, and cached third-party compiled objects were reused. The two theorem closures together contain 221,457 declarations. All were replayed in an empty Lean kernel and compared to the originals. Only `propext`, `Classical.choice` and `Quot.sound` were found as axioms. This is a local formal verification record. It does not establish independent peer review or a site verdict.
+
+## Website submission
+
+[PR #402890](https://github.com/lefttosolve2/open-math-agents/pull/402890) contains the R2 reduction, which received an [accepted checker verdict](oma/R2.official-verdict.json). Only the hypothesis H1 has a direct proof in the website format. The analytic H2 input remains separate.
 
 ## Related work
 

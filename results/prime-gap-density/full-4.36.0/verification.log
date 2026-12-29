@@ -91,3 +91,4 @@ PrimeGaps.Wings.high_small false
 sorryAx false
 Dependency closure of 2 targets, 221457 declarations
 Axioms [Quot.sound, Classical.choice, propext]
+Empty kernel replay and declaration comparison passed for 221457 entries

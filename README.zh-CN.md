@@ -6,7 +6,7 @@
 
 ## P-0117 · 几乎所有短区间都含有素数
 
-[中文说明](results/prime-gap-density/README.zh-CN.md) · [独立 Lean 证明](results/prime-gap-density/lean-4.33.1/MomentToIntervals.lean) · [完整版及上游依赖](results/prime-gap-density/full-4.36.0) · [网站版](results/prime-gap-density/oma)
+[中文说明](results/prime-gap-density/README.zh-CN.md) · [复验包 ZIP](https://github.com/CherryRum/math-results/releases/download/p0117-v1.0.0/P0117-Lean.zip) · [独立 Lean 证明](results/prime-gap-density/lean-4.33.1/MomentToIntervals.lean) · [完整版及上游依赖](results/prime-gap-density/full-4.36.0) · [网站版](results/prime-gap-density/oma)
 
 把不含素数的起点按相邻素数间隔计数，就能从间隔二阶矩估计推出原题。独立版明示这个条件，完整版使用第三方 RH 证明。这里记录形式化和核验过程，不主张首证。
 

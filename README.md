@@ -6,7 +6,7 @@ Selected research by **Yulin Liu**, independent researcher. Each entry has a dat
 
 | Result | What is verified | Downloads |
 |---|---|---|
-| [P-0117 · Primes in almost all short intervals](results/prime-gap-density) | A finite gap count and a Mathlib-only implication from a second-moment bound. The linked proof uses a third-party RH development | [Lean 4.33.1](results/prime-gap-density/lean-4.33.1) · [Lean 4.36.0](results/prime-gap-density/full-4.36.0) · [Website files](results/prime-gap-density/oma) |
+| [P-0117 · Primes in almost all short intervals](results/prime-gap-density) | A finite gap count and a Mathlib-only implication from a second-moment bound. The linked proof uses a third-party RH development | [ZIP](https://github.com/CherryRum/math-results/releases/download/p0117-v1.0.0/P0117-Lean.zip) · [Lean 4.33.1](results/prime-gap-density/lean-4.33.1) · [Lean 4.36.0](results/prime-gap-density/full-4.36.0) · [Website files](results/prime-gap-density/oma) |
 | [Prime widths of occupied intervals between consecutive squares](results/prime-square-intervals) | Infinitely many contributing primes in A111252, a corresponding result for A111213, and simultaneous translates in fixed reduced residue classes | [Note](results/prime-square-intervals/paper/Hilliard-EN.pdf) · [Full Lean 4.36.0 ZIP](https://github.com/CherryRum/math-results/releases/download/squares-v1.0.0/Hilliard-Lean-4.36.0.zip) |
 
 ### A111252 in one Lean file

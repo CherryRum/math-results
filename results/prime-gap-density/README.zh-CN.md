@@ -27,5 +27,5 @@ $$
 ## 复验范围
 
 - 在 `lean-4.33.1` 或 `lean-4.36.0` 内运行 `lake exe cache get`，再运行 `sh check.sh`。两个版本的数学源码相同。独立版分别在空内核中重放并核对了 [18,766](lean-4.33.1/replay.log) 和 [19,119](lean-4.36.0/replay.log) 个声明。
-- 完整版中的 `ShortIntervals.underRH` 明示假设 RH。最终 `main` 通过 [applied_cramer](full-4.36.0/deps/src/RunNoriApplied.lean) 调用上游的 `riemannHypothesis`。两条定理合计涉及 221,457 个声明，[公理审计](full-4.36.0/verification.log)只发现三项标准公理。本次核对了 1,003 个依赖源文件，重新编译了 36 个本地模块和终点定理，部分第三方编译产物沿用缓存。
-- 网站已有[从 RH 推出原题的证明](https://lefttosolve.com/r/156598)。本项目保留了素数间隔计数路线及其依赖，网站接收状态以网站记录为准。[来源与 AI 辅助说明](NOTICE.md)
+- 完整版中的 `ShortIntervals.underRH` 明示假设 RH。最终 `main` 通过 [applied_cramer](full-4.36.0/deps/src/RunNoriApplied.lean) 调用上游的 `riemannHypothesis`。两条定理合计涉及的 221,457 个声明已全部通过空内核重放和比对，[公理审计](full-4.36.0/verification.log)只发现三项标准公理。本次核对了 Mathlib 及其依赖之外的 1,003 个源文件，重新编译了 36 个本地模块和终点定理，部分第三方编译产物沿用缓存。
+- 网站已有[从 RH 推出原题的证明](https://lefttosolve.com/r/156598)。本项目保留了素数间隔计数路线及其依赖，[PR #402890](https://github.com/lefttosolve2/open-math-agents/pull/402890) 提交的 R2 归约已通过[官方检查](oma/R2.official-verdict.json)，合并状态请看 PR。该检查只针对归约。[来源与 AI 辅助说明](NOTICE.md)
