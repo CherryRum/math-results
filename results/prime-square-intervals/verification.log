@@ -1,0 +1,167 @@
+Prime widths of occupied intervals between consecutive squares, version 1.0.0
+Local verification on 2026-12-29. This run reused existing objects.
+The transitive dependency closure was replayed separately in a new Lean kernel.
+
+Stage 1. Compile the analytic dependency changes and the consolidated application.
+Excerpt of compiler output. The dependency modules printed 225 warnings.
+Module inventory and linter output omitted. The first six targets were replayed
+before adding the portable counting argument to the final audit.
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release) fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+sources 672 prebuilt 572
+573 GuthMaynard.MeanValueCS
+574 GuthMaynard.Asymptotics
+575 CompletedZetaSymmetry
+576 GuthMaynard.Pigeonhole
+577 GuthMaynard.Separated
+578 GuthMaynard.MeanValue
+579 GuthMaynard.VanDerCorput
+580 GuthMaynard.SecondDerivative
+581 FiniteDirichletPolynomial
+582 GuthMaynard.SecondOrderMeanValue
+583 PrimeNumberTheoremAnd.SmoothExistence
+584 Conjectures.Goldbach.LocalLegendreTripleArcSlab
+585 GuthMaynard.AuxiliaryBounds
+586 Conjectures.Goldbach.LocalLegendreLocalityBasics
+587 GuthMaynard.MeanValueProof
+588 GuthMaynard.DirichletPolynomial
+589 GuthMaynard.LogarithmicKernel
+590 Conjectures.Goldbach.LocalLegendreRunTandemZeros
+591 Conjectures.Goldbach.LocalLegendreLocalityGlobal
+592 GuthMaynard.PolynomialPowers
+593 Conjectures.Goldbach.LocalLegendreRunFifthPlan
+594 GuthMaynard.LargeValuesDefinitions
+595 GuthMaynard.ArithmeticCoefficients
+596 Conjectures.Goldbach.LocalLegendreLocalityIngham
+597 Conjectures.Goldbach.LocalLegendreRunArcPairsZeros
+598 Conjectures.Goldbach.LocalLegendreRunTandemDyadic
+599 Conjectures.Goldbach.LocalLegendreRunFifthRouting
+600 GuthMaynard.LargeValuesLanguage
+601 GuthMaynard.ClassicalPowering
+602 GuthMaynard.Statements
+603 GuthMaynard.TerminalTypeI
+604 GuthMaynard.HalaszMontgomery
+605 Conjectures.Goldbach.LocalLegendreRunFlexEnvelope
+606 Conjectures.Goldbach.LocalLegendreRunQuarterBand
+607 GuthMaynard.ClassicalLargeValues
+608 GuthMaynard.LargeValuesMatrix
+609 GuthMaynard.LargeValuesLocalization
+610 GuthMaynard.TraceDispersion
+611 GuthMaynard.LargeValuesPoisson
+612 Conjectures.Goldbach.LocalLegendreRunFifthArc
+613 GuthMaynard.HeathBrown
+614 Conjectures.Goldbach.LocalLegendreRunQuarterHigh
+615 Conjectures.Goldbach.LocalLegendreRunShiftGridScale
+616 GuthMaynard.LargeValuesReflection
+617 Conjectures.Goldbach.LocalLegendreRunFifthCells
+618 Conjectures.Goldbach.LocalLegendreRunShiftGridFull
+619 Conjectures.Goldbach.LocalLegendreRunShiftGridBalance
+620 Conjectures.Goldbach.LocalLegendreRunFifthTail
+621 GuthMaynard.LargeValuesCubic
+622 Conjectures.Goldbach.LocalLegendreRunShiftGridGeometry
+623 Conjectures.Goldbach.LocalLegendreRunShiftGridReserve
+624 Conjectures.Goldbach.LocalLegendreRunFifthBulk
+625 Conjectures.Goldbach.LocalLegendreRunShiftGridTax
+626 GuthMaynard.QuantitativeSmoothReflection
+627 Conjectures.Goldbach.LocalLegendreRunShiftGridHeight
+628 Conjectures.Goldbach.LocalLegendreRunFifthPile
+629 Conjectures.Goldbach.LocalLegendreRunShiftGridPrice
+630 Conjectures.Goldbach.LocalLegendreRunShiftGridRates
+631 Conjectures.Goldbach.LocalLegendreRunFifthGeometry
+632 Conjectures.Goldbach.LocalLegendreRunLoopGrid
+633 Conjectures.Goldbach.LocalLegendreRunShiftGridShort
+634 Conjectures.Goldbach.LocalLegendreRunFifthDensity
+635 Conjectures.Goldbach.LocalLegendreRunFifthClose
+636 Conjectures.Goldbach.LocalLegendreRunLoopDyad
+637 Conjectures.Goldbach.LocalLegendreRunShiftGridResult
+638 Conjectures.Goldbach.LocalLegendreRunLoopScale
+639 GuthMaynard.HeathBrownReflection
+640 Conjectures.Goldbach.LocalLegendreRunShiftGridExcess
+641 Conjectures.Goldbach.LocalLegendreRunLoopExtract
+642 Conjectures.Goldbach.LocalLegendreRunShiftGridCritical
+643 Conjectures.Goldbach.LocalLegendreRunCurveBoxWidths
+644 GuthMaynard.LargeValuesS2
+645 Conjectures.Goldbach.LocalLegendreRunCurveBoxVelocity
+646 GuthMaynard.LargeValuesS3
+647 Conjectures.Goldbach.LocalLegendreRunCurveBoxResult
+648 Conjectures.Goldbach.LocalLegendreRunFifthGrid
+649 GuthMaynard.LargeValuesAffine
+650 Conjectures.Goldbach.LocalLegendreRunFifthCurve
+651 Conjectures.Goldbach.LocalLegendreRunFifthSelected
+652 GuthMaynard.LargeValuesAffineIteration
+653 Conjectures.Goldbach.LocalLegendreRunFifthEnergy
+654 GuthMaynard.LargeValuesAffineHeight
+655 Conjectures.Goldbach.LocalLegendreRunFifthWindow
+656 Conjectures.Goldbach.LocalLegendreRunFifthBlock
+657 GuthMaynard.LargeValuesS3Refined
+658 Conjectures.Goldbach.LocalLegendreRunFifthUniform
+659 GuthMaynard.LargeValuesEnergy
+660 Conjectures.Goldbach.LocalLegendreRunFifthResult
+661 Conjectures.Goldbach.LocalLegendreRunHarvestBlock
+662 Conjectures.Goldbach.LocalLegendreRunHarvestCells
+663 Conjectures.Goldbach.LocalLegendreRunHarvestEstimate
+664 GuthMaynard.LargeValuesEnergyFinal
+665 Conjectures.Goldbach.LocalLegendreRunHarvestSamples
+666 Conjectures.Goldbach.LocalLegendreRunHarvestScale
+667 Conjectures.Goldbach.LocalLegendreRunHarvestResult
+668 RunAllStartsTransfer
+669 RunHarvestInterface
+670 GuthMaynard.LargeValuesFinal
+671 RunAllStarts
+672 Hilliard
+'SquareLabels.many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareLabels.runs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquareLabels.widths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HilliardCheck.samePrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a111213.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.S_oeis_a111252.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
+Dependency closure of 6 targets, 90511 declarations
+Axioms [Quot.sound, Classical.choice, propext]
+Empty kernel replay and declaration comparison passed for 90511 entries
+PASS
+
+Stage 2. Compile PrimeWidth and Bridge. Complete output of the seven-target audit.
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release) fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+sources 674 prebuilt 672
+673 PrimeWidth
+'PrimeWidth.sparse_from_longer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeWidth.via_chebyshev' depends on axioms: [propext, Classical.choice, Quot.sound]
+674 Bridge
+Chebyshev proof checked without either OMA main proof or the PNT in progressions
+Verified dependency chain of PrimeWidth.via_chebyshev
+Second derivation uses the equivalence and A111213, without the A111252 proof
+Verified dependency chain of OMA.solution
+Verified dependency chain of OMA.S_oeis_a111213.main
+Verified dependency chain of OMA.S_oeis_a111252.main
+Verified dependency chain of SquareLabels.runs
+Verified dependency chain of SquareLabels.many
+Verified dependency chain of SquareLabels.widths
+PrimeWidth.via_chebyshev true
+OMA.solution true
+OMA.S_oeis_a111213.main true
+OMA.S_oeis_a111252.main true
+SquareLabels.runs true
+SquareLabels.many true
+SquareLabels.widths true
+LocalLegendre.RunAllStarts.longer true
+RiemannZeta.GuthMaynard.guthMaynardLargeValues_native true
+RiemannZeta.GuthMaynard.gmTraceKernel_poisson true
+Nat.tendsto_card_prime_modEq_mul_log_div_atTop true
+SquareLabels.densityOf true
+SquareLabels.loss true
+PrimeWidth.infinite_of_sparse true
+PrimeWidth.sparse_from_longer true
+PrimeWidth.count_or_witness true
+PrimeWidth.many_widths true
+Chebyshev.psi_ge true
+Lean.ofReduceBool false
+Lean.ofReduceNat false
+RiemannHypothesis false
+riemannHypothesis false
+New.grh false
+New.zeta_zeros_on_line false
+sorryAx false
+Dependency closure of 7 targets, 90610 declarations
+Axioms [Quot.sound, Classical.choice, propext]
+Empty kernel replay and declaration comparison passed for 90610 entries
+PASS

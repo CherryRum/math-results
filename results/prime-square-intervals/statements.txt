@@ -1,0 +1,8 @@
+https://github.com/lefttosolve2/open-math-agents/blob/main/statements/oeis-a111213.lean
+SHA256 of public source e39bede9e363d1301ab5559e32472293d7cdc34e9b3d5e1ee518e645ff86e0f9
+Matches local declaration after removing doc comments and collapsing whitespace def contributing : Set ℕ := {p : ℕ | p.Prime ∧ (2 * Nat.sqrt p + 1).Prime} theorem main : contributing.Infinite 
+
+https://github.com/lefttosolve2/open-math-agents/blob/main/statements/oeis-a111252.lean
+SHA256 of public source b9d0fe1d6cbb5fe85e36f5d1abb18bf82972fb5881b989791d98b5941a2b7bd0
+Matches local declaration after removing doc comments and collapsing whitespace def SurroundingSquareGapPrime (p : ℕ) : Prop := p.Prime ∧ ∃ k : ℕ, k ^ 2 < p ∧ p < (k + 1) ^ 2 ∧ ((k + 1) ^ 2 - k ^ 2).Prime theorem main : {p : ℕ | SurroundingSquareGapPrime p}.Infinite 
+

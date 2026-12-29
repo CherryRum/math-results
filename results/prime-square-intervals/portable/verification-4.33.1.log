@@ -1,0 +1,7 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+0df444a360eaa60ab8c11dca51a86af692955474
+'PrimeWidth.count_or_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeWidth.many_widths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeWidth.infinite_of_sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeWidth.infinite_of_sparse (v : PrimeWidth.Sparse) : {p | PrimeWidth.SurroundingSquareGapPrime p}.Infinite
+PASS

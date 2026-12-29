@@ -1,0 +1,73 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=27mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,booktabs,fancyhdr,xcolor}
+\usepackage[hidelinks,unicode]{hyperref}
+\definecolor{ink}{RGB}{19,61,80}
+\setlength{\parskip}{3pt plus 1pt}
+\setlength{\emergencystretch}{2em}
+\setlength{\parindent}{1.2em}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small\color{ink}Yulin Liu}
+\fancyhead[R]{\small\color{ink}OEIS\enspace A111252\quad / \quad A111213}\fancyfoot[C]{\thepage}
+\raggedbottom
+\newcommand{\lab}[1]{\par\medskip\noindent{\bfseries\color{ink}#1}\enspace}
+\newcommand{\ex}{\mathcal E}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\Q}{\mathcal Q}
+\newcommand{\J}{\mathcal J}
+\newcommand{\code}[1]{{\small\ttfamily #1}}
+
+\title{Prime widths of occupied intervals between consecutive squares}
+\begin{document}
+\begin{center}\Large\bfseries\color{ink}
+Prime widths of occupied intervals\\ between consecutive squares\par
+\medskip\normalsize\normalfont Yulin Liu\quad$\cdot$\quad Independent researcher
+\end{center}
+\begin{abstract}
+A classical estimate of Bazzanella implies that almost every prime width in a dyadic block occurs between consecutive squares enclosing a prime. This gives a short proof of the infinitude asked about in OEIS A111252. We also describe a separate Lean proof that yields simultaneous occupancy for a growing family of translated intervals.
+\end{abstract}
+
+\lab{The question.} Let $I_m=(m^2,(m+1)^2)$ for $m\ge1$, and call $m$ occupied if $I_m$ contains a prime. Write $\PP$ for the primes. A prime $p\in I_m$ contributes to A111252 precisely when $2m+1$ is prime [1]. The corresponding width can occur more than once, as $29$ and $31$ both give $11$. Each interval is finite, so the contributing primes form an infinite set if and only if the set of occupied prime widths is infinite.
+
+\lab{Proposition.} Fix coprime positive integers $a,b$. For any $0<\varepsilon<1/4$, among primes $q$ in
+\[
+ \Q_N=\{q\in\PP:2N<q\le 4N,\ q\equiv a\pmod b\}
+\]
+at most $O_\varepsilon(N^{1/2+2\varepsilon})$ fail to have $(q-1)/2$ occupied. Hence the number of successes is asymptotic to $2N/(\varphi(b)\log N)$.
+
+\lab{Proof.} Bazzanella [2], as recalled in the first paragraph of [3, p.~159], gives the expected prime count for square intervals contained in $[1,X]$ with at most $O_\varepsilon(X^{1/4+\varepsilon})$ exceptions. We need only its consequence for empty intervals. For $N\ge1$, all $q\in\Q_N$ are odd, and
+\[
+ q\longmapsto m=(q-1)/2\qquad(N\le m<2N)
+\]
+is injective. These intervals have upper endpoints at most $4N^2$. Apply the exceptional-set bound with $X=4N^2$. The resulting loss is $o(N/\log N)$, whereas the prime number theorem in arithmetic progressions gives $|\Q_N|\sim2N/(\varphi(b)\log N)$. This proves the proposition. Taking $b=1$ answers the infinitude question. \hfill$\square$
+
+\lab{Scope.} The cited estimate predates Hilliard's entry. We claim neither priority for this deduction nor a proof that every square interval contains a prime. The argument allows infinitely many exceptions.
+
+\newpage
+\noindent{\Large\bfseries\color{ink} A separate formal proof and its scope}\par
+\lab{A family of translates.} Let $D_N\subseteq\{0,\ldots,N\}$ satisfy $|D_N|\le 2N^{1/10000}$ for all sufficiently large $N$. Require simultaneously that
+\[
+ I_{(q-1)/2+j}\cap\PP\ne\varnothing\qquad(j\in D_N).
+\]
+The number of successful $q\in\Q_N$ still has the asymptotic above. The set $D_N$ can depend on $N$ but is fixed before $q$ is chosen. Taking $D_N=\{0,\ldots,\lfloor N^{1/10000}\rfloor\}$ gives runs of consecutive occupied intervals.
+
+\lab{Verification route.} Let $B(N,H)$ count unoccupied indices in $[N,N+H)$. The Lean proof uses the separate estimate
+\[
+ B(N,2N)\le 8N^{1-27/200000}
+\]
+for sufficiently large $N$, obtained from \code{RunAllStarts.longer} using the large-value method of [4] and the formalization in [5]. For each fixed $j$ the map $q\mapsto(q-1)/2+j$ is injective into $[N,3N)$. Taking a union over $j$ loses at most
+\[
+ |D_N| B(N,2N)\le16N^{1-7/200000}=o(N/\log N).
+\]
+This proves the assertion. The estimate on page 1 actually permits any $|D_N|=O(N^\theta)$ with fixed $\theta<1/2$, by taking $2\varepsilon<1/2-\theta$ and $X=9N^2$. This last comparison is a paper deduction only.
+
+\lab{Code map.} In \code{Hilliard.lean}, \code{SquareLabels.many} and \code{SquareLabels.runs} give the formal density results, and \code{SquareLabels.widths} gives distinct prime widths. The two \code{main} theorems in the namespaces \code{OMA.S\_oeis\_a111252} and \code{OMA.S\_oeis\_a111213} address the two predicates for contributing primes. The formal route does not take Bazzanella's theorem as an axiom.
+
+\lab{Disclosure.} OpenAI Codex assisted with proof exploration, formalization, literature searches and drafting throughout. The code uses Lean 4.36.0 and Mathlib. The two methods depend on different analytic inputs. Formal verification concerns only the stated declarations.
+\begin{thebibliography}{9}\small\raggedright
+\bibitem{OEIS} C. Hilliard, \href{https://oeis.org/A111252}{OEIS A111252} (2005). See also \href{https://oeis.org/A111213}{OEIS A111213}.
+\bibitem{BA} D. Bazzanella, \href{https://doi.org/10.1007/s000130050469}{Primes between consecutive squares}, \emph{Arch. Math.} \textbf{75} (2000), 29--34.
+\bibitem{BZ} D. Bazzanella, \href{https://www.rivmat.unipr.it/fulltext/2004-3s/pdf/07.pdf}{Prime numbers between squares}, \emph{Riv. Mat. Univ. Parma} (7) \textbf{3*} (2004), 159--164.
+\bibitem{GM} L. Guth and J. Maynard, \href{https://arxiv.org/abs/2405.20552}{New large value estimates for Dirichlet polynomials}, arXiv:2405.20552.
+\bibitem{Lean} S. McColm, \href{https://github.com/smccolm/Lean/tree/fded10f393e413f8505b43f41d2e514678446a3c}{Lean development of the Guth--Maynard estimates}, revision \code{fded10f393e4}.
+\end{thebibliography}
+\end{document}

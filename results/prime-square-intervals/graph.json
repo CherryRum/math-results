@@ -1,0 +1,2404 @@
+{
+ "Hilliard": [
+  "RunAllStarts"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunHarvestResult": [
+  "Conjectures.Goldbach.LocalLegendreRunHarvestScale",
+  "Conjectures.Goldbach.LocalLegendreRunHarvestSamples"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunHarvestScale": [
+  "Conjectures.Goldbach.LocalLegendreRunHarvestCells"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunHarvestCells": [
+  "Conjectures.Goldbach.LocalLegendreRunHarvestBlock"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunHarvestBlock": [
+  "Conjectures.Goldbach.LocalLegendreRunLoopExtract",
+  "Conjectures.Goldbach.LocalLegendreRunFifthResult",
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridProducts"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunLoopExtract": [
+  "Conjectures.Goldbach.LocalLegendreRunLoopScale"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunLoopScale": [
+  "Conjectures.Goldbach.LocalLegendreRunLoopDyad"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunLoopDyad": [
+  "Conjectures.Goldbach.LocalLegendreRunLoopGrid"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunLoopGrid": [
+  "Conjectures.Goldbach.LocalLegendreRunFifthPile",
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridTransfer"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunFifthPile": [
+  "Conjectures.Goldbach.LocalLegendreRunFifthBulk"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunFifthBulk": [
+  "Conjectures.Goldbach.LocalLegendreLocalityBasics",
+  "Conjectures.Goldbach.LocalLegendreLocalityIngham",
+  "Conjectures.Goldbach.LocalLegendreRunFifthTail",
+  "Conjectures.Goldbach.LocalLegendreRunFifthCells",
+  "Conjectures.Goldbach.LocalLegendreRunFifthRouting"
+ ],
+ "Conjectures.Goldbach.LocalLegendreLocalityBasics": [
+  "Conjectures.Goldbach.LocalLegendreLocalityScale",
+  "Conjectures.Goldbach.LocalLegendreAmplifyMass",
+  "Conjectures.Goldbach.LocalLegendreTripleArcSlab"
+ ],
+ "Conjectures.Goldbach.LocalLegendreLocalityScale": [
+  "Conjectures.Goldbach.LocalLegendreAmplifyValues"
+ ],
+ "Conjectures.Goldbach.LocalLegendreAmplifyValues": [
+  "Conjectures.Goldbach.LocalLegendreAmplifyPower"
+ ],
+ "Conjectures.Goldbach.LocalLegendreAmplifyPower": [
+  "AnalyticNumberTheory.PrimeDistribution.HuxleyTypeI",
+  "AnalyticNumberTheory.DivisorProblems.DivisorPowerMeans"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.HuxleyTypeI": [
+  "AnalyticNumberTheory.PrimeDistribution.InghamTypeI",
+  "AnalyticNumberTheory.SieveMethods.HuxleyLargeValues"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.InghamTypeI": [
+  "AnalyticNumberTheory.PrimeDistribution.ZetaZeroDetector",
+  "AnalyticNumberTheory.PrimeDistribution.DirichletPolynomialSampling"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.ZetaZeroDetector": [
+  "AnalyticNumberTheory.RiemannZeta.AsymptoticsAndMeans",
+  "AnalyticNumberTheory.ExponentialSums.VaughanIdentity",
+  "AnalyticNumberTheory.DivisorProblems.DivisorCubeRoot"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.AsymptoticsAndMeans": [
+  "AnalyticNumberTheory.AnalyticTools.Transforms",
+  "AnalyticNumberTheory.AnalyticTools.Summation.EulerMaclaurin",
+  "AnalyticNumberTheory.DirichletSeries.VerticalOrder"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.Transforms": [],
+ "AnalyticNumberTheory.AnalyticTools.Summation.EulerMaclaurin": [],
+ "AnalyticNumberTheory.DirichletSeries.VerticalOrder": [
+  "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.PhragmenLindelof",
+  "AnalyticNumberTheory.DirichletSeries.Convergence"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.PhragmenLindelof": [],
+ "AnalyticNumberTheory.DirichletSeries.Convergence": [],
+ "AnalyticNumberTheory.ExponentialSums.VaughanIdentity": [
+  "AnalyticNumberTheory.AnalyticTools.Summation.DivisorSums",
+  "AnalyticNumberTheory.AnalyticTools.Summation.Abel",
+  "AnalyticNumberTheory.PrimeDistribution.Chebyshev"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.Summation.DivisorSums": [],
+ "AnalyticNumberTheory.AnalyticTools.Summation.Abel": [],
+ "AnalyticNumberTheory.PrimeDistribution.Chebyshev": [
+  "AnalyticNumberTheory.AnalyticTools.Summation.Abel",
+  "AnalyticNumberTheory.AnalyticTools.Summation.EulerMaclaurin"
+ ],
+ "AnalyticNumberTheory.DivisorProblems.DivisorCubeRoot": [
+  "AnalyticNumberTheory.DivisorProblems.DyadicDivisorEstimates"
+ ],
+ "AnalyticNumberTheory.DivisorProblems.DyadicDivisorEstimates": [
+  "AnalyticNumberTheory.AnalyticTools.Summation.DyadicBlocks",
+  "AnalyticNumberTheory.DivisorProblems.SawtoothErrors",
+  "AnalyticNumberTheory.DivisorProblems.SawtoothApproximation",
+  "AnalyticNumberTheory.ExponentialSums.LinearAndWeyl",
+  "AnalyticNumberTheory.ExponentialSums.VanDerCorput"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.Summation.DyadicBlocks": [],
+ "AnalyticNumberTheory.DivisorProblems.SawtoothErrors": [
+  "AnalyticNumberTheory.DivisorProblems.TwoSquares"
+ ],
+ "AnalyticNumberTheory.DivisorProblems.TwoSquares": [
+  "AnalyticNumberTheory.DivisorProblems.GaussCircle"
+ ],
+ "AnalyticNumberTheory.DivisorProblems.GaussCircle": [
+  "AnalyticNumberTheory.DivisorProblems.DirichletHyperbola"
+ ],
+ "AnalyticNumberTheory.DivisorProblems.DirichletHyperbola": [
+  "AnalyticNumberTheory.AnalyticTools.Summation.Abel",
+  "AnalyticNumberTheory.AnalyticTools.Summation.EulerMaclaurin",
+  "AnalyticNumberTheory.DirichletSeries.Operations"
+ ],
+ "AnalyticNumberTheory.DirichletSeries.Operations": [],
+ "AnalyticNumberTheory.DivisorProblems.SawtoothApproximation": [
+  "AnalyticNumberTheory.DivisorProblems.DirichletHyperbola",
+  "AnalyticNumberTheory.ExponentialSums.LinearAndWeyl"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.LinearAndWeyl": [],
+ "AnalyticNumberTheory.ExponentialSums.VanDerCorput": [
+  "AnalyticNumberTheory.AnalyticTools.Summation.Poisson"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.Summation.Poisson": [],
+ "AnalyticNumberTheory.PrimeDistribution.DirichletPolynomialSampling": [
+  "AnalyticNumberTheory.SieveMethods.DirichletPolynomials",
+  "AnalyticNumberTheory.PrimeDistribution.ExplicitFormula"
+ ],
+ "AnalyticNumberTheory.SieveMethods.DirichletPolynomials": [
+  "AnalyticNumberTheory.AnalyticTools.Transforms",
+  "AnalyticNumberTheory.DirichletSeries.VerticalOrder",
+  "AnalyticNumberTheory.SieveMethods.LargeSieve"
+ ],
+ "AnalyticNumberTheory.SieveMethods.LargeSieve": [
+  "AnalyticNumberTheory.DirichletLFunctions.Characters",
+  "AnalyticNumberTheory.DirichletLFunctions.GaussSums",
+  "AnalyticNumberTheory.PrimeDistribution.Chebyshev",
+  "AnalyticNumberTheory.PrimeDistribution.ArithmeticProgressions"
+ ],
+ "AnalyticNumberTheory.DirichletLFunctions.Characters": [],
+ "AnalyticNumberTheory.DirichletLFunctions.GaussSums": [],
+ "AnalyticNumberTheory.PrimeDistribution.ArithmeticProgressions": [
+  "AnalyticNumberTheory.DirichletSeries.PerronRectangle",
+  "AnalyticNumberTheory.AnalyticTools.Summation.Abel",
+  "AnalyticNumberTheory.DirichletSeries.Perron"
+ ],
+ "AnalyticNumberTheory.DirichletSeries.PerronRectangle": [
+  "AnalyticNumberTheory.DirichletSeries.Perron"
+ ],
+ "AnalyticNumberTheory.DirichletSeries.Perron": [
+  "AnalyticNumberTheory.DirichletSeries.Convergence"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.ExplicitFormula": [
+  "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.RectangleIntegrals",
+  "AnalyticNumberTheory.PrimeDistribution.Chebyshev",
+  "AnalyticNumberTheory.PrimeDistribution.ArithmeticProgressions",
+  "AnalyticNumberTheory.DirichletSeries.PerronKernelUniform",
+  "AnalyticNumberTheory.DirichletSeries.Operations",
+  "AnalyticNumberTheory.RiemannZeta.FunctionalEquation",
+  "AnalyticNumberTheory.RiemannZeta.PoleAndBounds",
+  "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.Jensen",
+  "AnalyticNumberTheory.AnalyticTools.EntireFunctions.HadamardFactorization",
+  "AnalyticNumberTheory.AnalyticTools.Gamma.Stirling"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.RectangleIntegrals": [],
+ "AnalyticNumberTheory.DirichletSeries.PerronKernelUniform": [
+  "AnalyticNumberTheory.AnalyticTools.SymmetricIntegrals",
+  "AnalyticNumberTheory.DirichletSeries.Perron"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.SymmetricIntegrals": [],
+ "AnalyticNumberTheory.RiemannZeta.FunctionalEquation": [
+  "AnalyticNumberTheory.AnalyticTools.Transforms",
+  "AnalyticNumberTheory.AnalyticTools.Summation.EulerMaclaurin",
+  "AnalyticNumberTheory.AnalyticTools.Gamma.Basic",
+  "AnalyticNumberTheory.AnalyticTools.Gamma.Stirling",
+  "AnalyticNumberTheory.AnalyticTools.EntireFunctions.Order"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.Gamma.Basic": [],
+ "AnalyticNumberTheory.AnalyticTools.Gamma.Stirling": [
+  "AnalyticNumberTheory.AnalyticTools.Summation.EulerMaclaurin",
+  "AnalyticNumberTheory.AnalyticTools.Gamma.Basic"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.EntireFunctions.Order": [],
+ "AnalyticNumberTheory.RiemannZeta.PoleAndBounds": [
+  "AnalyticNumberTheory.AnalyticTools.Transforms",
+  "AnalyticNumberTheory.AnalyticTools.Summation.EulerMaclaurin",
+  "AnalyticNumberTheory.AnalyticTools.Gamma.Basic",
+  "AnalyticNumberTheory.AnalyticTools.Gamma.Stirling",
+  "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.PhragmenLindelof",
+  "AnalyticNumberTheory.DirichletSeries.VerticalOrder"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.Jensen": [],
+ "AnalyticNumberTheory.AnalyticTools.EntireFunctions.HadamardFactorization": [
+  "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.BorelCaratheodory",
+  "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.Jensen",
+  "AnalyticNumberTheory.AnalyticTools.EntireFunctions.Order",
+  "AnalyticNumberTheory.AnalyticTools.Gamma.InfiniteProducts"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.BorelCaratheodory": [],
+ "AnalyticNumberTheory.AnalyticTools.Gamma.InfiniteProducts": [],
+ "AnalyticNumberTheory.SieveMethods.HuxleyLargeValues": [
+  "AnalyticNumberTheory.SieveMethods.HuxleyLocalMean"
+ ],
+ "AnalyticNumberTheory.SieveMethods.HuxleyLocalMean": [
+  "AnalyticNumberTheory.ExponentialSums.LogPhaseCorrelations",
+  "AnalyticNumberTheory.SieveMethods.HalaszMontgomery"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.LogPhaseCorrelations": [
+  "AnalyticNumberTheory.ExponentialSums.LogarithmicPhases",
+  "AnalyticNumberTheory.AnalyticTools.Summation.Abel",
+  "AnalyticNumberTheory.AnalyticTools.Summation.DyadicBlocks"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.LogarithmicPhases": [
+  "AnalyticNumberTheory.ExponentialSums.VanDerCorput"
+ ],
+ "AnalyticNumberTheory.SieveMethods.HalaszMontgomery": [
+  "AnalyticNumberTheory.DirichletSeries.VerticalOrder"
+ ],
+ "AnalyticNumberTheory.DivisorProblems.DivisorPowerMeans": [
+  "AnalyticNumberTheory.DivisorProblems.OrderedDivisorCounts",
+  "AnalyticNumberTheory.DirichletSeries.DivisorConvolutionMeans"
+ ],
+ "AnalyticNumberTheory.DivisorProblems.OrderedDivisorCounts": [],
+ "AnalyticNumberTheory.DirichletSeries.DivisorConvolutionMeans": [
+  "AnalyticNumberTheory.DivisorProblems.DirichletHyperbola"
+ ],
+ "Conjectures.Goldbach.LocalLegendreAmplifyMass": [
+  "Conjectures.Goldbach.LocalLegendreAmplifyProfile"
+ ],
+ "Conjectures.Goldbach.LocalLegendreAmplifyProfile": [
+  "Conjectures.Goldbach.LocalLegendreAmplifyDensity",
+  "Conjectures.Goldbach.LocalLegendreSpectralSplit"
+ ],
+ "Conjectures.Goldbach.LocalLegendreAmplifyDensity": [
+  "Conjectures.Goldbach.LocalLegendreAmplifyBand",
+  "Conjectures.Goldbach.LocalLegendreHybridDensity"
+ ],
+ "Conjectures.Goldbach.LocalLegendreAmplifyBand": [
+  "Conjectures.Goldbach.LocalLegendreAmplifyCount",
+  "Conjectures.Goldbach.LocalLegendreAmplifyIntegral",
+  "Conjectures.Goldbach.LocalLegendreAmplifySmall",
+  "Conjectures.Goldbach.LocalLegendreHybridBand"
+ ],
+ "Conjectures.Goldbach.LocalLegendreAmplifyCount": [
+  "Conjectures.Goldbach.LocalLegendreAmplifyBlock"
+ ],
+ "Conjectures.Goldbach.LocalLegendreAmplifyBlock": [
+  "Conjectures.Goldbach.LocalLegendreAmplifyEnergy",
+  "Conjectures.Goldbach.LocalLegendreAmplifyValues",
+  "Conjectures.Goldbach.LocalLegendreAmplifyChoose"
+ ],
+ "Conjectures.Goldbach.LocalLegendreAmplifyEnergy": [
+  "Conjectures.Goldbach.LocalLegendreAmplifyPower"
+ ],
+ "Conjectures.Goldbach.LocalLegendreAmplifyChoose": [
+  "Conjectures.Goldbach.LocalLegendreAmplifyScale"
+ ],
+ "Conjectures.Goldbach.LocalLegendreAmplifyScale": [
+  "Conjectures.Goldbach.LocalLegendreHybridScale"
+ ],
+ "Conjectures.Goldbach.LocalLegendreHybridScale": [
+  "Conjectures.Goldbach.LocalLegendreHybridDetector"
+ ],
+ "Conjectures.Goldbach.LocalLegendreHybridDetector": [
+  "AnalyticNumberTheory.PrimeDistribution.HuxleyDensity",
+  "AnalyticNumberTheory.PrimeDistribution.PointwiseZetaDensity"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.HuxleyDensity": [
+  "AnalyticNumberTheory.PrimeDistribution.HuxleyRationalBalance",
+  "AnalyticNumberTheory.PrimeDistribution.HuxleyTypeI",
+  "AnalyticNumberTheory.PrimeDistribution.HuxleyTypeII",
+  "AnalyticNumberTheory.PrimeDistribution.HuxleyMobiusDistribution",
+  "AnalyticNumberTheory.PrimeDistribution.HuxleyZeroDetector",
+  "AnalyticNumberTheory.PrimeDistribution.InghamDensity"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.HuxleyRationalBalance": [
+  "AnalyticNumberTheory.PrimeDistribution.HuxleyCutoffConditions",
+  "AnalyticNumberTheory.PrimeDistribution.HuxleyBalance",
+  "AnalyticNumberTheory.PrimeDistribution.InghamBalance"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.HuxleyCutoffConditions": [],
+ "AnalyticNumberTheory.PrimeDistribution.HuxleyBalance": [
+  "AnalyticNumberTheory.PrimeDistribution.HuxleyCutoffConditions"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.InghamBalance": [],
+ "AnalyticNumberTheory.PrimeDistribution.HuxleyTypeII": [
+  "AnalyticNumberTheory.PrimeDistribution.InghamTypeII",
+  "AnalyticNumberTheory.AnalyticTools.MixedWeakMoments",
+  "AnalyticNumberTheory.PrimeDistribution.HuxleyMomentBalance",
+  "AnalyticNumberTheory.RiemannZeta.RieszDetectorKernel"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.InghamTypeII": [
+  "AnalyticNumberTheory.PrimeDistribution.InghamMomentBounds",
+  "AnalyticNumberTheory.PrimeDistribution.InghamKernel"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.InghamMomentBounds": [
+  "AnalyticNumberTheory.AnalyticTools.FamilyIntegralMoments",
+  "AnalyticNumberTheory.RiemannZeta.FourthMomentLog",
+  "AnalyticNumberTheory.PrimeDistribution.ZetaZeroDetector",
+  "AnalyticNumberTheory.SieveMethods.DirichletPolynomials"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.FamilyIntegralMoments": [],
+ "AnalyticNumberTheory.RiemannZeta.FourthMomentLog": [
+  "AnalyticNumberTheory.RiemannZeta.FourthMomentMainTerms",
+  "AnalyticNumberTheory.RiemannZeta.DivisorPolynomialDiagonals",
+  "AnalyticNumberTheory.RiemannZeta.FourthMoment"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.FourthMomentMainTerms": [
+  "AnalyticNumberTheory.RiemannZeta.FourthMomentApproximation",
+  "AnalyticNumberTheory.AnalyticTools.GeometricMeanSquares"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.FourthMomentApproximation": [
+  "AnalyticNumberTheory.RiemannZeta.GaussianWeightResidue",
+  "AnalyticNumberTheory.RiemannZeta.DivisorPolynomialMoments"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.GaussianWeightResidue": [
+  "AnalyticNumberTheory.RiemannZeta.GaussianWeightShift"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.GaussianWeightShift": [
+  "AnalyticNumberTheory.AnalyticTools.Gamma.VerticalDecay",
+  "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.VerticalLineShift",
+  "AnalyticNumberTheory.RiemannZeta.GaussianWeights"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.Gamma.VerticalDecay": [],
+ "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.VerticalLineShift": [
+  "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.VerticalCauchy"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.VerticalCauchy": [
+  "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.RectangleIntegrals"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.GaussianWeights": [
+  "AnalyticNumberTheory.RiemannZeta.SmoothedDirichletSums",
+  "AnalyticNumberTheory.AnalyticTools.Gamma.Stirling"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.SmoothedDirichletSums": [
+  "AnalyticNumberTheory.RiemannZeta.SmoothedFunctionalEquation",
+  "AnalyticNumberTheory.RiemannZeta.PoleAndBounds",
+  "AnalyticNumberTheory.DirichletSeries.Operations"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.SmoothedFunctionalEquation": [
+  "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.VerticalCauchy",
+  "AnalyticNumberTheory.RiemannZeta.FunctionalEquation"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.DivisorPolynomialMoments": [
+  "AnalyticNumberTheory.ExponentialSums.LinearAndWeyl",
+  "AnalyticNumberTheory.SieveMethods.DirichletPolynomials",
+  "AnalyticNumberTheory.AnalyticTools.GaussianMeans"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.GaussianMeans": [],
+ "AnalyticNumberTheory.AnalyticTools.GeometricMeanSquares": [],
+ "AnalyticNumberTheory.RiemannZeta.DivisorPolynomialDiagonals": [
+  "AnalyticNumberTheory.ExponentialSums.VaughanIdentity",
+  "AnalyticNumberTheory.AnalyticTools.Summation.DyadicBlocks",
+  "AnalyticNumberTheory.AnalyticTools.Summation.Abel",
+  "AnalyticNumberTheory.RiemannZeta.DivisorPolynomialMoments"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.FourthMoment": [
+  "AnalyticNumberTheory.RiemannZeta.FourthMomentApproximation",
+  "AnalyticNumberTheory.RiemannZeta.AsymptoticsAndMeans",
+  "AnalyticNumberTheory.AnalyticTools.DyadicIntegrals"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.DyadicIntegrals": [],
+ "AnalyticNumberTheory.PrimeDistribution.InghamKernel": [],
+ "AnalyticNumberTheory.AnalyticTools.MixedWeakMoments": [],
+ "AnalyticNumberTheory.PrimeDistribution.HuxleyMomentBalance": [],
+ "AnalyticNumberTheory.RiemannZeta.RieszDetectorKernel": [
+  "AnalyticNumberTheory.DirichletSeries.RieszKernelBounds",
+  "AnalyticNumberTheory.RiemannZeta.PoleAndBounds"
+ ],
+ "AnalyticNumberTheory.DirichletSeries.RieszKernelBounds": [
+  "AnalyticNumberTheory.DirichletSeries.Perron"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.HuxleyMobiusDistribution": [
+  "AnalyticNumberTheory.SieveMethods.HuxleyLargeValues",
+  "AnalyticNumberTheory.PrimeDistribution.ZetaZeroDetector"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.HuxleyZeroDetector": [
+  "AnalyticNumberTheory.PrimeDistribution.InghamZeroDetector"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.InghamZeroDetector": [
+  "AnalyticNumberTheory.PrimeDistribution.InghamDetectorPolynomial",
+  "AnalyticNumberTheory.RiemannZeta.RieszDetectorShift",
+  "AnalyticNumberTheory.RiemannZeta.RieszDetectorBound"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.InghamDetectorPolynomial": [
+  "AnalyticNumberTheory.PrimeDistribution.InghamRieszInversion",
+  "AnalyticNumberTheory.ExponentialSums.VaughanIdentity"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.InghamRieszInversion": [
+  "AnalyticNumberTheory.PrimeDistribution.ZetaZeroDetector",
+  "AnalyticNumberTheory.DirichletSeries.Perron",
+  "AnalyticNumberTheory.DirichletSeries.Operations"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.RieszDetectorShift": [
+  "AnalyticNumberTheory.RiemannZeta.RieszDetectorKernel",
+  "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.VerticalLineShift"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.RieszDetectorBound": [
+  "AnalyticNumberTheory.RiemannZeta.RieszCriticalKernel",
+  "AnalyticNumberTheory.RiemannZeta.RieszDetectorKernel"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.RieszCriticalKernel": [
+  "AnalyticNumberTheory.DirichletSeries.RieszKernelBounds"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.InghamDensity": [
+  "AnalyticNumberTheory.PrimeDistribution.InghamZeroDetector",
+  "AnalyticNumberTheory.PrimeDistribution.CharacterInghamTypeI",
+  "AnalyticNumberTheory.PrimeDistribution.InghamTypeII",
+  "AnalyticNumberTheory.PrimeDistribution.InghamDyadic",
+  "AnalyticNumberTheory.PrimeDistribution.InghamApplications"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.CharacterInghamTypeI": [
+  "AnalyticNumberTheory.PrimeDistribution.CharacterTypeIMeans"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.CharacterTypeIMeans": [
+  "AnalyticNumberTheory.PrimeDistribution.DyadicCharacterSampling",
+  "AnalyticNumberTheory.PrimeDistribution.BombieriVinogradovBilinear",
+  "AnalyticNumberTheory.SieveMethods.FixedModulusHybridMean"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.DyadicCharacterSampling": [
+  "AnalyticNumberTheory.AnalyticTools.StripSampling",
+  "AnalyticNumberTheory.PrimeDistribution.InghamTypeI"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.StripSampling": [
+  "AnalyticNumberTheory.SieveMethods.DirichletPolynomials"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.BombieriVinogradovBilinear": [
+  "AnalyticNumberTheory.SieveMethods.LargeSieve"
+ ],
+ "AnalyticNumberTheory.SieveMethods.FixedModulusHybridMean": [
+  "AnalyticNumberTheory.SieveMethods.WeightedMeanValues",
+  "AnalyticNumberTheory.DirichletLFunctions.CharacterMomentOrthogonality"
+ ],
+ "AnalyticNumberTheory.SieveMethods.WeightedMeanValues": [
+  "AnalyticNumberTheory.SieveMethods.SeparatedMeanValues",
+  "AnalyticNumberTheory.AnalyticTools.WeightedHilbertInequality"
+ ],
+ "AnalyticNumberTheory.SieveMethods.SeparatedMeanValues": [
+  "AnalyticNumberTheory.SieveMethods.DirichletPolynomials"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.WeightedHilbertInequality": [
+  "AnalyticNumberTheory.AnalyticTools.SharpMixedHilbertKernel",
+  "AnalyticNumberTheory.AnalyticTools.WeightedHilbertMatrix",
+  "AnalyticNumberTheory.AnalyticTools.HilbertMixedForm"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.SharpMixedHilbertKernel": [
+  "AnalyticNumberTheory.AnalyticTools.HilbertKernelEstimates"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.HilbertKernelEstimates": [
+  "AnalyticNumberTheory.AnalyticTools.SeparatedInversePowerSums"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.SeparatedInversePowerSums": [
+  "AnalyticNumberTheory.AnalyticTools.SeparatedLaplaceSums"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.SeparatedLaplaceSums": [],
+ "AnalyticNumberTheory.AnalyticTools.WeightedHilbertMatrix": [],
+ "AnalyticNumberTheory.AnalyticTools.HilbertMixedForm": [
+  "AnalyticNumberTheory.AnalyticTools.HilbertKernelEstimates"
+ ],
+ "AnalyticNumberTheory.DirichletLFunctions.CharacterMomentOrthogonality": [
+  "AnalyticNumberTheory.DirichletLFunctions.Characters",
+  "AnalyticNumberTheory.DirichletLFunctions.PeriodicApproximation"
+ ],
+ "AnalyticNumberTheory.DirichletLFunctions.PeriodicApproximation": [
+  "AnalyticNumberTheory.RiemannZeta.HurwitzApproximation",
+  "AnalyticNumberTheory.RiemannZeta.AsymptoticsAndMeans"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.HurwitzApproximation": [
+  "AnalyticNumberTheory.RiemannZeta.AsymptoticsAndMeans"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.InghamDyadic": [
+  "AnalyticNumberTheory.PrimeDistribution.InghamBalance",
+  "AnalyticNumberTheory.PrimeDistribution.ExplicitFormula",
+  "AnalyticNumberTheory.PrimeDistribution.ShortIntervalsAndLinnik"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.ShortIntervalsAndLinnik": [
+  "AnalyticNumberTheory.PrimeDistribution.Chebyshev",
+  "AnalyticNumberTheory.PrimeDistribution.ArithmeticProgressions",
+  "AnalyticNumberTheory.DirichletLFunctions.Characters",
+  "AnalyticNumberTheory.DirichletLFunctions.CharacterSums",
+  "AnalyticNumberTheory.DirichletLFunctions.FunctionalEquation",
+  "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.Jensen",
+  "AnalyticNumberTheory.AnalyticTools.Summation.Abel",
+  "AnalyticNumberTheory.RiemannZeta.FunctionalEquation",
+  "AnalyticNumberTheory.RiemannZeta.PoleAndBounds"
+ ],
+ "AnalyticNumberTheory.DirichletLFunctions.CharacterSums": [
+  "AnalyticNumberTheory.AnalyticTools.Summation.Abel",
+  "AnalyticNumberTheory.DirichletSeries.Convergence"
+ ],
+ "AnalyticNumberTheory.DirichletLFunctions.FunctionalEquation": [
+  "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.PhragmenLindelof",
+  "AnalyticNumberTheory.AnalyticTools.Gamma.Stirling",
+  "AnalyticNumberTheory.AnalyticTools.Summation.Abel",
+  "AnalyticNumberTheory.AnalyticTools.Summation.EulerMaclaurin"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.InghamApplications": [
+  "AnalyticNumberTheory.PrimeDistribution.InghamBalance",
+  "AnalyticNumberTheory.PrimeDistribution.ShortIntervalEstimates",
+  "AnalyticNumberTheory.PrimeDistribution.ShortIntervalPrimeCounts"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.ShortIntervalEstimates": [
+  "AnalyticNumberTheory.PrimeDistribution.ZetaZeroDensity",
+  "AnalyticNumberTheory.PrimeDistribution.PrimeNumberTheorem"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.ZetaZeroDensity": [
+  "AnalyticNumberTheory.PrimeDistribution.ZetaZeroDetector",
+  "AnalyticNumberTheory.PrimeDistribution.DirichletPolynomialSampling",
+  "AnalyticNumberTheory.PrimeDistribution.ShortIntervalsAndLinnik"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.PrimeNumberTheorem": [
+  "AnalyticNumberTheory.AnalyticTools.Summation.Abel",
+  "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.BorelCaratheodory",
+  "AnalyticNumberTheory.DirichletSeries.Operations",
+  "AnalyticNumberTheory.DirichletSeries.Perron",
+  "AnalyticNumberTheory.RiemannZeta.FunctionalEquation",
+  "AnalyticNumberTheory.RiemannZeta.PoleAndBounds",
+  "AnalyticNumberTheory.PrimeDistribution.Chebyshev",
+  "AnalyticNumberTheory.PrimeDistribution.TwistedPerron"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.TwistedPerron": [
+  "AnalyticNumberTheory.DirichletSeries.HalfIntegerPerron",
+  "AnalyticNumberTheory.PrimeDistribution.ArithmeticProgressions"
+ ],
+ "AnalyticNumberTheory.DirichletSeries.HalfIntegerPerron": [
+  "AnalyticNumberTheory.AnalyticTools.Summation.Abel",
+  "AnalyticNumberTheory.DirichletSeries.Perron"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.ShortIntervalPrimeCounts": [
+  "AnalyticNumberTheory.PrimeDistribution.Chebyshev"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.PointwiseZetaDensity": [
+  "AnalyticNumberTheory.PrimeDistribution.PointwiseDensityBalance",
+  "AnalyticNumberTheory.PrimeDistribution.MontgomeryZetaInputs",
+  "AnalyticNumberTheory.PrimeDistribution.MontgomeryZetaDetector",
+  "AnalyticNumberTheory.SieveMethods.SparseCharacterSampling",
+  "AnalyticNumberTheory.DirichletLFunctions.AllHeightWeyl"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.PointwiseDensityBalance": [
+  "AnalyticNumberTheory.PrimeDistribution.PointwiseDensityDetection",
+  "AnalyticNumberTheory.PrimeDistribution.MontgomeryDensityBalance",
+  "AnalyticNumberTheory.PrimeDistribution.CharacterInghamCounts"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.PointwiseDensityDetection": [
+  "AnalyticNumberTheory.PrimeDistribution.PointwiseDensityParameters",
+  "AnalyticNumberTheory.PrimeDistribution.PointwiseCharacterTypeII",
+  "AnalyticNumberTheory.PrimeDistribution.SparseMontgomeryTypeI",
+  "AnalyticNumberTheory.PrimeDistribution.CharacterDetectorWindow"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.PointwiseDensityParameters": [],
+ "AnalyticNumberTheory.PrimeDistribution.PointwiseCharacterTypeII": [
+  "AnalyticNumberTheory.PrimeDistribution.PointwiseDetectorMoments",
+  "AnalyticNumberTheory.DirichletLFunctions.AbsolutePolynomialBounds",
+  "AnalyticNumberTheory.PrimeDistribution.SparseMollifierMean",
+  "AnalyticNumberTheory.PrimeDistribution.SparseDetectorIntegral"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.PointwiseDetectorMoments": [
+  "AnalyticNumberTheory.PrimeDistribution.CharacterInghamTypeII"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.CharacterInghamTypeII": [
+  "AnalyticNumberTheory.PrimeDistribution.FamilyDetectorMoments"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.FamilyDetectorMoments": [
+  "AnalyticNumberTheory.PrimeDistribution.InghamKernel",
+  "AnalyticNumberTheory.AnalyticTools.Summation.DyadicWindowMeans",
+  "AnalyticNumberTheory.AnalyticTools.FamilyIntegralMoments"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.Summation.DyadicWindowMeans": [],
+ "AnalyticNumberTheory.DirichletLFunctions.AbsolutePolynomialBounds": [
+  "AnalyticNumberTheory.DirichletLFunctions.VinogradovStrips",
+  "AnalyticNumberTheory.DirichletSeries.Ramachandra"
+ ],
+ "AnalyticNumberTheory.DirichletLFunctions.VinogradovStrips": [
+  "AnalyticNumberTheory.RiemannZeta.HurwitzVinogradovStrips",
+  "AnalyticNumberTheory.DirichletLFunctions.VinogradovGrowth"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.HurwitzVinogradovStrips": [
+  "AnalyticNumberTheory.RiemannZeta.HurwitzVinogradov"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.HurwitzVinogradov": [
+  "AnalyticNumberTheory.RiemannZeta.HurwitzVinogradovBlocks",
+  "AnalyticNumberTheory.RiemannZeta.HurwitzApproximation"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.HurwitzVinogradovBlocks": [
+  "AnalyticNumberTheory.ExponentialSums.VinogradovLogarithmicSums",
+  "AnalyticNumberTheory.RiemannZeta.VinogradovKorobovGrowth",
+  "AnalyticNumberTheory.AnalyticTools.CubicExponentialSum"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovLogarithmicSums": [
+  "AnalyticNumberTheory.ExponentialSums.VinogradovLogBlocks",
+  "AnalyticNumberTheory.ExponentialSums.HigherLogarithmicBlocks"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovLogBlocks": [
+  "AnalyticNumberTheory.ExponentialSums.VinogradovLogBilinear",
+  "AnalyticNumberTheory.ExponentialSums.VinogradovLogShifts",
+  "AnalyticNumberTheory.ExponentialSums.VinogradovDegreeBounds"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovLogBilinear": [
+  "AnalyticNumberTheory.ExponentialSums.VinogradovBilinearBounds",
+  "AnalyticNumberTheory.ExponentialSums.VinogradovLogCoefficients"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovBilinearBounds": [
+  "AnalyticNumberTheory.ExponentialSums.VinogradovLinearKernels"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovLinearKernels": [
+  "AnalyticNumberTheory.ExponentialSums.VinogradovBilinearSums"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovBilinearSums": [
+  "AnalyticNumberTheory.ExponentialSums.VinogradovMixedMoments",
+  "AnalyticNumberTheory.ExponentialSums.VinogradovAffine",
+  "AnalyticNumberTheory.ExponentialSums.LinearAndWeyl"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovMixedMoments": [
+  "AnalyticNumberTheory.ExponentialSums.VinogradovTorus"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovTorus": [
+  "AnalyticNumberTheory.ExponentialSums.VinogradovShiftedCounts"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovShiftedCounts": [
+  "AnalyticNumberTheory.ExponentialSums.VinogradovLowerBounds"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovLowerBounds": [
+  "AnalyticNumberTheory.ExponentialSums.VinogradovDiagonal"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovDiagonal": [
+  "AnalyticNumberTheory.ExponentialSums.VinogradovMeanValue"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovMeanValue": [],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovAffine": [
+  "AnalyticNumberTheory.ExponentialSums.VinogradovShiftedCounts"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovLogCoefficients": [
+  "AnalyticNumberTheory.ExponentialSums.VinogradovLinearKernels",
+  "AnalyticNumberTheory.ExponentialSums.VinogradovLogTaylor"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovLogTaylor": [
+  "AnalyticNumberTheory.ExponentialSums.VinogradovBilinearSums"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovLogShifts": [
+  "AnalyticNumberTheory.ExponentialSums.VinogradovLogTaylor"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovDegreeBounds": [
+  "AnalyticNumberTheory.ExponentialSums.VinogradovIteration"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovIteration": [
+  "AnalyticNumberTheory.ExponentialSums.VinogradovRecursion",
+  "AnalyticNumberTheory.ExponentialSums.VinogradovScale"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovRecursion": [
+  "AnalyticNumberTheory.ExponentialSums.VinogradovMarking",
+  "AnalyticNumberTheory.ExponentialSums.VinogradovSingular"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovMarking": [
+  "AnalyticNumberTheory.ExponentialSums.VinogradovNonsingular"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovNonsingular": [
+  "AnalyticNumberTheory.ExponentialSums.VinogradovConditionedCount",
+  "AnalyticNumberTheory.ExponentialSums.VinogradovMixedMoments"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovConditionedCount": [
+  "AnalyticNumberTheory.ExponentialSums.VinogradovAffine",
+  "AnalyticNumberTheory.ExponentialSums.VinogradovCongruences"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovCongruences": [
+  "AnalyticNumberTheory.ExponentialSums.VinogradovCongruenceRoots"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovCongruenceRoots": [
+  "AnalyticNumberTheory.ExponentialSums.VinogradovDiagonal"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovSingular": [
+  "AnalyticNumberTheory.ExponentialSums.VinogradovMixedMoments",
+  "AnalyticNumberTheory.ExponentialSums.VinogradovAffine"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.VinogradovScale": [],
+ "AnalyticNumberTheory.ExponentialSums.HigherLogarithmicBlocks": [
+  "AnalyticNumberTheory.ExponentialSums.LogPhaseDifferences",
+  "AnalyticNumberTheory.ExponentialSums.DifferencingBounds"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.LogPhaseDifferences": [
+  "AnalyticNumberTheory.ExponentialSums.LinearAndWeyl",
+  "AnalyticNumberTheory.ExponentialSums.LogarithmicPhases"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.DifferencingBounds": [
+  "AnalyticNumberTheory.ExponentialSums.LinearAndWeyl",
+  "AnalyticNumberTheory.ExponentialSums.VanDerCorput"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.VinogradovKorobovGrowth": [
+  "AnalyticNumberTheory.RiemannZeta.LogarithmicBlockGrowth"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.LogarithmicBlockGrowth": [
+  "AnalyticNumberTheory.RiemannZeta.AsymptoticsAndMeans",
+  "AnalyticNumberTheory.ExponentialSums.LogarithmicPhases",
+  "AnalyticNumberTheory.ExponentialSums.LinearAndWeyl",
+  "AnalyticNumberTheory.AnalyticTools.Summation.Abel",
+  "AnalyticNumberTheory.AnalyticTools.Summation.DyadicBlocks"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.CubicExponentialSum": [],
+ "AnalyticNumberTheory.DirichletLFunctions.VinogradovGrowth": [
+  "AnalyticNumberTheory.RiemannZeta.HurwitzVinogradov",
+  "AnalyticNumberTheory.DirichletLFunctions.WeylBound"
+ ],
+ "AnalyticNumberTheory.DirichletLFunctions.WeylBound": [
+  "AnalyticNumberTheory.RiemannZeta.HurwitzWeyl",
+  "AnalyticNumberTheory.DirichletLFunctions.PeriodicApproximation",
+  "AnalyticNumberTheory.DirichletLFunctions.Characters"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.HurwitzWeyl": [
+  "AnalyticNumberTheory.RiemannZeta.HurwitzApproximation",
+  "AnalyticNumberTheory.ExponentialSums.LogarithmicBlocks",
+  "AnalyticNumberTheory.AnalyticTools.Summation.Abel"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.LogarithmicBlocks": [
+  "AnalyticNumberTheory.ExponentialSums.LogarithmicPhases",
+  "AnalyticNumberTheory.AnalyticTools.Summation.DyadicBlocks"
+ ],
+ "AnalyticNumberTheory.DirichletSeries.Ramachandra": [
+  "AnalyticNumberTheory.DirichletSeries.ExponentialSmoothing"
+ ],
+ "AnalyticNumberTheory.DirichletSeries.ExponentialSmoothing": [
+  "AnalyticNumberTheory.AnalyticTools.Gamma.SmoothingKernel",
+  "AnalyticNumberTheory.DirichletSeries.Convergence"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.Gamma.SmoothingKernel": [
+  "AnalyticNumberTheory.AnalyticTools.Gamma.MellinInversion",
+  "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.VerticalCauchyShift"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.Gamma.MellinInversion": [
+  "AnalyticNumberTheory.AnalyticTools.Gamma.VerticalDecay",
+  "AnalyticNumberTheory.AnalyticTools.Transforms"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.VerticalCauchyShift": [
+  "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.VerticalLineShift"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.SparseMollifierMean": [
+  "AnalyticNumberTheory.PrimeDistribution.SparseDyadicPolynomials",
+  "AnalyticNumberTheory.PrimeDistribution.CharacterMollifierMean"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.SparseDyadicPolynomials": [
+  "AnalyticNumberTheory.PrimeDistribution.InghamTypeI",
+  "AnalyticNumberTheory.SieveMethods.SparseCharacterBound"
+ ],
+ "AnalyticNumberTheory.SieveMethods.SparseCharacterBound": [
+  "AnalyticNumberTheory.DirichletSeries.VerticalOrder"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.CharacterMollifierMean": [
+  "AnalyticNumberTheory.PrimeDistribution.CharacterTypeIMeans",
+  "AnalyticNumberTheory.PrimeDistribution.InghamMomentBounds"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.SparseDetectorIntegral": [
+  "AnalyticNumberTheory.PrimeDistribution.CharacterInghamTypeII"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.SparseMontgomeryTypeI": [
+  "AnalyticNumberTheory.PrimeDistribution.SparseDyadicPolynomials"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.CharacterDetectorWindow": [
+  "AnalyticNumberTheory.PrimeDistribution.CharacterMellinDetector"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.CharacterMellinDetector": [
+  "AnalyticNumberTheory.PrimeDistribution.CharacterRieszInversion",
+  "AnalyticNumberTheory.PrimeDistribution.InghamDetectorPolynomial",
+  "AnalyticNumberTheory.DirichletSeries.RieszZeroShift",
+  "AnalyticNumberTheory.DirichletLFunctions.AbsolutePolynomialBounds",
+  "AnalyticNumberTheory.DirichletLFunctions.ZeroFreeRegion"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.CharacterRieszInversion": [
+  "AnalyticNumberTheory.PrimeDistribution.InghamRieszInversion",
+  "AnalyticNumberTheory.PrimeDistribution.DirichletZeroDetector"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.DirichletZeroDetector": [
+  "AnalyticNumberTheory.PrimeDistribution.ZetaZeroDetector",
+  "AnalyticNumberTheory.DirichletLFunctions.Truncation"
+ ],
+ "AnalyticNumberTheory.DirichletLFunctions.Truncation": [
+  "AnalyticNumberTheory.DirichletLFunctions.FunctionalEquation",
+  "AnalyticNumberTheory.DirichletSeries.VerticalOrder"
+ ],
+ "AnalyticNumberTheory.DirichletSeries.RieszZeroShift": [
+  "AnalyticNumberTheory.DirichletSeries.RieszKernelBounds",
+  "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.VerticalLineShift"
+ ],
+ "AnalyticNumberTheory.DirichletLFunctions.ZeroFreeRegion": [
+  "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.BorelCaratheodory",
+  "AnalyticNumberTheory.DirichletSeries.EulerProduct",
+  "AnalyticNumberTheory.DirichletSeries.Operations",
+  "AnalyticNumberTheory.RiemannZeta.FunctionalEquation",
+  "AnalyticNumberTheory.RiemannZeta.PoleAndBounds",
+  "AnalyticNumberTheory.DirichletLFunctions.Characters",
+  "AnalyticNumberTheory.DirichletLFunctions.CharacterSums",
+  "AnalyticNumberTheory.DirichletLFunctions.FunctionalEquation"
+ ],
+ "AnalyticNumberTheory.DirichletSeries.EulerProduct": [],
+ "AnalyticNumberTheory.PrimeDistribution.MontgomeryDensityBalance": [
+  "AnalyticNumberTheory.PrimeDistribution.InghamBalance"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.CharacterInghamCounts": [
+  "AnalyticNumberTheory.PrimeDistribution.CharacterInghamBalance",
+  "AnalyticNumberTheory.PrimeDistribution.DirichletZeroCountDensity"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.CharacterInghamBalance": [
+  "AnalyticNumberTheory.PrimeDistribution.CharacterInghamTypeI",
+  "AnalyticNumberTheory.PrimeDistribution.CharacterInghamTypeII",
+  "AnalyticNumberTheory.PrimeDistribution.CharacterMollifierMean",
+  "AnalyticNumberTheory.PrimeDistribution.CharacterDetectorWindow",
+  "AnalyticNumberTheory.PrimeDistribution.InghamBalance",
+  "AnalyticNumberTheory.DirichletLFunctions.PrimitiveMomentComparison"
+ ],
+ "AnalyticNumberTheory.DirichletLFunctions.PrimitiveMomentComparison": [
+  "AnalyticNumberTheory.DirichletLFunctions.PrimitiveMomentDiagonal",
+  "AnalyticNumberTheory.DirichletLFunctions.CriticalMeanSquare",
+  "AnalyticNumberTheory.AnalyticTools.FourthRootMeanComparison"
+ ],
+ "AnalyticNumberTheory.DirichletLFunctions.PrimitiveMomentDiagonal": [
+  "AnalyticNumberTheory.DirichletLFunctions.ReducedHarmonicSum",
+  "AnalyticNumberTheory.DirichletLFunctions.PrimitiveMovingWaves"
+ ],
+ "AnalyticNumberTheory.DirichletLFunctions.ReducedHarmonicSum": [
+  "AnalyticNumberTheory.DirichletLFunctions.CharacterFamilySecondMoment",
+  "AnalyticNumberTheory.DirichletLFunctions.PeriodicApproximateFunctionalEquation"
+ ],
+ "AnalyticNumberTheory.DirichletLFunctions.CharacterFamilySecondMoment": [
+  "AnalyticNumberTheory.DirichletLFunctions.CharacterMomentOrthogonality",
+  "AnalyticNumberTheory.DirichletLFunctions.CharacterHarmonics",
+  "AnalyticNumberTheory.RiemannZeta.HurwitzCriticalSecondMoment"
+ ],
+ "AnalyticNumberTheory.DirichletLFunctions.CharacterHarmonics": [
+  "AnalyticNumberTheory.DirichletLFunctions.Characters"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.HurwitzCriticalSecondMoment": [
+  "AnalyticNumberTheory.RiemannZeta.HurwitzWaveComparison",
+  "AnalyticNumberTheory.RiemannZeta.HurwitzWaveEnergy"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.HurwitzWaveComparison": [
+  "AnalyticNumberTheory.RiemannZeta.HurwitzCriticalWaves",
+  "AnalyticNumberTheory.RiemannZeta.HurwitzMeanSquare",
+  "AnalyticNumberTheory.AnalyticTools.FourthRootMeanComparison"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.HurwitzCriticalWaves": [
+  "AnalyticNumberTheory.RiemannZeta.HurwitzCriticalModel",
+  "AnalyticNumberTheory.RiemannZeta.HurwitzCriticalDiagonal",
+  "AnalyticNumberTheory.AnalyticTools.MovingPolynomialEnergy"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.HurwitzCriticalModel": [
+  "AnalyticNumberTheory.RiemannZeta.RiemannSiegelCosine",
+  "AnalyticNumberTheory.RiemannZeta.HurwitzSaddleEndpoints"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.RiemannSiegelCosine": [
+  "AnalyticNumberTheory.RiemannZeta.HurwitzLogFreeApproximation",
+  "AnalyticNumberTheory.RiemannZeta.RiemannDualGamma",
+  "AnalyticNumberTheory.RiemannZeta.HardyGammaPhase",
+  "AnalyticNumberTheory.RiemannZeta.HurwitzApproximation"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.HurwitzLogFreeApproximation": [
+  "AnalyticNumberTheory.RiemannZeta.HurwitzSharpWindowCancellation",
+  "AnalyticNumberTheory.RiemannZeta.RiemannSharpApproximation"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.HurwitzSharpWindowCancellation": [
+  "AnalyticNumberTheory.RiemannZeta.HurwitzEndpointPhases",
+  "AnalyticNumberTheory.ExponentialSums.StationaryFrequencyWindow"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.HurwitzEndpointPhases": [
+  "AnalyticNumberTheory.RiemannZeta.HurwitzStationaryWindow",
+  "AnalyticNumberTheory.RiemannZeta.HurwitzFrequencyWindow",
+  "AnalyticNumberTheory.ExponentialSums.ShiftedSineHarmonics"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.HurwitzStationaryWindow": [
+  "AnalyticNumberTheory.RiemannZeta.HurwitzUniformHeads",
+  "AnalyticNumberTheory.RiemannZeta.HurwitzStationaryEndpoint"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.HurwitzUniformHeads": [
+  "AnalyticNumberTheory.RiemannZeta.HurwitzEndpointExpansion"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.HurwitzEndpointExpansion": [
+  "AnalyticNumberTheory.RiemannZeta.HurwitzFourierExpansion",
+  "AnalyticNumberTheory.AnalyticTools.Summation.MonotoneIntegralWeights"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.HurwitzFourierExpansion": [
+  "AnalyticNumberTheory.RiemannZeta.HurwitzSharpCutoff",
+  "AnalyticNumberTheory.RiemannZeta.HurwitzFourierTails"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.HurwitzSharpCutoff": [
+  "AnalyticNumberTheory.RiemannZeta.AsymptoticsAndMeans"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.HurwitzFourierTails": [
+  "AnalyticNumberTheory.RiemannZeta.HurwitzFourierIntegrals"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.HurwitzFourierIntegrals": [
+  "AnalyticNumberTheory.AnalyticTools.OscillatoryGamma",
+  "AnalyticNumberTheory.AnalyticTools.Summation.WeightedIntegrals",
+  "AnalyticNumberTheory.ExponentialSums.VanDerCorput"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.OscillatoryGamma": [
+  "AnalyticNumberTheory.AnalyticTools.GammaLaplace"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.GammaLaplace": [],
+ "AnalyticNumberTheory.AnalyticTools.Summation.WeightedIntegrals": [],
+ "AnalyticNumberTheory.AnalyticTools.Summation.MonotoneIntegralWeights": [
+  "AnalyticNumberTheory.AnalyticTools.Summation.WeightedIntegrals"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.HurwitzStationaryEndpoint": [
+  "AnalyticNumberTheory.RiemannZeta.HurwitzFourierTails"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.HurwitzFrequencyWindow": [
+  "AnalyticNumberTheory.RiemannZeta.HurwitzFourierExpansion",
+  "AnalyticNumberTheory.RiemannZeta.HurwitzStationaryEndpoint"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.ShiftedSineHarmonics": [
+  "AnalyticNumberTheory.ExponentialSums.SineHarmonicSums"
+ ],
+ "AnalyticNumberTheory.ExponentialSums.SineHarmonicSums": [],
+ "AnalyticNumberTheory.ExponentialSums.StationaryFrequencyWindow": [
+  "AnalyticNumberTheory.ExponentialSums.ShiftedSineHarmonics"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.RiemannSharpApproximation": [
+  "AnalyticNumberTheory.RiemannZeta.HurwitzApproximateFunctionalEquation"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.HurwitzApproximateFunctionalEquation": [
+  "AnalyticNumberTheory.RiemannZeta.HurwitzFrequencyWindow",
+  "AnalyticNumberTheory.RiemannZeta.HurwitzHighFrequencies",
+  "AnalyticNumberTheory.RiemannZeta.HurwitzConjugation"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.HurwitzHighFrequencies": [
+  "AnalyticNumberTheory.RiemannZeta.HurwitzFourierExpansion"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.HurwitzConjugation": [
+  "AnalyticNumberTheory.RiemannZeta.HurwitzFourierExpansion"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.RiemannDualGamma": [
+  "AnalyticNumberTheory.RiemannZeta.RiemannSharpApproximation",
+  "AnalyticNumberTheory.AnalyticTools.Gamma.Stirling"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.HardyGammaPhase": [
+  "AnalyticNumberTheory.RiemannZeta.HardyOscillation",
+  "AnalyticNumberTheory.AnalyticTools.Gamma.Stirling"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.HardyOscillation": [
+  "AnalyticNumberTheory.ExponentialSums.VanDerCorput",
+  "AnalyticNumberTheory.RiemannZeta.AsymptoticsAndMeans"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.HurwitzSaddleEndpoints": [
+  "AnalyticNumberTheory.RiemannZeta.HurwitzSaddleDecomposition",
+  "AnalyticNumberTheory.RiemannZeta.HurwitzSaddleKernel",
+  "AnalyticNumberTheory.RiemannZeta.HurwitzNonstationaryContour"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.HurwitzSaddleDecomposition": [
+  "AnalyticNumberTheory.RiemannZeta.HurwitzGeometricTails",
+  "AnalyticNumberTheory.RiemannZeta.HurwitzRotatedHeads",
+  "AnalyticNumberTheory.RiemannZeta.HurwitzFrequencyWindow"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.HurwitzGeometricTails": [
+  "AnalyticNumberTheory.RiemannZeta.HurwitzGeometricContours",
+  "AnalyticNumberTheory.RiemannZeta.HurwitzFourierExpansion"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.HurwitzGeometricContours": [
+  "AnalyticNumberTheory.RiemannZeta.HurwitzRotatedTails"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.HurwitzRotatedTails": [
+  "AnalyticNumberTheory.RiemannZeta.HurwitzFourierTails",
+  "AnalyticNumberTheory.AnalyticTools.FourierPowerContours"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.FourierPowerContours": [],
+ "AnalyticNumberTheory.RiemannZeta.HurwitzRotatedHeads": [
+  "AnalyticNumberTheory.RiemannZeta.HurwitzRotatedTails"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.HurwitzSaddleKernel": [
+  "AnalyticNumberTheory.RiemannZeta.HurwitzSaddleGaussian",
+  "AnalyticNumberTheory.RiemannZeta.HurwitzGeometricTails"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.HurwitzSaddleGaussian": [
+  "AnalyticNumberTheory.RiemannZeta.RiemannSiegelCorrection"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.RiemannSiegelCorrection": [
+  "AnalyticNumberTheory.AnalyticTools.MordellEvaluation"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.MordellEvaluation": [
+  "AnalyticNumberTheory.AnalyticTools.MordellIntegral"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.MordellIntegral": [
+  "AnalyticNumberTheory.AnalyticTools.MordellGaussian",
+  "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.VerticalCauchy"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.MordellGaussian": [],
+ "AnalyticNumberTheory.RiemannZeta.HurwitzNonstationaryContour": [
+  "AnalyticNumberTheory.RiemannZeta.HurwitzGeometricTails"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.HurwitzCriticalDiagonal": [
+  "AnalyticNumberTheory.AnalyticTools.ShiftedHarmonicRemainder",
+  "AnalyticNumberTheory.RiemannZeta.CriticalDiagonalIntegral"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.ShiftedHarmonicRemainder": [
+  "AnalyticNumberTheory.AnalyticTools.HarmonicRemainder",
+  "AnalyticNumberTheory.AnalyticTools.Gamma.Basic"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.HarmonicRemainder": [],
+ "AnalyticNumberTheory.RiemannZeta.CriticalDiagonalIntegral": [
+  "AnalyticNumberTheory.AnalyticTools.HarmonicRemainder",
+  "AnalyticNumberTheory.AnalyticTools.Summation.Abel"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.MovingPolynomialEnergy": [],
+ "AnalyticNumberTheory.RiemannZeta.HurwitzMeanSquare": [
+  "AnalyticNumberTheory.RiemannZeta.HurwitzPolynomials",
+  "AnalyticNumberTheory.DirichletSeries.CriticalMeanValues"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.HurwitzPolynomials": [
+  "AnalyticNumberTheory.RiemannZeta.HurwitzApproximation",
+  "AnalyticNumberTheory.SieveMethods.SeparatedMeanValues"
+ ],
+ "AnalyticNumberTheory.DirichletSeries.CriticalMeanValues": [
+  "AnalyticNumberTheory.SieveMethods.DirichletPolynomials"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.FourthRootMeanComparison": [],
+ "AnalyticNumberTheory.RiemannZeta.HurwitzWaveEnergy": [
+  "AnalyticNumberTheory.RiemannZeta.HurwitzWavePairs"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.HurwitzWavePairs": [
+  "AnalyticNumberTheory.RiemannZeta.HurwitzCriticalWaves",
+  "AnalyticNumberTheory.RiemannZeta.ShiftedHardyKernels",
+  "AnalyticNumberTheory.RiemannZeta.CriticalCosineOffDiagonal"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.ShiftedHardyKernels": [
+  "AnalyticNumberTheory.RiemannZeta.HardyOscillation"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.CriticalCosineOffDiagonal": [
+  "AnalyticNumberTheory.RiemannZeta.CriticalCosineExpansion",
+  "AnalyticNumberTheory.AnalyticTools.Summation.DyadicBlocks"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.CriticalCosineExpansion": [
+  "AnalyticNumberTheory.RiemannZeta.CriticalCosineKernels"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.CriticalCosineKernels": [
+  "AnalyticNumberTheory.RiemannZeta.HardyOscillation"
+ ],
+ "AnalyticNumberTheory.DirichletLFunctions.PeriodicApproximateFunctionalEquation": [
+  "AnalyticNumberTheory.RiemannZeta.RiemannSharpApproximation",
+  "AnalyticNumberTheory.DirichletLFunctions.PeriodicApproximation"
+ ],
+ "AnalyticNumberTheory.DirichletLFunctions.PrimitiveMovingWaves": [
+  "AnalyticNumberTheory.DirichletLFunctions.PrimitiveCriticalPolynomial",
+  "AnalyticNumberTheory.RiemannZeta.WeightedHardyEnergy"
+ ],
+ "AnalyticNumberTheory.DirichletLFunctions.PrimitiveCriticalPolynomial": [
+  "AnalyticNumberTheory.DirichletLFunctions.PrimitiveHardyPhase",
+  "AnalyticNumberTheory.DirichletLFunctions.PeriodicLogFreeApproximation"
+ ],
+ "AnalyticNumberTheory.DirichletLFunctions.PrimitiveHardyPhase": [
+  "AnalyticNumberTheory.DirichletLFunctions.PrimitiveApproximateFunctionalEquation",
+  "AnalyticNumberTheory.RiemannZeta.RiemannSiegelCosine",
+  "AnalyticNumberTheory.RiemannZeta.HurwitzSaddleEndpoints"
+ ],
+ "AnalyticNumberTheory.DirichletLFunctions.PrimitiveApproximateFunctionalEquation": [
+  "AnalyticNumberTheory.DirichletLFunctions.PeriodicApproximateFunctionalEquation",
+  "AnalyticNumberTheory.DirichletLFunctions.GaussSums"
+ ],
+ "AnalyticNumberTheory.DirichletLFunctions.PeriodicLogFreeApproximation": [
+  "AnalyticNumberTheory.DirichletLFunctions.PrimitiveApproximateFunctionalEquation",
+  "AnalyticNumberTheory.RiemannZeta.HurwitzLogFreeApproximation"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.WeightedHardyEnergy": [
+  "AnalyticNumberTheory.RiemannZeta.WeightedHardyWaves"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.WeightedHardyWaves": [
+  "AnalyticNumberTheory.RiemannZeta.ShiftedHardyKernels",
+  "AnalyticNumberTheory.RiemannZeta.CriticalCosineOffDiagonal",
+  "AnalyticNumberTheory.AnalyticTools.MovingPolynomialEnergy"
+ ],
+ "AnalyticNumberTheory.DirichletLFunctions.CriticalMeanSquare": [
+  "AnalyticNumberTheory.DirichletLFunctions.PeriodicApproximation",
+  "AnalyticNumberTheory.DirichletLFunctions.CharacterHarmonics",
+  "AnalyticNumberTheory.DirichletSeries.CriticalMeanValues"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.DirichletZeroCountDensity": [
+  "AnalyticNumberTheory.PrimeDistribution.DirichletZeroDensity"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.DirichletZeroDensity": [
+  "AnalyticNumberTheory.PrimeDistribution.DirichletZeroDetector",
+  "AnalyticNumberTheory.PrimeDistribution.CharacterPolynomialSampling",
+  "AnalyticNumberTheory.PrimeDistribution.ZeroDetectorBlocks",
+  "AnalyticNumberTheory.DirichletLFunctions.ZeroExpansion"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.CharacterPolynomialSampling": [
+  "AnalyticNumberTheory.PrimeDistribution.DirichletPolynomialSampling",
+  "AnalyticNumberTheory.PrimeDistribution.BombieriVinogradovBilinear"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.ZeroDetectorBlocks": [
+  "AnalyticNumberTheory.PrimeDistribution.ZetaZeroDetector",
+  "AnalyticNumberTheory.PrimeDistribution.DirichletPolynomialSampling"
+ ],
+ "AnalyticNumberTheory.DirichletLFunctions.ZeroExpansion": [
+  "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.BorelCaratheodory",
+  "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.Jensen",
+  "AnalyticNumberTheory.AnalyticTools.EntireFunctions.HadamardFactorization",
+  "AnalyticNumberTheory.AnalyticTools.EntireFunctions.Order",
+  "AnalyticNumberTheory.AnalyticTools.Gamma.Basic",
+  "AnalyticNumberTheory.AnalyticTools.Gamma.Stirling",
+  "AnalyticNumberTheory.DirichletLFunctions.CharacterSums",
+  "AnalyticNumberTheory.DirichletLFunctions.Characters",
+  "AnalyticNumberTheory.DirichletLFunctions.FunctionalEquation",
+  "AnalyticNumberTheory.DirichletLFunctions.GaussSums",
+  "AnalyticNumberTheory.RiemannZeta.FunctionalEquation",
+  "AnalyticNumberTheory.RiemannZeta.PoleAndBounds"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.MontgomeryZetaInputs": [
+  "AnalyticNumberTheory.PrimeDistribution.MontgomeryZetaLowZeros",
+  "AnalyticNumberTheory.RiemannZeta.FourthMomentNarrowStrip",
+  "AnalyticNumberTheory.PrimeDistribution.CharacterInghamCounts"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.MontgomeryZetaLowZeros": [
+  "AnalyticNumberTheory.PrimeDistribution.ShortIntervalsAndLinnik",
+  "AnalyticNumberTheory.PrimeDistribution.ExplicitFormula",
+  "AnalyticNumberTheory.RiemannZeta.ZeroCounting"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.ZeroCounting": [
+  "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.BorelCaratheodory",
+  "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.Jensen",
+  "AnalyticNumberTheory.AnalyticTools.Gamma.Basic",
+  "AnalyticNumberTheory.AnalyticTools.Gamma.Stirling",
+  "AnalyticNumberTheory.RiemannZeta.FunctionalEquation",
+  "AnalyticNumberTheory.RiemannZeta.PoleAndBounds",
+  "AnalyticNumberTheory.RiemannZeta.HadamardProduct"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.HadamardProduct": [
+  "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.Jensen",
+  "AnalyticNumberTheory.AnalyticTools.EntireFunctions.HadamardFactorization",
+  "AnalyticNumberTheory.AnalyticTools.Gamma.Basic",
+  "AnalyticNumberTheory.DirichletSeries.Convergence",
+  "AnalyticNumberTheory.DirichletSeries.EulerProduct",
+  "AnalyticNumberTheory.DirichletSeries.Operations",
+  "AnalyticNumberTheory.RiemannZeta.FunctionalEquation",
+  "AnalyticNumberTheory.RiemannZeta.PoleAndBounds"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.FourthMomentNarrowStrip": [
+  "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.NearLineInterpolation",
+  "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.PairedVerticalIntegrals",
+  "AnalyticNumberTheory.RiemannZeta.FourthMomentLog",
+  "AnalyticNumberTheory.RiemannZeta.PoleAndBounds"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.NearLineInterpolation": [
+  "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.RectangleInterpolation"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.RectangleInterpolation": [],
+ "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.PairedVerticalIntegrals": [],
+ "AnalyticNumberTheory.PrimeDistribution.MontgomeryZetaDetector": [
+  "AnalyticNumberTheory.RiemannZeta.MontgomeryDetectorKernel",
+  "AnalyticNumberTheory.PrimeDistribution.InghamZeroDetector"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.MontgomeryDetectorKernel": [
+  "AnalyticNumberTheory.RiemannZeta.RieszDetectorKernel",
+  "AnalyticNumberTheory.DirichletSeries.RieszKernelBounds"
+ ],
+ "AnalyticNumberTheory.SieveMethods.SparseCharacterSampling": [
+  "AnalyticNumberTheory.SieveMethods.SparseCharacterBound",
+  "AnalyticNumberTheory.SieveMethods.SparseCharacterGram"
+ ],
+ "AnalyticNumberTheory.SieveMethods.SparseCharacterGram": [
+  "AnalyticNumberTheory.SieveMethods.InfiniteGramSampling",
+  "AnalyticNumberTheory.SieveMethods.CharacterGramEntries",
+  "AnalyticNumberTheory.SieveMethods.CharacterCorrelationFamilies",
+  "AnalyticNumberTheory.PrimeDistribution.InghamKernel"
+ ],
+ "AnalyticNumberTheory.SieveMethods.InfiniteGramSampling": [
+  "AnalyticNumberTheory.SieveMethods.LargeSieve"
+ ],
+ "AnalyticNumberTheory.SieveMethods.CharacterGramEntries": [
+  "AnalyticNumberTheory.SieveMethods.SmoothedCharacterKernel"
+ ],
+ "AnalyticNumberTheory.SieveMethods.SmoothedCharacterKernel": [
+  "AnalyticNumberTheory.AnalyticTools.Gamma.PositiveSmoothingShift",
+  "AnalyticNumberTheory.SieveMethods.CharacterKernelVerticalBound",
+  "AnalyticNumberTheory.DirichletSeries.ExponentialSmoothing",
+  "AnalyticNumberTheory.DirichletLFunctions.PoleClearedCharacter",
+  "AnalyticNumberTheory.DirichletLFunctions.ConductorLeftEdge"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.Gamma.PositiveSmoothingShift": [
+  "AnalyticNumberTheory.AnalyticTools.Gamma.SmoothingKernel",
+  "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.VerticalResidue"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.VerticalResidue": [
+  "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.HigherCauchy"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.HigherCauchy": [
+  "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.VerticalCauchyShift"
+ ],
+ "AnalyticNumberTheory.SieveMethods.CharacterKernelVerticalBound": [
+  "AnalyticNumberTheory.DirichletLFunctions.ConductorLeftEdge",
+  "AnalyticNumberTheory.AnalyticTools.Gamma.SmoothingKernel"
+ ],
+ "AnalyticNumberTheory.DirichletLFunctions.ConductorLeftEdge": [
+  "AnalyticNumberTheory.AnalyticTools.Gamma.ReflectedStripRatio",
+  "AnalyticNumberTheory.DirichletLFunctions.FunctionalEquation",
+  "AnalyticNumberTheory.DirichletLFunctions.ZeroFreeRegion",
+  "AnalyticNumberTheory.DirichletLFunctions.CharacterSums",
+  "AnalyticNumberTheory.DirichletSeries.Operations"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.Gamma.ReflectedStripRatio": [
+  "AnalyticNumberTheory.AnalyticTools.Gamma.GaussianRatios"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.Gamma.GaussianRatios": [
+  "AnalyticNumberTheory.AnalyticTools.Gamma.Stirling"
+ ],
+ "AnalyticNumberTheory.DirichletLFunctions.PoleClearedCharacter": [
+  "AnalyticNumberTheory.DirichletLFunctions.FunctionalEquation"
+ ],
+ "AnalyticNumberTheory.SieveMethods.CharacterCorrelationFamilies": [
+  "AnalyticNumberTheory.PrimeDistribution.BombieriVinogradovBilinear",
+  "AnalyticNumberTheory.DirichletLFunctions.Characters"
+ ],
+ "AnalyticNumberTheory.DirichletLFunctions.AllHeightWeyl": [
+  "AnalyticNumberTheory.DirichletLFunctions.VinogradovStrips"
+ ],
+ "Conjectures.Goldbach.LocalLegendreAmplifyIntegral": [
+  "Conjectures.Goldbach.LocalLegendreHybridSecond",
+  "Conjectures.Goldbach.LocalLegendreSpectralBudget",
+  "Conjectures.Goldbach.LocalLegendreAmplifyScale"
+ ],
+ "Conjectures.Goldbach.LocalLegendreHybridSecond": [
+  "Conjectures.Goldbach.LocalLegendreHybridDetector"
+ ],
+ "Conjectures.Goldbach.LocalLegendreSpectralBudget": [
+  "Conjectures.Goldbach.LocalLegendreSpectralVariation"
+ ],
+ "Conjectures.Goldbach.LocalLegendreSpectralVariation": [
+  "Conjectures.Goldbach.LocalLegendreSpectralSaving"
+ ],
+ "Conjectures.Goldbach.LocalLegendreSpectralSaving": [
+  "Conjectures.Goldbach.LocalLegendreSpectralKernel"
+ ],
+ "Conjectures.Goldbach.LocalLegendreSpectralKernel": [
+  "AnalyticNumberTheory.AnalyticTools.FrequencyKernelMean",
+  "AnalyticNumberTheory.PrimeDistribution.ZeroReciprocalTail",
+  "AnalyticNumberTheory.PrimeDistribution.HuxleyPrimeIntervals"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.FrequencyKernelMean": [],
+ "AnalyticNumberTheory.PrimeDistribution.ZeroReciprocalTail": [
+  "AnalyticNumberTheory.PrimeDistribution.DensityPowerSums",
+  "AnalyticNumberTheory.PrimeDistribution.ZeroSumHeightLimit"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.DensityPowerSums": [],
+ "AnalyticNumberTheory.PrimeDistribution.ZeroSumHeightLimit": [
+  "AnalyticNumberTheory.PrimeDistribution.ExplicitFormula",
+  "AnalyticNumberTheory.RiemannZeta.HadamardProduct"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.HuxleyPrimeIntervals": [
+  "AnalyticNumberTheory.RiemannZeta.VinogradovKorobov",
+  "AnalyticNumberTheory.PrimeDistribution.HuxleyZeroSums",
+  "AnalyticNumberTheory.PrimeDistribution.HuxleyIntervalParameters"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.VinogradovKorobov": [
+  "AnalyticNumberTheory.ExponentialSums.VinogradovLogarithmicSums",
+  "AnalyticNumberTheory.RiemannZeta.VinogradovKorobovZeroFree"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.VinogradovKorobovZeroFree": [
+  "AnalyticNumberTheory.RiemannZeta.VinogradovKorobovGrowth",
+  "AnalyticNumberTheory.RiemannZeta.LittlewoodZeroFreeRegion",
+  "AnalyticNumberTheory.PrimeDistribution.VinogradovKorobovApplications"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.LittlewoodZeroFreeRegion": [
+  "AnalyticNumberTheory.RiemannZeta.ZeroFreeRegion"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.ZeroFreeRegion": [
+  "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.BorelCaratheodory",
+  "AnalyticNumberTheory.AnalyticTools.Summation.Abel",
+  "AnalyticNumberTheory.DirichletSeries.Operations",
+  "AnalyticNumberTheory.RiemannZeta.AsymptoticsAndMeans",
+  "AnalyticNumberTheory.RiemannZeta.FunctionalEquation",
+  "AnalyticNumberTheory.RiemannZeta.PoleAndBounds"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.VinogradovKorobovApplications": [
+  "AnalyticNumberTheory.PrimeDistribution.VinogradovKorobovWidth",
+  "AnalyticNumberTheory.PrimeDistribution.ShortIntervalsAndLinnik"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.VinogradovKorobovWidth": [
+  "AnalyticNumberTheory.PrimeDistribution.HoheiselZeroSums"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.HoheiselZeroSums": [
+  "AnalyticNumberTheory.PrimeDistribution.ZetaLogFreeDensity",
+  "AnalyticNumberTheory.PrimeDistribution.DensityPowerSums"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.ZetaLogFreeDensity": [
+  "AnalyticNumberTheory.PrimeDistribution.LogFreeZeroDensity",
+  "AnalyticNumberTheory.RiemannZeta.TuranDetection"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.LogFreeZeroDensity": [
+  "AnalyticNumberTheory.PrimeDistribution.DirichletZeroCountDensity",
+  "AnalyticNumberTheory.PrimeDistribution.ZeroDensityIntegration",
+  "AnalyticNumberTheory.SieveMethods.TuranPrimeMean"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.ZeroDensityIntegration": [],
+ "AnalyticNumberTheory.SieveMethods.TuranPrimeMean": [
+  "AnalyticNumberTheory.SieveMethods.PrimeHybridSieve",
+  "AnalyticNumberTheory.DirichletLFunctions.TuranPrimeWindow",
+  "AnalyticNumberTheory.PrimeDistribution.Chebyshev"
+ ],
+ "AnalyticNumberTheory.SieveMethods.PrimeHybridSieve": [
+  "AnalyticNumberTheory.SieveMethods.FrequencyWindows",
+  "AnalyticNumberTheory.SieveMethods.PrimeCharacterSieve",
+  "AnalyticNumberTheory.SieveMethods.DirichletPolynomials"
+ ],
+ "AnalyticNumberTheory.SieveMethods.FrequencyWindows": [],
+ "AnalyticNumberTheory.SieveMethods.PrimeCharacterSieve": [
+  "AnalyticNumberTheory.PrimeDistribution.BombieriVinogradovBilinear"
+ ],
+ "AnalyticNumberTheory.DirichletLFunctions.TuranPrimeWindow": [
+  "AnalyticNumberTheory.DirichletLFunctions.TuranWeights"
+ ],
+ "AnalyticNumberTheory.DirichletLFunctions.TuranWeights": [
+  "AnalyticNumberTheory.DirichletLFunctions.TuranZeroDetection",
+  "AnalyticNumberTheory.PrimeDistribution.Chebyshev"
+ ],
+ "AnalyticNumberTheory.DirichletLFunctions.TuranZeroDetection": [
+  "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.LogDerivativeDetection",
+  "AnalyticNumberTheory.DirichletLFunctions.LogDerivativePowerSums"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.LogDerivativeDetection": [
+  "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.LocalZeroMass",
+  "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.TuranLargeValues"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.LocalZeroMass": [
+  "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.LocalPowerSums"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.LocalPowerSums": [
+  "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.BorelCaratheodory",
+  "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.Jensen"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.TuranLargeValues": [
+  "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.TuranPowerSums"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.TuranPowerSums": [],
+ "AnalyticNumberTheory.DirichletLFunctions.LogDerivativePowerSums": [
+  "AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.LocalPowerSums",
+  "AnalyticNumberTheory.DirichletLFunctions.ZeroFreeRegion"
+ ],
+ "AnalyticNumberTheory.RiemannZeta.TuranDetection": [
+  "AnalyticNumberTheory.DirichletLFunctions.TuranPrimeWindow",
+  "AnalyticNumberTheory.RiemannZeta.PoleAndBounds"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.HuxleyZeroSums": [
+  "AnalyticNumberTheory.PrimeDistribution.HuxleyDensity",
+  "AnalyticNumberTheory.PrimeDistribution.ShortIntervalZeroSums"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.ShortIntervalZeroSums": [
+  "AnalyticNumberTheory.PrimeDistribution.ExplicitFormula"
+ ],
+ "AnalyticNumberTheory.PrimeDistribution.HuxleyIntervalParameters": [
+  "AnalyticNumberTheory.PrimeDistribution.VinogradovKorobovWidth"
+ ],
+ "Conjectures.Goldbach.LocalLegendreAmplifySmall": [
+  "Conjectures.Goldbach.LocalLegendreAmplifyScale",
+  "Conjectures.Goldbach.LocalLegendreSpectralBudget"
+ ],
+ "Conjectures.Goldbach.LocalLegendreHybridBand": [
+  "Conjectures.Goldbach.LocalLegendreHybridScale",
+  "Conjectures.Goldbach.LocalLegendreHybridSecond"
+ ],
+ "Conjectures.Goldbach.LocalLegendreHybridDensity": [
+  "Conjectures.Goldbach.LocalLegendreHybridBand",
+  "Conjectures.Goldbach.LocalLegendreSpectralWeyl"
+ ],
+ "Conjectures.Goldbach.LocalLegendreSpectralWeyl": [
+  "Conjectures.Goldbach.LocalLegendreSpectralBudget",
+  "AnalyticNumberTheory.PrimeDistribution.PointwiseZetaDensity"
+ ],
+ "Conjectures.Goldbach.LocalLegendreSpectralSplit": [
+  "Conjectures.Goldbach.LocalLegendreSpectralWeyl"
+ ],
+ "Conjectures.Goldbach.LocalLegendreTripleArcSlab": [
+  "Conjectures.Goldbach.LocalLegendreSplitLineMaximal",
+  "Conjectures.Goldbach.LocalLegendreLocalityScale",
+  "Conjectures.Goldbach.LocalLegendreAmplifyMass",
+  "AnalyticNumberTheory.RiemannZeta.HadamardProduct",
+  "AnalyticNumberTheory.PrimeDistribution.ExplicitFormula"
+ ],
+ "Conjectures.Goldbach.LocalLegendreSplitLineMaximal": [
+  "Conjectures.Goldbach.LocalLegendreSplitLinePhase"
+ ],
+ "Conjectures.Goldbach.LocalLegendreSplitLinePhase": [
+  "Conjectures.Goldbach.LocalLegendreSplitLineTone",
+  "Conjectures.Goldbach.LocalLegendreHybridAbel"
+ ],
+ "Conjectures.Goldbach.LocalLegendreSplitLineTone": [
+  "Conjectures.Goldbach.LocalLegendreSplitLineCompact",
+  "Conjectures.Goldbach.LocalLegendreSpectralEmpty"
+ ],
+ "Conjectures.Goldbach.LocalLegendreSplitLineCompact": [
+  "Conjectures.Goldbach.LocalLegendreSplitLineBands"
+ ],
+ "Conjectures.Goldbach.LocalLegendreSplitLineBands": [
+  "Conjectures.Goldbach.LocalLegendreSplitLineKernel"
+ ],
+ "Conjectures.Goldbach.LocalLegendreSplitLineKernel": [
+  "Conjectures.Goldbach.LocalLegendreSpectralVariation"
+ ],
+ "Conjectures.Goldbach.LocalLegendreSpectralEmpty": [
+  "Conjectures.Goldbach.LocalLegendreSpectralVariation",
+  "Conjectures.Goldbach.LocalLegendreLocalResidue"
+ ],
+ "Conjectures.Goldbach.LocalLegendreLocalResidue": [
+  "Conjectures.Goldbach.LocalLegendreDivisorReadout",
+  "Conjectures.Goldbach.LocalLegendreThreeSlopeWindow"
+ ],
+ "Conjectures.Goldbach.LocalLegendreDivisorReadout": [
+  "Conjectures.Goldbach.LocalLegendreReverseMoments"
+ ],
+ "Conjectures.Goldbach.LocalLegendreReverseMoments": [
+  "Conjectures.Goldbach.LocalLegendreRowDecoder"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRowDecoder": [
+  "Conjectures.Goldbach.LocalLegendreTraceInterpolation",
+  "Conjectures.Goldbach.LocalLegendreAdjacentExample"
+ ],
+ "Conjectures.Goldbach.LocalLegendreTraceInterpolation": [
+  "Conjectures.Goldbach.LocalLegendreTraceLaplace"
+ ],
+ "Conjectures.Goldbach.LocalLegendreTraceLaplace": [
+  "Conjectures.Goldbach.LocalLegendreSquarefreeRow"
+ ],
+ "Conjectures.Goldbach.LocalLegendreSquarefreeRow": [
+  "Conjectures.Goldbach.LocalLegendreJacobiIntervals"
+ ],
+ "Conjectures.Goldbach.LocalLegendreJacobiIntervals": [
+  "Conjectures.Goldbach.LocalLegendreTwoHoles",
+  "Conjectures.Goldbach.LocalLegendreGaussianTangent"
+ ],
+ "Conjectures.Goldbach.LocalLegendreTwoHoles": [
+  "Conjectures.Goldbach.LocalLegendrePolynomialTrace"
+ ],
+ "Conjectures.Goldbach.LocalLegendrePolynomialTrace": [
+  "Conjectures.Goldbach.LocalLegendreQuarticOrders"
+ ],
+ "Conjectures.Goldbach.LocalLegendreQuarticOrders": [
+  "Conjectures.Goldbach.LocalLegendreQuarticMoment"
+ ],
+ "Conjectures.Goldbach.LocalLegendreQuarticMoment": [
+  "Conjectures.Goldbach.LocalLegendreEllipticTriples",
+  "Conjectures.Goldbach.LocalLegendreQuarticCard"
+ ],
+ "Conjectures.Goldbach.LocalLegendreEllipticTriples": [
+  "Conjectures.Goldbach.LocalLegendreHyperbolaScan"
+ ],
+ "Conjectures.Goldbach.LocalLegendreHyperbolaScan": [
+  "Conjectures.Goldbach.LocalLegendreHyperbolaPrime"
+ ],
+ "Conjectures.Goldbach.LocalLegendreHyperbolaPrime": [
+  "Conjectures.Goldbach.LocalLegendreConicBoxTest"
+ ],
+ "Conjectures.Goldbach.LocalLegendreConicBoxTest": [
+  "Conjectures.Goldbach.LocalLegendreConicBox"
+ ],
+ "Conjectures.Goldbach.LocalLegendreConicBox": [
+  "Conjectures.Goldbach.LocalLegendreConicDirections"
+ ],
+ "Conjectures.Goldbach.LocalLegendreConicDirections": [],
+ "Conjectures.Goldbach.LocalLegendreQuarticCard": [
+  "Conjectures.Goldbach.LocalLegendreEllipticCertificate"
+ ],
+ "Conjectures.Goldbach.LocalLegendreEllipticCertificate": [],
+ "Conjectures.Goldbach.LocalLegendreGaussianTangent": [
+  "Conjectures.Goldbach.LocalLegendreGaussianHorizontal"
+ ],
+ "Conjectures.Goldbach.LocalLegendreGaussianHorizontal": [
+  "Conjectures.Goldbach.LocalLegendreGaussianPowerResidues"
+ ],
+ "Conjectures.Goldbach.LocalLegendreGaussianPowerResidues": [
+  "Conjectures.Goldbach.LocalLegendreGaussianPowerMass"
+ ],
+ "Conjectures.Goldbach.LocalLegendreGaussianPowerMass": [
+  "Conjectures.Goldbach.LocalLegendreGaussianPowers"
+ ],
+ "Conjectures.Goldbach.LocalLegendreGaussianPowers": [],
+ "Conjectures.Goldbach.LocalLegendreAdjacentExample": [
+  "Conjectures.Goldbach.LocalLegendreAdjacentWitness",
+  "Conjectures.Goldbach.LocalGoldbachTranslateCover"
+ ],
+ "Conjectures.Goldbach.LocalLegendreAdjacentWitness": [
+  "Conjectures.Goldbach.LocalLegendreQuarticCertificate"
+ ],
+ "Conjectures.Goldbach.LocalLegendreQuarticCertificate": [
+  "Conjectures.Goldbach.LocalLegendreJacobiTrace",
+  "Conjectures.Goldbach.LocalLegendreEllipticProjective"
+ ],
+ "Conjectures.Goldbach.LocalLegendreJacobiTrace": [
+  "Conjectures.Goldbach.LocalLegendrePolynomialTrace"
+ ],
+ "Conjectures.Goldbach.LocalLegendreEllipticProjective": [
+  "Conjectures.Goldbach.LocalLegendreEllipticBinary"
+ ],
+ "Conjectures.Goldbach.LocalLegendreEllipticBinary": [
+  "Conjectures.Goldbach.LocalLegendreEllipticPeriod"
+ ],
+ "Conjectures.Goldbach.LocalLegendreEllipticPeriod": [
+  "Conjectures.Goldbach.LocalLegendreEllipticCertificate"
+ ],
+ "Conjectures.Goldbach.LocalGoldbachTranslateCover": [
+  "Conjectures.Goldbach.LocalLegendreCertificates"
+ ],
+ "Conjectures.Goldbach.LocalLegendreCertificates": [],
+ "Conjectures.Goldbach.LocalLegendreThreeSlopeWindow": [
+  "Conjectures.Goldbach.LocalLegendreParityWindow"
+ ],
+ "Conjectures.Goldbach.LocalLegendreParityWindow": [
+  "Conjectures.Goldbach.LocalLegendrePrimitiveRoots"
+ ],
+ "Conjectures.Goldbach.LocalLegendrePrimitiveRoots": [
+  "Conjectures.Goldbach.LocalLegendreCollisionBound"
+ ],
+ "Conjectures.Goldbach.LocalLegendreCollisionBound": [
+  "Conjectures.Goldbach.LocalLegendreHyperbolaScan"
+ ],
+ "Conjectures.Goldbach.LocalLegendreHybridAbel": [],
+ "Conjectures.Goldbach.LocalLegendreLocalityIngham": [
+  "Conjectures.Goldbach.LocalLegendreLocalityGlobal"
+ ],
+ "Conjectures.Goldbach.LocalLegendreLocalityGlobal": [
+  "Conjectures.Goldbach.LocalLegendreLocalityBasics"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunFifthTail": [
+  "Conjectures.Goldbach.LocalLegendreRunQuarterHigh"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunQuarterHigh": [
+  "Conjectures.Goldbach.LocalLegendreLocalityBasics",
+  "Conjectures.Goldbach.LocalLegendreRunQuarterBand"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunQuarterBand": [
+  "Conjectures.Goldbach.LocalLegendreRunQuarterTail",
+  "Conjectures.Goldbach.LocalLegendreRunTandemDyadic",
+  "Conjectures.Goldbach.LocalLegendreHybridBand"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunQuarterTail": [
+  "Conjectures.Goldbach.LocalLegendreRunQuarterBalance",
+  "Conjectures.Goldbach.LocalLegendreRunCrossingTail"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunQuarterBalance": [
+  "Conjectures.Goldbach.LocalLegendreRunNarrowIntegral",
+  "Conjectures.Goldbach.LocalLegendreRunQuarterScale"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunNarrowIntegral": [
+  "Conjectures.Goldbach.LocalLegendreAmplifyIntegral",
+  "Conjectures.Goldbach.LocalLegendreAmplifyValues"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunQuarterScale": [
+  "Conjectures.Goldbach.LocalLegendreRunQuarterCosts"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunQuarterCosts": [
+  "Conjectures.Goldbach.LocalLegendreRunQuarterPlan"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunQuarterPlan": [
+  "Conjectures.Goldbach.LocalLegendreRunTwoScalePower"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunTwoScalePower": [
+  "Conjectures.Goldbach.LocalLegendreRunNarrowEnergy",
+  "Conjectures.Goldbach.LocalLegendreRunNarrowMean",
+  "Conjectures.Goldbach.LocalLegendreRunTwoScaleProduct"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunNarrowEnergy": [
+  "Conjectures.Goldbach.LocalLegendreAmplifyPower"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunNarrowMean": [
+  "Conjectures.Goldbach.LocalLegendreRunNarrowSampling"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunNarrowSampling": [
+  "Conjectures.Goldbach.LocalLegendreAmplifyValues"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunTwoScaleProduct": [
+  "Conjectures.Goldbach.LocalLegendreRunTwoScaleScale"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunTwoScaleScale": [
+  "Conjectures.Goldbach.LocalLegendreAmplifyValues"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunCrossingTail": [
+  "Conjectures.Goldbach.LocalLegendreRunCrossingBalance"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunCrossingBalance": [
+  "Conjectures.Goldbach.LocalLegendreRunNarrowIntegral",
+  "Conjectures.Goldbach.LocalLegendreRunCrossingScale"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunCrossingScale": [
+  "Conjectures.Goldbach.LocalLegendreAmplifyValues"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunTandemDyadic": [
+  "Conjectures.Goldbach.LocalLegendreRunTandemZeros",
+  "AnalyticNumberTheory.PrimeDistribution.InghamTypeI"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunTandemZeros": [
+  "Conjectures.Goldbach.LocalLegendreRunTandemPairs",
+  "Conjectures.Goldbach.LocalLegendreLocalityBasics",
+  "Conjectures.Goldbach.LocalLegendreHybridBand"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunTandemPairs": [
+  "Conjectures.Goldbach.LocalLegendreRunTandemBlock",
+  "Conjectures.Goldbach.LocalLegendreRunTandemGram"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunTandemBlock": [
+  "Conjectures.Goldbach.LocalLegendreRunTandemCells"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunTandemCells": [
+  "Conjectures.Goldbach.LocalLegendreRunTandemDetector",
+  "Conjectures.Goldbach.LocalLegendreLocalityRows"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunTandemDetector": [
+  "Conjectures.Goldbach.LocalLegendreRunTandemSaving",
+  "Conjectures.Goldbach.LocalLegendreRunTandemEnvelope"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunTandemSaving": [
+  "Conjectures.Goldbach.LocalLegendreRunTandemBalance",
+  "Conjectures.Goldbach.LocalLegendreRunTandemLedger"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunTandemBalance": [
+  "Conjectures.Goldbach.LocalLegendreRunTandemRoom"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunTandemRoom": [
+  "Conjectures.Goldbach.LocalLegendreRunTandemSquare",
+  "Conjectures.Goldbach.LocalLegendreSpectralBudget",
+  "AnalyticNumberTheory.ExponentialSums.LinearAndWeyl"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunTandemSquare": [
+  "Conjectures.Goldbach.LocalLegendreRunTandemLines"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunTandemLines": [
+  "Conjectures.Goldbach.LocalLegendreRunTandemFamily"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunTandemFamily": [
+  "Conjectures.Goldbach.LocalLegendreRunTandemTwist",
+  "Conjectures.Goldbach.LocalLegendreRunTandemRectangle"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunTandemTwist": [
+  "Conjectures.Goldbach.LocalLegendreRunTandemMean",
+  "AnalyticNumberTheory.PrimeDistribution.DirichletPolynomialSampling"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunTandemMean": [
+  "Conjectures.Goldbach.LocalLegendreRunTandemAtoms",
+  "Conjectures.Goldbach.LocalLegendreRunTandemGrid"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunTandemAtoms": [
+  "Conjectures.Goldbach.LocalLegendreRunTandemOsc"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunTandemOsc": [
+  "Conjectures.Goldbach.LocalLegendreRunTandemEqual",
+  "AnalyticNumberTheory.AnalyticTools.ExponentialMeans"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunTandemEqual": [
+  "Conjectures.Goldbach.LocalLegendreRunTandemArith"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunTandemArith": [
+  "Conjectures.Goldbach.LocalLegendreRunTandemHarmonic"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunTandemHarmonic": [
+  "Conjectures.Goldbach.LocalLegendreRunTandemFibres"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunTandemFibres": [
+  "Conjectures.Goldbach.LocalLegendreRunNarrowEnergy"
+ ],
+ "AnalyticNumberTheory.AnalyticTools.ExponentialMeans": [],
+ "Conjectures.Goldbach.LocalLegendreRunTandemGrid": [
+  "Conjectures.Goldbach.LocalLegendreRunTandemEqual"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunTandemRectangle": [
+  "Conjectures.Goldbach.LocalLegendreRunTandemMean"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunTandemLedger": [
+  "Conjectures.Goldbach.LocalLegendreRunTandemRoom"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunTandemEnvelope": [
+  "Conjectures.Goldbach.LocalLegendreRunTandemRoom"
+ ],
+ "Conjectures.Goldbach.LocalLegendreLocalityRows": [
+  "Conjectures.Goldbach.LocalLegendreLocalityGaussian"
+ ],
+ "Conjectures.Goldbach.LocalLegendreLocalityGaussian": [
+  "Conjectures.Goldbach.LocalLegendreSpectralKernel",
+  "Conjectures.Goldbach.LocalLegendreAmplifyMass"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunTandemGram": [
+  "Conjectures.Goldbach.LocalLegendreRunTandemNormalize"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunTandemNormalize": [
+  "Conjectures.Goldbach.LocalLegendreRunTandemCells"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunFifthCells": [
+  "Conjectures.Goldbach.LocalLegendreRunFifthArc",
+  "Conjectures.Goldbach.LocalLegendreRunArcPairsGram"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunFifthArc": [
+  "Conjectures.Goldbach.LocalLegendreRunFlexEnvelope"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunFlexEnvelope": [
+  "Conjectures.Goldbach.LocalLegendreRunArcPairsZeros"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunArcPairsZeros": [
+  "Conjectures.Goldbach.LocalLegendreRunArcPairsBlock",
+  "Conjectures.Goldbach.LocalLegendreLocalityBasics",
+  "Conjectures.Goldbach.LocalLegendreRunTandemZeros"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunArcPairsBlock": [
+  "Conjectures.Goldbach.LocalLegendreRunArcPairsCells"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunArcPairsCells": [
+  "Conjectures.Goldbach.LocalLegendreRunArcPairsDetector",
+  "Conjectures.Goldbach.LocalLegendreLocalityRows"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunArcPairsDetector": [
+  "Conjectures.Goldbach.LocalLegendreRunArcPairsSaving",
+  "Conjectures.Goldbach.LocalLegendreRunTandemEnvelope"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunArcPairsSaving": [
+  "Conjectures.Goldbach.LocalLegendreRunArcPairsBalance",
+  "Conjectures.Goldbach.LocalLegendreRunArcPairsLedger"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunArcPairsBalance": [
+  "Conjectures.Goldbach.LocalLegendreRunTriplePairsSize"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunTriplePairsSize": [
+  "Conjectures.Goldbach.LocalLegendreRunTandemRoom"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunArcPairsLedger": [
+  "Conjectures.Goldbach.LocalLegendreRunTriplePairsSize"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunArcPairsGram": [
+  "Conjectures.Goldbach.LocalLegendreRunArcPairsCells",
+  "Conjectures.Goldbach.LocalLegendreRunWidePairsGram"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunWidePairsGram": [
+  "Conjectures.Goldbach.LocalLegendreRunWidePairsNormalize"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunWidePairsNormalize": [
+  "Conjectures.Goldbach.LocalLegendreRunWidePairsCells"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunWidePairsCells": [
+  "Conjectures.Goldbach.LocalLegendreRunWidePairsDetector",
+  "Conjectures.Goldbach.LocalLegendreLocalityRows"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunWidePairsDetector": [
+  "Conjectures.Goldbach.LocalLegendreRunWidePairsSaving",
+  "Conjectures.Goldbach.LocalLegendreRunTandemEnvelope"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunWidePairsSaving": [
+  "Conjectures.Goldbach.LocalLegendreRunWidePairsBalance",
+  "Conjectures.Goldbach.LocalLegendreRunWidePairsLedger"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunWidePairsBalance": [
+  "Conjectures.Goldbach.LocalLegendreRunTandemRoom"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunWidePairsLedger": [
+  "Conjectures.Goldbach.LocalLegendreRunTandemRoom"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunFifthRouting": [
+  "Conjectures.Goldbach.LocalLegendreLocalityBasics",
+  "Conjectures.Goldbach.LocalLegendreRunFifthPlan"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunFifthPlan": [
+  "Conjectures.Goldbach.LocalLegendreLocalityBasics",
+  "Conjectures.Goldbach.LocalLegendreRunQuarterProduct"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunQuarterProduct": [
+  "Conjectures.Goldbach.LocalLegendreRunQuarterChoice",
+  "Conjectures.Goldbach.LocalLegendreRunQuarterPower"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunQuarterChoice": [
+  "Conjectures.Goldbach.LocalLegendreRunQuarterScale"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunQuarterPower": [
+  "Conjectures.Goldbach.LocalLegendreRunNarrowEnergy",
+  "Conjectures.Goldbach.LocalLegendreRunNarrowMean",
+  "Conjectures.Goldbach.LocalLegendreRunQuarterScale"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunShiftGridTransfer": [
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridCenter",
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridLottery",
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridFibers"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunShiftGridCenter": [
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridTaylor",
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridShape"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunShiftGridTaylor": [
+  "Conjectures.Goldbach.LocalLegendreRunQuarterPower"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunShiftGridShape": [
+  "Conjectures.Goldbach.LocalLegendreRunQuarterPower"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunShiftGridLottery": [
+  "Conjectures.Goldbach.LocalLegendreRunQuarterPower"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunShiftGridFibers": [
+  "Conjectures.Goldbach.LocalLegendreRunQuarterPower"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunFifthResult": [
+  "Conjectures.Goldbach.LocalLegendreRunFifthUniform",
+  "Conjectures.Goldbach.LocalLegendreRunFifthDensity",
+  "Conjectures.Goldbach.LocalLegendreRunFifthClose"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunFifthUniform": [
+  "Conjectures.Goldbach.LocalLegendreRunFifthBlock"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunFifthBlock": [
+  "Conjectures.Goldbach.LocalLegendreAmplifyRows",
+  "Conjectures.Goldbach.LocalLegendreRunFifthWindow"
+ ],
+ "Conjectures.Goldbach.LocalLegendreAmplifyRows": [
+  "Conjectures.Goldbach.LocalLegendreAmplifyUniform",
+  "Conjectures.Goldbach.LocalLegendreHybridRows"
+ ],
+ "Conjectures.Goldbach.LocalLegendreAmplifyUniform": [
+  "Conjectures.Goldbach.LocalLegendreAmplifyCost"
+ ],
+ "Conjectures.Goldbach.LocalLegendreAmplifyCost": [
+  "Conjectures.Goldbach.LocalLegendreAmplifyWave",
+  "Conjectures.Goldbach.LocalLegendreSpectralPower"
+ ],
+ "Conjectures.Goldbach.LocalLegendreAmplifyWave": [
+  "Conjectures.Goldbach.LocalLegendreAmplifyMass"
+ ],
+ "Conjectures.Goldbach.LocalLegendreSpectralPower": [
+  "Conjectures.Goldbach.LocalLegendreSpectralCost",
+  "Conjectures.Goldbach.LocalLegendreSpectralPacking"
+ ],
+ "Conjectures.Goldbach.LocalLegendreSpectralCost": [
+  "Conjectures.Goldbach.LocalLegendreSpectralBulk"
+ ],
+ "Conjectures.Goldbach.LocalLegendreSpectralBulk": [
+  "Conjectures.Goldbach.LocalLegendreSpectralSplit"
+ ],
+ "Conjectures.Goldbach.LocalLegendreSpectralPacking": [
+  "Conjectures.Goldbach.LocalLegendreSpectralSquares"
+ ],
+ "Conjectures.Goldbach.LocalLegendreSpectralSquares": [
+  "Conjectures.Goldbach.LocalLegendreSpectralPartition"
+ ],
+ "Conjectures.Goldbach.LocalLegendreSpectralPartition": [
+  "Conjectures.Goldbach.LocalLegendreSpectralBudget"
+ ],
+ "Conjectures.Goldbach.LocalLegendreHybridRows": [
+  "Conjectures.Goldbach.LocalLegendreHybridUniform",
+  "Conjectures.Goldbach.LocalLegendreSpectralContrast"
+ ],
+ "Conjectures.Goldbach.LocalLegendreHybridUniform": [
+  "Conjectures.Goldbach.LocalLegendreHybridCost"
+ ],
+ "Conjectures.Goldbach.LocalLegendreHybridCost": [
+  "Conjectures.Goldbach.LocalLegendreHybridWave",
+  "Conjectures.Goldbach.LocalLegendreSpectralPower"
+ ],
+ "Conjectures.Goldbach.LocalLegendreHybridWave": [
+  "Conjectures.Goldbach.LocalLegendreHybridMass"
+ ],
+ "Conjectures.Goldbach.LocalLegendreHybridMass": [
+  "Conjectures.Goldbach.LocalLegendreHybridProfile"
+ ],
+ "Conjectures.Goldbach.LocalLegendreHybridProfile": [
+  "Conjectures.Goldbach.LocalLegendreHybridDensity",
+  "Conjectures.Goldbach.LocalLegendreSpectralSplit"
+ ],
+ "Conjectures.Goldbach.LocalLegendreSpectralContrast": [
+  "Conjectures.Goldbach.LocalLegendreSpectralTest",
+  "Conjectures.Goldbach.LocalLegendreSpectralPower"
+ ],
+ "Conjectures.Goldbach.LocalLegendreSpectralTest": [
+  "Conjectures.Goldbach.LocalLegendreSpectralProfile",
+  "Conjectures.Goldbach.LocalLegendreSpectralSquares"
+ ],
+ "Conjectures.Goldbach.LocalLegendreSpectralProfile": [
+  "Conjectures.Goldbach.LocalLegendreSpectralRotation"
+ ],
+ "Conjectures.Goldbach.LocalLegendreSpectralRotation": [
+  "Conjectures.Goldbach.LocalLegendreSpectralCore"
+ ],
+ "Conjectures.Goldbach.LocalLegendreSpectralCore": [
+  "Conjectures.Goldbach.LocalLegendreSpectralHalfWindow",
+  "Conjectures.Goldbach.LocalLegendreSpectralSplit"
+ ],
+ "Conjectures.Goldbach.LocalLegendreSpectralHalfWindow": [
+  "Conjectures.Goldbach.LocalLegendreSpectralBudget",
+  "Conjectures.Goldbach.LocalLegendreSpectralBand"
+ ],
+ "Conjectures.Goldbach.LocalLegendreSpectralBand": [
+  "Conjectures.Goldbach.LocalLegendreSpectralEmpty",
+  "Conjectures.Goldbach.LocalLegendreSpectralSaving"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunFifthWindow": [
+  "Conjectures.Goldbach.LocalLegendreAmplifyWave",
+  "Conjectures.Goldbach.LocalLegendreRunFifthEnergy"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunFifthEnergy": [
+  "Conjectures.Goldbach.LocalLegendreRunFifthSelected"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunFifthSelected": [
+  "Conjectures.Goldbach.LocalLegendreRunFifthCurve",
+  "Conjectures.Goldbach.LocalLegendreRunFifthPile"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunFifthCurve": [
+  "Conjectures.Goldbach.LocalLegendreRunFifthGrid"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunFifthGrid": [
+  "Conjectures.Goldbach.LocalLegendreRunCurveBoxResult"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunCurveBoxResult": [
+  "Conjectures.Goldbach.LocalLegendreRunCurveBoxFinite",
+  "Conjectures.Goldbach.LocalLegendreRunCurveBoxVelocity"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunCurveBoxFinite": [
+  "Conjectures.Goldbach.LocalLegendreRunCurveBoxOrient",
+  "Conjectures.Goldbach.LocalLegendreRunCurveBoxTotal",
+  "Conjectures.Goldbach.LocalLegendreRunCurveBoxQuotient"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunCurveBoxOrient": [
+  "Conjectures.Goldbach.LocalLegendreRunCurveBoxPhase"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunCurveBoxPhase": [
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridGap",
+  "AnalyticNumberTheory.ExponentialSums.VanDerCorput"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunShiftGridGap": [
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridTriangle"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunShiftGridTriangle": [
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridOverlap",
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridSlide"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunShiftGridOverlap": [
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridPush",
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridProducts"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunShiftGridPush": [
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridSampling",
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridRecover"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunShiftGridSampling": [
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridCenter",
+  "AnalyticNumberTheory.PrimeDistribution.DirichletPolynomialSampling"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunShiftGridRecover": [
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridTaylor",
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridLottery"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunShiftGridProducts": [
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridFourth"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunShiftGridFourth": [
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridDivide"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunShiftGridDivide": [
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridCenter",
+  "AnalyticNumberTheory.PrimeDistribution.InghamDetectorPolynomial",
+  "AnalyticNumberTheory.PrimeDistribution.InghamTypeI"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunShiftGridSlide": [
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridProducts",
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridTransport"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunShiftGridTransport": [
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridPush"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunCurveBoxTotal": [
+  "Conjectures.Goldbach.LocalLegendreRunCurveBoxTile",
+  "Conjectures.Goldbach.LocalLegendreRunCurveBoxCut",
+  "Conjectures.Goldbach.LocalLegendreRunCurveBoxGcd"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunCurveBoxTile": [
+  "Conjectures.Goldbach.LocalLegendreRunCurveBoxBoundary"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunCurveBoxBoundary": [
+  "Conjectures.Goldbach.LocalLegendreRunCurveBoxStrip",
+  "Conjectures.Goldbach.LocalLegendreRunCurveBoxEdges"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunCurveBoxStrip": [
+  "Conjectures.Goldbach.LocalLegendreRunCurveBoxRectangle",
+  "Conjectures.Goldbach.LocalLegendreRunCurveBoxLip",
+  "Conjectures.Goldbach.LocalLegendreRunCurveBoxAbel",
+  "Conjectures.Goldbach.LocalLegendreRunCurveBoxKusmin"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunCurveBoxRectangle": [
+  "Conjectures.Goldbach.LocalLegendreRunCurveBoxToll",
+  "Conjectures.Goldbach.LocalLegendreRunCurveBoxMass"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunCurveBoxToll": [
+  "Conjectures.Goldbach.LocalLegendreRunCurveBoxDivide"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunCurveBoxDivide": [
+  "Conjectures.Goldbach.LocalLegendreRunCurveBoxPull",
+  "Conjectures.Goldbach.LocalLegendreRunCurveBoxUnit"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunCurveBoxPull": [
+  "Conjectures.Goldbach.LocalLegendreRunCurveBoxSegment"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunCurveBoxSegment": [
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridRectangle"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunShiftGridRectangle": [
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridWeil"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunShiftGridWeil": [
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridCongruence",
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridHarmonic"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunShiftGridCongruence": [
+  "Conjectures.Goldbach.LocalLegendreRunQuarterPower",
+  "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryCompleteWeil"
+ ],
+ "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryCompleteWeil": [
+  "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryOddPrimePower",
+  "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryTwoPower",
+  "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryLocalGlobal",
+  "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryWeilBridge"
+ ],
+ "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryOddPrimePower": [
+  "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryOddPrimePowerNorm",
+  "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryHarcosPrimeWeil"
+ ],
+ "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryOddPrimePowerNorm": [
+  "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryOddPrimePowerStationary"
+ ],
+ "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryOddPrimePowerStationary": [
+  "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryOddPrimePowerGauss"
+ ],
+ "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryOddPrimePowerGauss": [
+  "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryOddPrimePowerRoots"
+ ],
+ "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryOddPrimePowerRoots": [
+  "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryKloostermanPrimeSquare"
+ ],
+ "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryKloostermanPrimeSquare": [
+  "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryKloostermanStationary"
+ ],
+ "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryKloostermanStationary": [
+  "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryKloostermanPrimePower"
+ ],
+ "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryKloostermanPrimePower": [
+  "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryKloostermanDescent"
+ ],
+ "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryKloostermanDescent": [
+  "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryKloostermanCRT"
+ ],
+ "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryKloostermanCRT": [
+  "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryCompletion"
+ ],
+ "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryCompletion": [],
+ "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryHarcosPrimeWeil": [
+  "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryHarcosMinpoly",
+  "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryHarcosPowerSum",
+  "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryKloostermanPrimePower"
+ ],
+ "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryHarcosMinpoly": [
+  "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryHarcosCharacter",
+  "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryHarcosEulerIndex"
+ ],
+ "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryHarcosCharacter": [
+  "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryHarcosTrace",
+  "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryKloostermanDescent"
+ ],
+ "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryHarcosTrace": [
+  "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryHarcosCurve"
+ ],
+ "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryHarcosCurve": [
+  "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryStepanovPointCount"
+ ],
+ "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryStepanovPointCount": [
+  "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryStepanovParameters"
+ ],
+ "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryStepanovParameters": [
+  "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryStepanovVanishing"
+ ],
+ "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryStepanovVanishing": [
+  "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryStepanovConstraints",
+  "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryStepanovNonzero"
+ ],
+ "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryStepanovConstraints": [
+  "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryStepanovHasse"
+ ],
+ "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryStepanovHasse": [],
+ "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryStepanovNonzero": [],
+ "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryHarcosEulerIndex": [
+  "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryHarcosEulerRoots"
+ ],
+ "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryHarcosEulerRoots": [
+  "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryHarcosEulerSeries"
+ ],
+ "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryHarcosEulerSeries": [
+  "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryHarcosEuler"
+ ],
+ "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryHarcosEuler": [
+  "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryHarcosLPolynomial"
+ ],
+ "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryHarcosLPolynomial": [
+  "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryHarcosEta"
+ ],
+ "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryHarcosEta": [
+  "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryCompletion"
+ ],
+ "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryHarcosPowerSum": [],
+ "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryTwoPower": [
+  "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryTwoPowerRoots"
+ ],
+ "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryTwoPowerRoots": [
+  "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryKloostermanPrimeSquare"
+ ],
+ "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryLocalGlobal": [
+  "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryLocalGlobalPrimePower"
+ ],
+ "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryLocalGlobalPrimePower": [
+  "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryKloostermanDescent"
+ ],
+ "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryWeilBridge": [
+  "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryCompletion",
+  "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryDivisorMean"
+ ],
+ "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryDivisorMean": [],
+ "Conjectures.Goldbach.LocalLegendreRunShiftGridHarmonic": [
+  "Conjectures.Goldbach.LocalLegendreRunQuarterPower",
+  "MathlibNt.AnalyticNumberTheory.LargeSieve.LiLiuPrereqFouvryCompleteWeil"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunCurveBoxUnit": [
+  "Conjectures.Goldbach.LocalLegendreRunCurveBoxSegment"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunCurveBoxMass": [
+  "Conjectures.Goldbach.LocalLegendreRunCurveBoxDivide"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunCurveBoxLip": [
+  "Conjectures.Goldbach.LocalLegendreRunCurveBoxPhase"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunCurveBoxAbel": [
+  "Conjectures.Goldbach.LocalLegendreRunCurveBoxSegment"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunCurveBoxKusmin": [
+  "Conjectures.Goldbach.LocalLegendreRunCurveBoxPhase",
+  "Conjectures.Goldbach.LocalLegendreRunCurveBoxSegment"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunCurveBoxEdges": [
+  "Conjectures.Goldbach.LocalLegendreRunCurveBoxSegment"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunCurveBoxCut": [
+  "Conjectures.Goldbach.LocalLegendreRunCurveBoxSegment"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunCurveBoxGcd": [
+  "Conjectures.Goldbach.LocalLegendreRunCurveBoxToll"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunCurveBoxQuotient": [
+  "Conjectures.Goldbach.LocalLegendreRunCurveBoxBoundary"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunCurveBoxVelocity": [
+  "Conjectures.Goldbach.LocalLegendreRunCurveBoxWidths",
+  "Conjectures.Goldbach.LocalLegendreRunCurveBoxInvoice"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunCurveBoxWidths": [
+  "Conjectures.Goldbach.LocalLegendreRunCurveBoxToll",
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridCritical"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunShiftGridCritical": [
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridRates",
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridExcess"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunShiftGridRates": [
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridHeight"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunShiftGridHeight": [
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridReserve"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunShiftGridReserve": [
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridBalance"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunShiftGridBalance": [
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridScale",
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridCounts"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunShiftGridScale": [
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridReduction",
+  "Conjectures.Goldbach.LocalLegendreRunQuarterBand",
+  "Conjectures.Goldbach.LocalLegendreRunQuarterProduct"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunShiftGridReduction": [
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridPure",
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridTriangle"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunShiftGridPure": [
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridPacket",
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridFourth"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunShiftGridPacket": [
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridDivide",
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridAbel",
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridRiesz"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunShiftGridAbel": [
+  "Conjectures.Goldbach.LocalLegendreRunQuarterPower"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunShiftGridRiesz": [
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridTransfer",
+  "AnalyticNumberTheory.PrimeDistribution.InghamDetectorPolynomial",
+  "AnalyticNumberTheory.PrimeDistribution.InghamTypeI"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunShiftGridCounts": [
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridGap",
+  "Conjectures.Goldbach.LocalLegendreRunTandemRoom"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunShiftGridExcess": [
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridResult",
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridReserve",
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridMany"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunShiftGridResult": [
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridShort",
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridRectangle"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunShiftGridShort": [
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridPrice"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunShiftGridPrice": [
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridTax"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunShiftGridTax": [
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridFull",
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridGeometry"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunShiftGridFull": [
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridScale"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunShiftGridGeometry": [
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridScale"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunShiftGridMany": [
+  "Conjectures.Goldbach.LocalLegendreRunShiftGridGap"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunCurveBoxInvoice": [
+  "Conjectures.Goldbach.LocalLegendreRunCurveBoxPricing"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunCurveBoxPricing": [
+  "Conjectures.Goldbach.LocalLegendreRunCurveBoxTotal"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunFifthDensity": [
+  "Conjectures.Goldbach.LocalLegendreRunFifthGeometry"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunFifthGeometry": [
+  "Conjectures.Goldbach.LocalLegendreRunFifthPile"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunFifthClose": [
+  "Conjectures.Goldbach.LocalLegendreRunFifthGeometry"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunHarvestSamples": [
+  "Conjectures.Goldbach.LocalLegendreRunHarvestEstimate"
+ ],
+ "Conjectures.Goldbach.LocalLegendreRunHarvestEstimate": [
+  "Conjectures.Goldbach.LocalLegendreRunHarvestBlock"
+ ],
+ "RunAllStarts": [
+  "RunAllStartsTransfer",
+  "RunHarvestInterface",
+  "GuthMaynard.LargeValuesFinal"
+ ],
+ "RunAllStartsTransfer": [
+  "Conjectures.Goldbach.LocalLegendreRunHarvestResult"
+ ],
+ "RunHarvestInterface": [
+  "Conjectures.Goldbach.LocalLegendreRunHarvestResult",
+  "GuthMaynard.MeanValueProof",
+  "GuthMaynard.Statements",
+  "GuthMaynard.LargeValuesLocalization"
+ ],
+ "GuthMaynard.MeanValueProof": [
+  "GuthMaynard.MeanValueCS",
+  "GuthMaynard.MeanValue",
+  "GuthMaynard.Separated"
+ ],
+ "GuthMaynard.MeanValueCS": [],
+ "GuthMaynard.MeanValue": [
+  "GuthMaynard.Separated"
+ ],
+ "GuthMaynard.Separated": [],
+ "GuthMaynard.Statements": [
+  "GuthMaynard.Asymptotics",
+  "GuthMaynard.Separated",
+  "GuthMaynard.DirichletPolynomial"
+ ],
+ "GuthMaynard.Asymptotics": [],
+ "GuthMaynard.DirichletPolynomial": [
+  "FiniteDirichletPolynomial"
+ ],
+ "FiniteDirichletPolynomial": [
+  "CompletedZetaSymmetry"
+ ],
+ "CompletedZetaSymmetry": [],
+ "GuthMaynard.LargeValuesLocalization": [
+  "GuthMaynard.LargeValuesMatrix"
+ ],
+ "GuthMaynard.LargeValuesMatrix": [
+  "GuthMaynard.LargeValuesDefinitions"
+ ],
+ "GuthMaynard.LargeValuesDefinitions": [
+  "PrimeNumberTheoremAnd.SmoothExistence",
+  "GuthMaynard.DirichletPolynomial"
+ ],
+ "PrimeNumberTheoremAnd.SmoothExistence": [],
+ "GuthMaynard.LargeValuesFinal": [
+  "GuthMaynard.LargeValuesEnergyFinal",
+  "GuthMaynard.LargeValuesLocalization",
+  "GuthMaynard.ClassicalLargeValues"
+ ],
+ "GuthMaynard.LargeValuesEnergyFinal": [
+  "GuthMaynard.LargeValuesEnergy"
+ ],
+ "GuthMaynard.LargeValuesEnergy": [
+  "GuthMaynard.LargeValuesS3Refined",
+  "GuthMaynard.HeathBrownReflection",
+  "GuthMaynard.AuxiliaryBounds"
+ ],
+ "GuthMaynard.LargeValuesS3Refined": [
+  "GuthMaynard.LargeValuesAffineHeight"
+ ],
+ "GuthMaynard.LargeValuesAffineHeight": [
+  "GuthMaynard.LargeValuesAffineIteration"
+ ],
+ "GuthMaynard.LargeValuesAffineIteration": [
+  "GuthMaynard.LargeValuesAffine"
+ ],
+ "GuthMaynard.LargeValuesAffine": [
+  "GuthMaynard.LargeValuesS3"
+ ],
+ "GuthMaynard.LargeValuesS3": [
+  "GuthMaynard.AuxiliaryBounds",
+  "GuthMaynard.LargeValuesS2"
+ ],
+ "GuthMaynard.AuxiliaryBounds": [],
+ "GuthMaynard.LargeValuesS2": [
+  "GuthMaynard.HeathBrownReflection",
+  "GuthMaynard.QuantitativeSmoothReflection"
+ ],
+ "GuthMaynard.HeathBrownReflection": [
+  "GuthMaynard.HeathBrown",
+  "GuthMaynard.QuantitativeSmoothReflection",
+  "GuthMaynard.ClassicalLargeValues",
+  "GuthMaynard.TerminalTypeI"
+ ],
+ "GuthMaynard.HeathBrown": [
+  "GuthMaynard.DirichletPolynomial",
+  "GuthMaynard.ClassicalPowering",
+  "GuthMaynard.LargeValuesDefinitions",
+  "GuthMaynard.Separated",
+  "GuthMaynard.MeanValueProof",
+  "GuthMaynard.LargeValuesLocalization"
+ ],
+ "GuthMaynard.ClassicalPowering": [
+  "GuthMaynard.PolynomialPowers",
+  "GuthMaynard.ArithmeticCoefficients"
+ ],
+ "GuthMaynard.PolynomialPowers": [
+  "GuthMaynard.Asymptotics",
+  "GuthMaynard.Pigeonhole",
+  "GuthMaynard.DirichletPolynomial"
+ ],
+ "GuthMaynard.Pigeonhole": [],
+ "GuthMaynard.ArithmeticCoefficients": [
+  "GuthMaynard.PolynomialPowers"
+ ],
+ "GuthMaynard.QuantitativeSmoothReflection": [
+  "GuthMaynard.LargeValuesCubic",
+  "GuthMaynard.AuxiliaryBounds"
+ ],
+ "GuthMaynard.LargeValuesCubic": [
+  "GuthMaynard.LargeValuesLanguage",
+  "GuthMaynard.LargeValuesReflection",
+  "GuthMaynard.Separated"
+ ],
+ "GuthMaynard.LargeValuesLanguage": [
+  "GuthMaynard.LargeValuesDefinitions",
+  "GuthMaynard.Separated"
+ ],
+ "GuthMaynard.LargeValuesReflection": [
+  "GuthMaynard.LargeValuesPoisson"
+ ],
+ "GuthMaynard.LargeValuesPoisson": [
+  "GuthMaynard.TraceDispersion"
+ ],
+ "GuthMaynard.TraceDispersion": [
+  "GuthMaynard.LargeValuesMatrix"
+ ],
+ "GuthMaynard.ClassicalLargeValues": [
+  "GuthMaynard.HalaszMontgomery",
+  "GuthMaynard.LogarithmicKernel"
+ ],
+ "GuthMaynard.HalaszMontgomery": [
+  "GuthMaynard.Statements",
+  "GuthMaynard.Separated",
+  "GuthMaynard.MeanValueProof"
+ ],
+ "GuthMaynard.LogarithmicKernel": [
+  "GuthMaynard.DirichletPolynomial",
+  "GuthMaynard.SecondOrderMeanValue"
+ ],
+ "GuthMaynard.SecondOrderMeanValue": [
+  "GuthMaynard.SecondDerivative"
+ ],
+ "GuthMaynard.SecondDerivative": [
+  "GuthMaynard.VanDerCorput"
+ ],
+ "GuthMaynard.VanDerCorput": [],
+ "GuthMaynard.TerminalTypeI": [
+  "GuthMaynard.LogarithmicKernel"
+ ],
+ "PrimeWidth": [],
+ "Bridge": [
+  "PrimeWidth",
+  "Hilliard"
+ ]
+}

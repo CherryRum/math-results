@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite the individual release or the repository snapshot used in your work."
+title: "Mathematical results by Yulin Liu"
+type: software
+authors:
+  - family-names: Liu
+    given-names: Yulin
+repository-code: "https://github.com/CherryRum/math-results"
