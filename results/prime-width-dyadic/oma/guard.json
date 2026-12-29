@@ -1,0 +1,18 @@
+{
+  "upstream": "https://github.com/lefttosolve2/open-math-agents",
+  "mode": "local only",
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "sha256": {
+    "tools/lint.py": "a96b6f5b5b11804f68b2adcabd533e7a468b22a656eaeebee992ddc023c2be65",
+    "tools/oma_guard.lean": "026b6e1bdd86b2653ee7ab580fd74037478e3eadae20ccc4942900ce3b9e2d8f",
+    "statements/oeis-a111252.lean": "b9d0fe1d6cbb5fe85e36f5d1abb18bf82972fb5881b989791d98b5941a2b7bd0",
+    "proofs/oeis-a111252.lean": "e9f6d4f1b5f2ddc0eadb1926cca2cc38a1fe186b4e170493fb6033f5a8066eac"
+  },
+  "errors": 0,
+  "warnings": 49,
+  "messages": [
+    "OMA guard: ok",
+    "'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+}

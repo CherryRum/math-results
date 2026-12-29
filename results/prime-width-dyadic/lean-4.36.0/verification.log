@@ -1,0 +1,22 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+A111252.lean compiled
+OMA.solution true
+LocalLegendre.Hybrid.square_gap_bound true
+LocalLegendre.Hybrid.local_bounds true
+PrimeBand.infinite_of_dyadic true
+PrimeBand.inject true
+PrimeBand.wide true
+Chebyshev.psi_ge true
+OMA.S_oeis_a111252.main false
+OMA.S_oeis_a111213.main false
+LocalLegendre.RunAllStarts.longer false
+RiemannZeta.GuthMaynard.guthMaynardLargeValues_native false
+Nat.tendsto_card_prime_modEq_mul_log_div_atTop false
+Lean.ofReduceBool false
+Lean.ofReduceNat false
+RiemannHypothesis false
+riemannHypothesis false
+sorryAx false
+Dependency closure of 1 targets, 74552 declarations
+Axioms [Quot.sound, Classical.choice, propext]
+Empty kernel replay and declaration comparison passed for 74552 entries

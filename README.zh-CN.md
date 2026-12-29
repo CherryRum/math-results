@@ -10,9 +10,13 @@
 
 | 文件 | 内容 |
 |---|---|
+| [4.33.1 完整单文件 ZIP](https://github.com/CherryRum/math-results/releases/download/squares-v1.1.0/A111252-Standalone-4.33.1.zip) | 推荐复验 A111252。仅导入 Mathlib，已包含空区间上界的证明 |
+| [4.36.0 完整单文件 ZIP](https://github.com/CherryRum/math-results/releases/download/squares-v1.1.0/A111252-Standalone-4.36.0.zip) | 同一条无条件证明，适用于原开发环境 |
+| [网站格式 ZIP](https://github.com/CherryRum/math-results/releases/download/squares-v1.1.0/A111252-OMA-4.33.1.zip) | 需要导入题面模块。[本地核验记录](results/prime-width-dyadic/oma) |
+| [三段计数的中文解释](results/prime-width-dyadic/README.zh-CN.md) | 为什么只要控制 $[N,2N)$ 内的空区间，就能证明无穷性 |
 | [英文短文](results/prime-square-intervals/paper/Hilliard-EN.pdf) | 两种数学论证及适用范围 |
 | [完整证明 ZIP](https://github.com/CherryRum/math-results/releases/download/squares-v1.0.0/Hilliard-Lean-4.36.0.zip) | Lean 4.36.0，包含完整分析依赖的源码。Mathlib 需按说明安装 |
-| [单文件 ZIP](https://github.com/CherryRum/math-results/releases/download/squares-v1.0.0/A111252-Reduction-4.33.1.zip) | Lean 4.33.1，仅导入 Mathlib。证明从空区间估计到原题的推论，估计本身由完整版提供 |
+| [旧版条件推论 ZIP](https://github.com/CherryRum/math-results/releases/download/squares-v1.0.0/A111252-Reduction-4.33.1.zip) | Lean 4.33.1，仅导入 Mathlib。证明从空区间估计到原题的推论，估计本身由完整版提供 |
 | [复验步骤与文献](results/prime-square-intervals) | 定理名称、公理检查、已有工作及依赖说明 |
 
-此结果允许存在空区间，勒让德猜想仍需另证。无穷性已有文献途径，这里不主张首证。项目使用 OpenAI Codex 协助探索、形式化、核验和写作。引用时请标明作者、成果标题、版本和[发布链接](https://github.com/CherryRum/math-results/releases/tag/squares-v1.0.0)。
+此结果允许存在空区间，勒让德猜想仍需另证。无穷性已有文献途径，这里不主张首证。项目使用 OpenAI Codex 协助探索、形式化、核验和写作。引用时请标明作者、成果标题、版本和[发布链接](https://github.com/CherryRum/math-results/releases)。
