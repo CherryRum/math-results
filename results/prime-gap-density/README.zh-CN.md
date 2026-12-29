@@ -1,0 +1,31 @@
+# 用相邻素数间隔的二阶矩研究几乎所有短区间
+
+**Yulin Liu** · [English](README.md) · [P-0117 原题](https://lefttosolve.com/p/primes-in-almost-all-intervals-of-length-x-varepsilon-p-0117)
+
+给定任意固定的正数 $\varepsilon$，在整数 $1\le x\le X$ 里，数一数有多少个起点使 $(x,x+x^\varepsilon]$ 里一个素数也没有。记这个数为 $E_\varepsilon(X)$。原题要求证明，当实数 $X$ 趋向无穷时，$E_\varepsilon(X)/X$ 趋于零。即使 $x$ 本身是素数，左端点也不计入区间。
+
+**本仓库分开保存两种证明。** [独立版](lean-4.33.1/MomentToIntervals.lean)只导入 Mathlib，证明了有限计数不等式，以及从二阶矩上界到原题的推论。[完整版](full-4.36.0/P0117.lean)借助第三方 RH 形式化推到原题，依赖来源见[复验说明](full-4.36.0/deps/)。此处不主张独立证明了 RH，也不主张首次解决 P-0117。
+
+## 为什么只要控制间隔的平方和
+
+令 $p_0=2$，按顺序记素数为 $p_i$，相邻间隔为 $g_i=p_{i+1}-p_i$，记 $M(N)=\sum_{i<N} g_i^2$。例如素数 23 和 29 之间的间隔长 6。若从 24 开始的区间一直到 29 还没有结束，它就含有素数 29。只有区间在 29 之前结束，24 才可能算作例外。
+
+先单独算 $\sqrt X$ 以内的起点，它们至多有 $\sqrt X$ 个。更大的例外起点所在的间隔至少长 $X^{\varepsilon/2}$。一个长度为 $g_i$ 的间隔最多容纳 $g_i$ 个起点，而对这些长间隔有 $g_i\le g_i^2/X^{\varepsilon/2}$。加起来就得到
+
+$$
+E_\varepsilon(X)\le \sqrt X+\frac{M(\lfloor X\rfloor)}{X^{\varepsilon/2}}.
+$$
+
+这里取前 $\lfloor X\rfloor$ 个间隔，包含右端点越过 $X$ 的那一个。如果 $M(N)=O(N\log^4 N)$，则充分大的 $X$ 满足
+
+$$
+0\le\frac{E_\varepsilon(X)}{X}\le X^{-1/2}+C\frac{\log^4 X}{X^{\varepsilon/2}}\longrightarrow0.
+$$
+
+[网站版 R2](oma/)还把条件放宽到对每个 $\delta>0$ 都有 $M(N)=o(N^{1+\delta})$。取 $\delta=\varepsilon/2$ 就够了。网站文件中，H1 的有限计数已有证明，H2 的二阶矩估计仍需分析输入。[衔接证明](oma/FromFourthLog.lean)给出了四次对数估计如何推出 H2。这个极限允许例外存在，无法由此断定每两个相邻平方数之间都有素数。
+
+## 复验范围
+
+- 在 `lean-4.33.1` 或 `lean-4.36.0` 内运行 `lake exe cache get`，再运行 `sh check.sh`。两个版本的数学源码相同。独立版分别在空内核中重放并核对了 [18,766](lean-4.33.1/replay.log) 和 [19,119](lean-4.36.0/replay.log) 个声明。
+- 完整版中的 `ShortIntervals.underRH` 明示假设 RH。最终 `main` 通过 [applied_cramer](full-4.36.0/deps/src/RunNoriApplied.lean) 调用上游的 `riemannHypothesis`。两条定理合计涉及 221,457 个声明，[公理审计](full-4.36.0/verification.log)只发现三项标准公理。本次核对了 1,003 个依赖源文件，重新编译了 36 个本地模块和终点定理，部分第三方编译产物沿用缓存。
+- 网站已有[从 RH 推出原题的证明](https://lefttosolve.com/r/156598)。本项目保留了素数间隔计数路线及其依赖，网站接收状态以网站记录为准。[来源与 AI 辅助说明](NOTICE.md)

@@ -1,0 +1,7 @@
+# Attribution
+
+Yulin Liu, *Primes in almost all short intervals via the second moment of prime gaps*. OpenAI Codex assisted with the mathematics, Lean formalization, porting, verification, packaging and writing.
+
+The Lean target is adapted from the [Left to Solve statement](https://github.com/lefttosolve2/open-math-agents/blob/a74eded11052131fba9681aeb9f07fbc0541e908/statements/primes-in-almost-all-intervals-of-length-x-varepsilon-p-0117.lean) formalized by @cenyejinxi. The files here either restate the mathematical type or import the statement to check its type. None uses the catalogue proof as an input. Copyright 2026 Guillaume Baud and the Left to Solve contributors. See [LICENSE](LICENSE.open-math-agents) and [NOTICE](NOTICE.open-math-agents). The underlying [community proposal](https://lefttosolve.com/p/primes-in-almost-all-intervals-of-length-x-varepsilon-p-0117) by @GuillaumeBAUD-coder is available under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The descriptions here explain the target and our argument in our own words.
+
+The website contributions are provided under the Apache License 2.0. The [source inventory and third-party acknowledgements](full-4.36.0/deps/README.md) cover the analytic development, including Meng Tong and collaborators, Anthropic's Zeta23, and the RH development credited to Levent Alpöge with Claude and migrated via goldbach-proofs. This archive does not claim authorship of those works. Original licenses and notices remain in force.

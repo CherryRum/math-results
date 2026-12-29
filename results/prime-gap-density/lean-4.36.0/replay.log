@@ -1,0 +1,20 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+2e44c4d0da435f56b81e8ed2ca317d0609850088562afc005571979b022434f2  MomentToIntervals.lean
+0c484900d10cad2ebc83dbb5eac236e2329bb57f5d7b1ed1d761e548afa55045  Replay.lean
+PrimeGapDensity.count true
+PrimeGapDensity.ofMoment true
+PrimeGapDensity.squares true
+PrimeGapDensity.gap true
+PrimeGapDensity.nthP true
+Nat.prime_nth_prime true
+Nat.add_two_le_nth_prime true
+Lean.ofReduceBool false
+Lean.ofReduceNat false
+RiemannHypothesis false
+riemannHypothesis false
+LocalLegendre.RunNori.applied_cramer false
+OMA.S_primes_in_almost_all_intervals_of_length_x_varepsilon_p_0117.main false
+sorryAx false
+Dependency closure of 2 targets, 19119 declarations
+Axioms [Quot.sound, Classical.choice, propext]
+Empty kernel replay and declaration comparison passed for 19119 entries

@@ -1,0 +1,7 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+2e44c4d0da435f56b81e8ed2ca317d0609850088562afc005571979b022434f2  MomentToIntervals.lean
+1952d089e86c9b73939ec8d4102c55bde05b6c26bcb1719787dc3a2699603528  Check.lean
+Compiled MomentToIntervals.lean
+'PrimeGapDensity.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeGapDensity.ofMoment' depends on axioms: [propext, Classical.choice, Quot.sound]
+Matched P-0117 conditional on the displayed second moment.
