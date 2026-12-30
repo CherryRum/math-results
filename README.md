@@ -2,6 +2,16 @@
 
 **Yulin Liu** · Independent researcher · [中文](README.zh-CN.md) · [Releases](https://github.com/CherryRum/math-results/releases)
 
+## Local counts, extremal sets and absolute differences
+
+[Research drafts and Lean archives](https://github.com/CherryRum/math-results/releases/tag/studies-v1.3.0) · [Publication order](PUBLISHING.md)
+
+**[Reciprocal sums of prime divisors](results/prime-reciprocals) · [Local counts](results/prime-reciprocals/paper/LocalCounts.pdf) · [A threshold at two](results/prime-reciprocals/paper/Threshold.pdf)**　How often does $\sum_{p\mid n}1/p$ approach $5/6$ or $1/6$ within $1/\sqrt n$? Lean checks a common set of small prime divisors outside an explicit exceptional set, the rational criterion and a separate bound at the threshold two. The two papers derive asymptotic formulas for independent review.
+
+**[The least possible difference between a sumset and a product set](results/toad-extremal)**　Take at least $\lceil n^2/2\rceil+n$ elements of $\{1,\ldots,n^2\}$, where $n\ge4$. The minimum number of distinct sums which cannot be products is exactly the number of primes between $n^2$ and $(n+1)^2$. The same set minimizes the ordered representation count at every sum. The result leaves the positivity of the minimum open.
+
+**[Layman's question on Sophie Germain primes](results/layman)**　Consecutive positive-order leading differences cannot both be divisible by three. Lean verifies a criterion modulo twelve and the first 513 positive orders of OEIS A080209. The general conjecture remains open.
+
 ## Prime differences, possible maxima and signed Giuga congruences
 
 [Source archives and verification records](https://github.com/CherryRum/math-results/releases/tag/studies-v1.2.0) · [Publication order](PUBLISHING.md)

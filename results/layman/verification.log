@@ -1,0 +1,52 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+3ac69b7bbd65a5d61bb805f94208d02c025b9fce6b0167b77a74342f219192f1 AbsoluteDifferences.lean
+bc5377e18e85759251601874c8bfa94a5d7cff32103cb2c8fd808c8578063895 Layman.lean
+d6b08df18b61384932e0025c32d1d4fc914471168001e01aa41fd012ffa4e442 Sieve.lean
+4cc400dd455a8ed059544edd5a875d28cb6afd53fc138d1fd1c5d6c1bd744526 Pattern.lean
+759d98fda37ab8f69deea6578a12145a8a1028b4059b6779071c68f8f1a79da6 Sound.lean
+f9348c086f4e0aea968feb282168432f86c2e469883409fc90052af5a7c42f62 Shadow.lean
+8a9f6e6f6365369e7a8644490eb02a48cbbff6cbe619a376a2194c2eed8babd0 Powers.lean
+'Layman.cert' depends on axioms: [propext]
+877f0aaac0d16b5ffef1fb5e01ed640aa0c6a42d542213f3ea362b5ac37c9832 Certificate.lean
+'Layman.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Layman.no_adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Layman.prefix_iff_ones' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Layman.first_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Layman.same_states' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Layman.shadow_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Layman.shadow_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Layman.power_rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+0a6a593d9da41198846221ecdcb60426d5ece594ab03b6f9da86508cbdf38358 Result.lean
+Layman.residue true
+Layman.first_failure true
+Layman.prefix_iff_binary true
+Layman.prefix_iff_ones true
+Layman.no_adjacent true
+Layman.same_states true
+Layman.shadow_good true
+Layman.shadow_iff true
+Layman.dyadic true
+Layman.power_rule true
+Layman.checked true
+ConjectureLab.row true
+Layman.test_iff true
+Layman.cert true
+Layman.Sophie true
+Layman.sound true
+Layman.sorted true
+Layman.members true
+Lean.ofReduceNat false
+RiemannHypothesis false
+Lean.ofReduceBool false
+riemannHypothesis false
+New.grh false
+PrimeGaps.realWeil_of_RH false
+PrimeGaps.gapProved false
+LocalLegendre.RunHanda.source false
+LocalLegendre.RunTokoname.disk false
+sorryAx false
+Dependency closure of 11 targets, 3980 declarations
+Axioms [Quot.sound, Classical.choice, propext]
+Empty kernel replay and declaration comparison passed for 3980 entries
+PASS 9 proof modules, 1 replay

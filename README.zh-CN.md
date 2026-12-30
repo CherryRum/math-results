@@ -2,6 +2,16 @@
 
 **Yulin Liu**　独立研究者　[English](README.md)　[全部版本](https://github.com/CherryRum/math-results/releases)
 
+## 素因子倒数和、两平方之间的极值与绝对差分
+
+[下载研究稿和 Lean 复验包](https://github.com/CherryRum/math-results/releases/tag/studies-v1.3.0)　｜　[成果发布顺序](PUBLISHING.md)
+
+**[素因子倒数和](results/prime-reciprocals/README.zh-CN.md)　｜　[实数附近的计数](results/prime-reciprocals/paper/LocalCounts.pdf)　｜　[阈值 2](results/prime-reciprocals/paper/Threshold.pdf)**　允许误差为 $1/\sqrt n$ 时，为什么靠近 $5/6$ 的整数比靠近 $1/6$ 的多？Lean 验证了小素因子集合的一致性、有理数判据和阈值处的有限上界。两篇英文稿给出渐近公式，解析部分仍待独立审阅。
+
+**[和集与积集的差集极值](results/toad-extremal/README.zh-CN.md)**　设 $n\ge4$，从 $1$ 到 $n^2$ 至少选取 $\lceil n^2/2\rceil+n$ 个不同整数。能写成和却写不成积的数，最少恰有 $\pi((n+1)^2)-\pi(n^2)$ 个。同一个集合还能同时使各个和的有序表示数达到最小。这个最小值是否恒为正，仍然未知。
+
+**[Layman 的素数差分问题](results/layman/README.zh-CN.md)**　Sophie Germain 素数列的相邻两阶正阶首项不能同时被 $3$ 整除。模 $12$ 判据和 OEIS A080209 的前 $513$ 个正阶均已通过 Lean 核验。一般情形仍然开放。
+
 ## 素数差分、集合最大值与 Giuga 同余
 
 [下载本版源码和核验记录](https://github.com/CherryRum/math-results/releases/tag/studies-v1.2.0)　｜　[成果发布顺序](PUBLISHING.md)

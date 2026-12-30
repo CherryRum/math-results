@@ -1,0 +1,118 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Compiling RunHahajimaBasis
+'LocalLegendre.RunHahajima.cofactor' depends on axioms: [propext]
+'LocalLegendre.RunHahajima.basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunHahajima.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling RunHahajimaFamily
+'LocalLegendre.RunHahajima.top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunHahajima.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunHahajima.last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunHahajima.kept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunHahajima.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunHahajima.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunHahajima.sum_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling RunHahajimaEven
+'LocalLegendre.RunHahajima.double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunHahajima.even_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling RunHahajimaOdd
+'LocalLegendre.RunHahajima.odd_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunHahajima.no_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunHahajima.missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling RunHahajimaResult
+'LocalLegendre.RunHahajima.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunHahajima.equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunHahajima.maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunHahajima.default_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling RunImotojimaBase
+'LocalLegendre.RunImotojima.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunImotojima.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunImotojima.standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunImotojima.required' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling RunImotojimaFactor
+'LocalLegendre.RunImotojima.even_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunImotojima.odd_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling RunImotojimaResult
+'LocalLegendre.RunImotojima.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunImotojima.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunImotojima.equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Extremal
+'ToadExtremal.defect_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ToadExtremal.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ToadExtremal.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ToadExtremal.exact_failures' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ToadExtremal.canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ToadExtremal.force' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ToadExtremal.profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ToadExtremal.minimizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ToadExtremal.minimum_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ToadExtremal.minimum_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ToadExtremal.legendre_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Interval
+'ToadExtremal.enough_of_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ToadExtremal.model_props' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ToadExtremal.window_forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ToadExtremal.least_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ToadExtremal.model_profile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ToadExtremal.model_minimizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ToadExtremal.minimum_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ToadExtremal.prime_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Stability
+'ToadExtremal.slack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ToadExtremal.two_holes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ToadExtremal.penalty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ToadExtremal.forced_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ToadExtremal.optimal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Unavoidable
+'ToadExtremal.unavoidable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ToadExtremal.sharp_at_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Andrica
+'ToadExtremal.radius_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ToadExtremal.radius_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ToadExtremal.root_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ToadExtremal.andrica_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ToadExtremal.adjacent_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+ToadExtremal.defect_iff true
+ToadExtremal.balance true
+ToadExtremal.lower true
+ToadExtremal.exact_failures true
+ToadExtremal.canonical true
+ToadExtremal.force true
+ToadExtremal.profile true
+ToadExtremal.minimizes true
+ToadExtremal.minimum_defect true
+ToadExtremal.minimum_count true
+ToadExtremal.legendre_iff true
+ToadExtremal.enough_of_square true
+ToadExtremal.model_props true
+ToadExtremal.window_forced true
+ToadExtremal.least_window true
+ToadExtremal.model_profile true
+ToadExtremal.model_minimizes true
+ToadExtremal.minimum_weight true
+ToadExtremal.prime_iff true
+ToadExtremal.slack true
+ToadExtremal.two_holes true
+ToadExtremal.penalty true
+ToadExtremal.forced_prefix true
+ToadExtremal.optimal_iff true
+ToadExtremal.unavoidable true
+ToadExtremal.sharp_at_six true
+ToadExtremal.radius_bounds true
+ToadExtremal.radius_range true
+ToadExtremal.root_cutoff true
+ToadExtremal.andrica_iff true
+ToadExtremal.adjacent_iff true
+LocalLegendre.RunImotojima.identity true
+LocalLegendre.RunHahajima.identity true
+Lean.ofReduceBool false
+Lean.ofReduceNat false
+RiemannHypothesis false
+riemannHypothesis false
+New.grh false
+PrimeGaps.realWeil_of_RH false
+OMA.solution false
+sorryAx false
+Dependency closure of 31 targets, 13569 declarations
+Axioms [Quot.sound, Classical.choice, propext]
+Empty kernel replay and declaration comparison passed for 13569 entries

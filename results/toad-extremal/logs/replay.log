@@ -1,0 +1,44 @@
+ToadExtremal.defect_iff true
+ToadExtremal.balance true
+ToadExtremal.lower true
+ToadExtremal.exact_failures true
+ToadExtremal.canonical true
+ToadExtremal.force true
+ToadExtremal.profile true
+ToadExtremal.minimizes true
+ToadExtremal.minimum_defect true
+ToadExtremal.minimum_count true
+ToadExtremal.legendre_iff true
+ToadExtremal.enough_of_square true
+ToadExtremal.model_props true
+ToadExtremal.window_forced true
+ToadExtremal.least_window true
+ToadExtremal.model_profile true
+ToadExtremal.model_minimizes true
+ToadExtremal.minimum_weight true
+ToadExtremal.prime_iff true
+ToadExtremal.slack true
+ToadExtremal.two_holes true
+ToadExtremal.penalty true
+ToadExtremal.forced_prefix true
+ToadExtremal.optimal_iff true
+ToadExtremal.unavoidable true
+ToadExtremal.sharp_at_six true
+ToadExtremal.radius_bounds true
+ToadExtremal.radius_range true
+ToadExtremal.root_cutoff true
+ToadExtremal.andrica_iff true
+ToadExtremal.adjacent_iff true
+LocalLegendre.RunImotojima.identity true
+LocalLegendre.RunHahajima.identity true
+Lean.ofReduceBool false
+Lean.ofReduceNat false
+RiemannHypothesis false
+riemannHypothesis false
+New.grh false
+PrimeGaps.realWeil_of_RH false
+OMA.solution false
+sorryAx false
+Dependency closure of 31 targets, 13569 declarations
+Axioms [Quot.sound, Classical.choice, propext]
+Empty kernel replay and declaration comparison passed for 13569 entries

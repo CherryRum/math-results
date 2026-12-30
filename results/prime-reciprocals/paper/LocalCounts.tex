@@ -1,0 +1,204 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25mm,top=24mm,bottom=24mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,lmodern,mathtools,xcolor,fancyhdr}
+\usepackage[unicode]{hyperref}
+\definecolor{ink}{HTML}{163854}
+\definecolor{teal}{HTML}{006860}
+\hypersetup{colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,pdftitle={Local counts for reciprocal sums of prime divisors},pdfauthor={Yulin Liu}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{ink}Yulin Liu \quad / \quad Reciprocal sums of prime divisors}
+\fancyhead[R]{\small\sffamily\color{ink}30 December 2026}
+\fancyfoot[L]{\small\sffamily\color{teal}Research draft \quad / \quad For independent review}
+\fancyfoot[R]{\small\sffamily\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt plus 1pt minus 1pt}
+\newcommand{\parthead}[1]{\section*{\sffamily\color{ink}#1}}
+\newcommand{\subhead}[1]{\subsection*{\sffamily\color{ink}#1}}
+\raggedbottom
+\emergencystretch=1.8em
+\clubpenalty=9000\widowpenalty=9000
+\begin{document}
+{\sffamily\color{teal}\small NUMBER THEORY \quad / \quad RESEARCH NOTE}\par
+{\sffamily\bfseries\LARGE\color{ink}Local counts for reciprocal sums\\[3pt]of prime divisors\par}
+\smallskip
+{\sffamily Yulin Liu \quad \textperiodcentered\quad Independent researcher}\par\medskip
+Fix $0<\theta<1$ and $c>0$. For a real centre $x$, which may vary with $X$, put
+\[
+ S(n)=\sum_{p\mid n}\frac1p,\qquad
+ D_x(X)=\#\{X<n\le 2X:|S(n)-x|\le c n^{-\theta}\}.
+\]
+Each distinct prime divisor contributes once, and $S(1)=0$. Primes and composites both enter the count. We ask where the largest counts occur and how they change when the centre moves on the scale $X^{-\theta}$.
+
+\parthead{1. A uniform formula}
+Write $L=\log X$, $Z=X^\theta$ and $B_\theta=\omega(1/\theta)/\theta$. Here $\omega$ is Buchstab's continuous function, given by $u\omega(u)=1$ for $1\le u\le2$ and $(u\omega(u))'=\omega(u-1)$ for $u>2$. Put
+\[
+ F(t)=\operatorname{meas}\{1<v\le2:v^{-\theta}\ge t\}=
+ \begin{cases}
+  1 & t\le 2^{-\theta},\\
+  t^{-1/\theta}-1&2^{-\theta}<t<1,\\
+  0&t\ge1 .
+ \end{cases}
+\]
+This function is Lipschitz, with constant depending only on $\theta$.
+
+\textbf{Theorem 1.} Uniformly for $x\in\mathbb R$, as $X\to\infty$,
+\[
+\boxed{\displaystyle
+ D_x(X)=B_\theta\,\frac{X}{L}
+ \max_{\substack{1\le d\le L^4\\ d\ \mathrm{squarefree}}}
+ \frac{F\big(Z|x-S(d)|/c\big)}{\varphi(d)}
+ +O_{\theta,c}\!\left(\frac X{L^2}\right).}
+ \tag{1}
+\]
+Here $\varphi$ is Euler's totient, including $\varphi(1)=1$. For large $X$ at most one term is positive. The maximum can also be taken over all squarefree $d$, since $\varphi(d)\ge\sqrt{d/2}$ for such $d$ by multiplying $p-1\ge\sqrt p$ for $p\ge3$.
+
+In particular $\sup_x D_x(X)=B_\theta X/L+O_{\theta,c}(X/L^2)$. Both $0$ and $1/2$ attain this leading term. The variable radius explains the sloping part of $F$. At the centre $S(6)=5/6$ the height is halved, whereas $1/6$ has limiting height zero.
+
+The question differs from the concentration of the limiting distribution studied in the literature on additive functions \cite{K}. The interval shrinks while the arithmetic sample grows. Sections 2--4 give a paper proof of (1). Section 6 specifies the finite results verified in Lean.
+\newpage
+\parthead{2. Removing a divisor and recovering it}
+The reduced denominator of $S(d)$ for squarefree $d$ is exactly $d$. Indeed $\sum_{p\mid d}d/p$ is nonzero modulo every prime dividing $d$. This includes $d=1$ with denominator one. Distinct such sums are separated by at least the reciprocal of the product of the denominators.
+
+Choose
+\[
+ Y=\left\lfloor\sqrt{Z/(3c)}\right\rfloor,\qquad
+ H=\left\lfloor\sqrt{\frac{Y}{3(1+\lfloor\log_2(2X)\rfloor)}}\right\rfloor.
+\]
+Both tend to infinity. Let $N=\operatorname{rad}(n)$ and suppose it has a divisor $W\in[H,Y]$. Write $N=CW$ and $n=eN$. At fixed $C$, any two candidates for $W$ satisfy
+\[
+ |S(W_1)-S(W_2)|\le 2c/Z\le 2/(3Y^2),
+\]
+since $S(n)=S(C)+S(W)$. The denominator observation forces $W_1=W_2$. The pair $(e,C)$ determines $n$, and $eC\le2X/H$. The harmonic sum gives at most $O(XL/H)$ such integers, which is $o(X/L^2)$.
+
+For every remaining integer let $d$ be the product of all primes $p\le Y$ dividing $n$. Each such $p$ is below $H$. If their product reached $H$, the first partial product to do so would be less than $H^2\le Y$, a contradiction. Consequently $d<H$, and
+\[
+ |S(d)-x|\le c/Z+\lfloor\log_2(2X)\rfloor/Y\le 1/(3H^2).
+ \tag{2}
+\]
+Thus $d$ is common to every remaining integer. By the same separation it is the only possible squarefree $d<H$ satisfying (2), whether or not any integer remains. Every positive term in (1) satisfies (2), because $L^4<H$ for large $X$. If there is no such $d$, (1) follows already.
+
+For this unique candidate write $n=Tm$, where $T$ contains all powers of the primes in $d$ and every prime of $m$ exceeds $Y$. Conversely any such pair with $\operatorname{rad}(T)=d$ gives precisely this small-prime product and has no divisor of $N$ in $[H,Y]$. The geometric series over exponents give
+\[
+ \sum_{\operatorname{rad}(T)=d}\frac1T=\frac1{\varphi(d)},\qquad
+ \sum_{\operatorname{rad}(T)=d}\frac1{\sqrt T}
+ =\prod_{p\mid d}\frac1{\sqrt p-1}\ll 1.
+ \tag{3}
+\]
+In the second product only $2$ and $3$ contribute factors above one. Hence $\sum_{T>L^4}1/T\ll L^{-2}$ with this support, at a cost $O(X/L^2)$ integers. This also disposes of $d>L^4$. We can assume $T\le L^4$ below.
+\newpage
+\parthead{3. Excluding intermediate prime factors}
+Write $\Phi(u,z)$ for the number of positive integers at most $u$ with all prime factors greater than $z$, including one. We use the uniform estimate \cite[p.~122, (1.3)]{Fan}
+\[
+ \Phi(u,z)=\frac u{\log z}\omega\!\left(\frac{\log u}{\log z}\right)
+   +O\!\left(\frac u{\log^2 z}\right)
+ \qquad (2\le z\le\sqrt u).
+ \tag{4}
+\]
+One useful consequence concerns intervals $I\subset[U/2,2U]$ for $X^{(1-\theta)/2}\le U\le2X$. For $w\ge Y$,
+\[
+ \#\{r\in I:p\mid r\Longrightarrow p>w\}\ll_\theta
+ \frac{|I|}{L}+\frac U{L^2}.
+ \tag{5}
+\]
+Indeed lower the cutoff to $z=X^{\min(\theta/4,(1-\theta)/8)}$. For large $X$ we have $z<Y$ and $z\le\sqrt{U/2}$. Subtract (4) at the endpoints. The main term is Lipschitz in $u$ with constant $O_\theta(1/L)$ on this interval by the differential equation for $\omega$ on a fixed compact set. Endpoint rounding costs $O(1)$, absorbed by the error.
+
+First discard integers divisible by $p^2$ for some $p>Y$, at cost $O(X/Y)$ by summing $2X/p^2$. For a remaining integer suppose $Y<p\le Z$ divides $m$. Write $m=pr$. In the block $P<p\le2P$, the possible $r$ lie in $[U/2,2U]$ with $U=X/(TP)$, and have no prime factor at most $Y$. Use blocks starting with $P=Y$, doubling until $P\ge Z$, truncating the last one. The bounds on $U$ in (5) hold because $T\le L^4$ and $P\le Z$. Thus $O_\theta(X/(TPL))$ choices of $r$ suffice.
+
+For fixed $T,r$, since $p\nmid r$, we have
+\[
+ \left|1/p-(x-S(d)-S(r))\right|\le c/Z.
+\]
+The extreme candidates for $p$ differ by at most $8cP^2/Z$. For $P\le Z^{3/4}$ the trivial bound $1+8cP^2/Z$ suffices. Summing these blocks gives
+\[
+ \ll_{\theta,c}\frac{X}{TL}\left(Y^{-1}+Z^{-1/4}\right).
+\]
+For $P>Z^{3/4}$ put $h=8cP^2/Z$, so $h>1$ eventually. If $h\ge P/4$, then $P/Z\gg_c1$, and $\pi(2P)\ll_\theta P/L$ suffices. Otherwise write $a,b$ for the extreme candidates if any, and $j=b-a+1\le2h<P$. Every candidate divides $\binom bj$, since it occurs in $a\cdots b$ and exceeds $j$. The number of candidates times $\log P$ is at most
+\[
+ j\log(2eP/j)\le 2h\log(eP/h).
+\]
+Thus the cost per block, including the choices of $r$, is $O_{\theta,c}(X(P/Z)(1+\log(Z/P))/(TL^2))$ in both cases. The dyadic sum of $(P/Z)(1+\log(Z/P))$ is bounded. By (3) summing over $T$ costs $O_{\theta,c}(X/L^2)$. We can now count all $m$ with prime factors above $Z$, allowing repeated factors again at negligible cost.
+\newpage
+\parthead{4. Comparing the two endpoints}
+For $1\le v\le2$, set $u=vX/T$. Uniformly for $T\le L^4$,
+\[
+ \Phi(u,Z)=B_\theta\frac{u}{L}
+  +O_\theta\!\left(\frac{u(1+\log T)}{L^2}\right).
+ \tag{6}
+\]
+For $\theta<1/2$ use (4) and $\log u/\log Z=1/\theta+O_\theta((1+\log T)/L)$. For $\theta>1/2$, rough integers here consist of one and the primes above $Z$ only. Use the prime number theorem $\pi(u)=u/\log u+O(u/\log^2u)$ \cite{PNT} and $Z=o(u/L^2)$. At $\theta=1/2$ the additional composites are products of two primes in $(Z,2Z]$, possible only for $T=1$. There are $O(X/L^2)$ such products. This proves (6) since $B_\theta=1$ for $\theta\ge1/2$.
+
+Put $t=Z|x-S(d)|/c$ and $v=Tm/X$. Ignoring $S(m)$ for the moment, the condition becomes $v^{-\theta}\ge t$. By the definition of $F$ this cuts the interval at $v=1+F(t)$. Subtracting (6) at $v=1$ gives
+\[
+ B_\theta\frac{X}{TL}F(t)+O_\theta\!\left(\frac{X(1+\log T)}{TL^2}\right).
+ \tag{7}
+\]
+
+\textbf{Effect of restoring $S(m)$.} Here $m>1$. Write $p$ for its least prime factor. As $p>Z$, there are at most $2/\theta$ distinct prime divisors for large $X$. The reverse triangle inequality shows that a change of membership can occur only if
+\[
+ |v^{-\theta}-t|\le ZS(m)/c\ll_{\theta,c} Z/p.
+\]
+The derivative of $v^{-\theta}$ is bounded away from zero in absolute value on $[1,2]$. When $p>ZL$, the possible $v$ lie in a single interval of length $O_{\theta,c}(1/L)$. Subtraction in (6) bounds the cost by the error in (7).
+
+For each prime $Z<p\le ZL$ write $m=pr$. The possible $r$ are in an interval of length $O_{\theta,c}(UZ/p)$ within $[U,2U]$, where $U=X/(Tp)$. We again have $U\ge X^{(1-\theta)/2}$ for large $X$, and $r$ has no prime divisor at most $Z$. Applying (5) and summing gives
+\[
+ \ll_{\theta,c} \frac XT\left(\frac ZL\sum_{p>Z}\frac1{p^2}
+      +\frac1{L^2}\sum_{Z<p\le ZL}\frac1p\right)
+ \ll_{\theta,c} \frac X{TL^2}.
+\]
+The first sum is $O(1/(Z\log Z))$ and the second is bounded, by $\pi(u)\ll u/\log u$ on dyadic blocks. Finally (3) gives $\sum(1+\log T)/T\ll1$ uniformly in $d$. Summation of (7) proves (1), including the case $F(t)=0$. $\square$
+
+\newpage
+\parthead{5. Fixed centres and arbitrarily slow convergence}
+For every fixed real number $x$ formula (1) gives
+\[
+ \lim_{X\to\infty}\frac{\log X}{X}D_x(X)=
+ \begin{cases}
+ B_\theta/\varphi(d)& x=S(d),\quad d\ \text{squarefree},\\
+ 0 & \text{otherwise}.
+ \end{cases}
+ \tag{8}
+\]
+If $x$ is unattained, all finitely many $d$ below any fixed bound eventually have zero weight. The bound on $1/\varphi(d)$ then proves (8). At an attained centre $S(d)$ the entire main term comes from above, even with strict inequality. Indeed $S(Tm)=S(d)+S(m)$ on the common support, and equality requires $m=1$. By (3) there are only $O(\sqrt X)$ such $T$.
+
+For $x=a/b$ in lowest terms the nonzero case is equivalent to $b$ squarefree and $a=\sum_{p\mid b}b/p$. In the other case one has the stronger bound $D_x(X)\ll_{b,\theta,c}X^{1-\theta/2}L^2$. To see this, for each squarefree divisor $P$ of $n$ we have $|x-S(P)|\ge1/(bP)$. For $P<Y$ the next prime $p$ in the increasing list of prime divisors of $n$ therefore satisfies $1/(bP)\le c/Z+\log_2(2X)/p$ when $P$ is the product of its predecessors. Thus $p\le JP$ with $J=2b\log_2(2X)$ for large $X$. The full product is at least $Z/(bc)>Y$. The intervals $[w,Jw]$ for divisors $w$ of each successive product $P$ cover $[1,JP]$ up to the first $P\ge Y$. At each step the dilated copy starts at $p\le JP$. Take $Y/J\le W\le Y$ and apply the recovery argument of Section 2.
+
+\subhead{A limitation for irrational centres}
+For every positive function $\eta(X)\to0$ there is a fixed irrational $x$ for which
+\[
+ \frac{L}{X}D_x(X)>\eta(X)
+\]
+along an unbounded sequence. In fact choose $d_1=2$. At stage $j$ use (8) at $S(d_j)$ with radius multiplier $c/2$ to choose $X_j>2X_{j-1}$, starting with $X_0=1$, so the normalized count exceeds $B_\theta/(2\varphi(d_j))>\eta(X_j)$. Adjoin a new prime $p_j$ and set $d_{j+1}=p_jd_j$. Make $1/p_j$ smaller than
+\[
+ \min\{(c/4)(2X_j)^{-\theta},\ d_j^{-j}/2\}
+\]
+and at most half the preceding increment when $j>1$. Then $x=\lim_j S(d_j)$ satisfies $0<x-S(d_j)<d_j^{-j}$ and $x-S(d_j)<(c/2)(2X_j)^{-\theta}$. The first bound excludes any fixed rational denominator, and the second preserves every counted integer at $X_j$ with the original radius. This proves the assertion.
+
+\newpage
+\parthead{6. Diophantine separation and formal scope}
+Suppose $|x-a/q|\ge A q^{-\kappa}$ for all integers $a$ and $q\ge1$, with $A>0$ and $\kappa\ge2$. Then
+\[
+ D_x(X)\ll_{A,\kappa,\theta,c} X^{1-\theta/(2\kappa)}\log X .
+ \tag{9}
+\]
+Indeed keep $Y$ from Section 2. The product of primes exceeding $Y$ that divide $n$ is at most $2X$, so there are at most $K=\lceil 3/\theta\rceil$ of them for large $X$. Without a divisor in $[H,Y]$ the small-prime product $d<H$ satisfies $|x-S(d)|\le (K+1)/Y$. Choose
+\[
+ H=\left\lfloor\min\left\{\sqrt Y,(AY/(2K+2))^{1/\kappa}\right\}\right\rfloor.
+\]
+This contradicts the lower bound at $q=d$. The recovery estimate $O(XL/H)$ gives (9).
+
+At $x=\sqrt2$ one may use $\kappa=2$ by factoring $2q^2-a^2$ for $a/q$ within one of $\sqrt2$. At $x=\pi$ the irrationality measure estimate of Zeilberger and Zudilin \cite{Pi} allows $\kappa=7.11$, after decreasing $A$ for a finite set of denominators. In particular, for $\theta=1/2$ the bounds are $O_c(X^{7/8}\log X)$ and $O_c(X^{0.965})$, respectively. This application concerns approximation of a fixed real number by $S(n)$.
+
+\subhead{What the code checks}
+For integer $U,H,Y\ge1$ with $3(1+\lfloor\log_2 U\rfloor)H^2\le Y$, Lean proves that among $1\le n\le U$ satisfying $|S(n)-x|Y^2\le1/3$, deletion of at most
+$\lfloor U/H\rfloor(1+\lfloor\log_2\lfloor U/H\rfloor\rfloor)$ integers leaves a common small-prime product below $H$. Interpret the bound as zero if $U<H$. See \texttt{RealWindow.dichotomy}. The rational case has its own finite bound in \texttt{RationalWindow.off\_support}. Equations (1), (8), (9) and the analytic estimates are paper arguments. OpenAI Codex assisted with research, drafting and formalization. No priority claim is made.
+
+\begingroup\small
+\begin{thebibliography}{9}
+\bibitem{K} D. Koukoulopoulos. \href{https://arxiv.org/abs/1111.1040}{On the concentration of certain additive functions}.
+\bibitem{Fan} K. Fan. \href{https://stvfan.github.io/files/papers/Numerically\%20explicit\%20estimates\%20for\%20the\%20distribution\%20of\%20rough\%20numbers.pdf}{Numerically explicit estimates for the distribution of rough numbers}. J. Number Theory \textbf{260} (2024), p.~122, (1.3).
+\bibitem{PNT} A. Fiori, H. Kadiri and J. Swidinsky. \href{https://arxiv.org/abs/2206.12557}{Sharper bounds for the error term in the Prime Number Theorem}.
+\bibitem{Pi} D. Zeilberger and W. Zudilin. \href{https://arxiv.org/abs/1912.06345}{The irrationality measure of $\pi$ is at most $7.103205334137\ldots$}.
+\end{thebibliography}
+\endgroup
+\end{document}
