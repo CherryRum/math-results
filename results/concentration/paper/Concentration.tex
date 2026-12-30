@@ -1,0 +1,300 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25mm,top=24mm,bottom=24mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,lmodern,mathtools,xcolor,fancyhdr}
+\usepackage[unicode]{hyperref}
+\definecolor{ink}{HTML}{163854}
+\definecolor{teal}{HTML}{006860}
+\hypersetup{colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,pdftitle={Concentration of reciprocal prime powers},pdfauthor={Yulin Liu}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{ink}Yulin Liu \quad / \quad Concentration of reciprocal prime powers}
+\fancyhead[R]{\small\sffamily\color{ink}30 December 2026}
+\fancyfoot[L]{\small\sffamily\color{teal}Research draft \quad / \quad For independent review}
+\fancyfoot[R]{\small\sffamily\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt plus 1pt minus 1pt}
+\newcommand{\parthead}[1]{\section*{\sffamily\color{ink}#1}}
+\newcommand{\subhead}[1]{\subsection*{\sffamily\color{ink}#1}}
+\linespread{1.09}\raggedbottom
+\emergencystretch=1.8em
+\clubpenalty=9000\widowpenalty=9000
+\begin{document}
+{\sffamily\color{teal}\small NUMBER THEORY \quad / \quad RESEARCH NOTE}\par
+{\sffamily\bfseries\LARGE\color{ink}The concentration of sums of\\[3pt]reciprocal prime powers\par}
+\smallskip
+{\sffamily Yulin Liu \quad \textperiodcentered\quad Independent researcher}\par\medskip
+\newcommand{\eps}{\varepsilon}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\EE}{\mathbb E}
+\newcommand{\mk}{m(k)}
+\newcommand{\st}{\kappa_*}
+\newcommand{\peak}{2^{-k}}
+\newcommand{\od}{\mathrm{odd}}
+
+\textbf{Abstract.} We study the limiting law of the sum of $p^{-k}$ over distinct prime factors, for every fixed real $k>0$. The leading coefficient of its concentration function depends on exact equalities among finite sums. Only equalities with $\peak$ can change the maximum. The exceptional exponents form a countable dense subset of an explicitly described interval. Beyond its endpoint there are exactly two maximising intervals of each sufficiently small length. We include the endpoint, where the two parts of the support touch.
+
+\parthead{1. The question}
+Let $B_p$ be independent Bernoulli variables, indexed by primes, with $\PP(B_p=1)=1/p$. Write
+\[
+ S_k(n)=\sum_{p\mid n}p^{-k},\qquad Z_k=\sum_p B_p p^{-k},\qquad
+ Q_k(\eps)=\sup_{x\in\mathbb R}\PP(x\le Z_k\le x+\eps).
+\]
+The sum is finite almost surely since its expectation is finite. Its law is the limiting distribution of $S_k(n)$ for uniform $1\le n\le X$ as $X\to\infty$. For any fixed cutoff $y$ this follows for the truncated sums by the Chinese remainder theorem. The expected discarded tail in either model is at most $\sum_{p>y}p^{-k-1}$, so bounded Lipschitz test functions give the assertion.
+
+The order $Q_k(\eps)\asymp_k1/\log(1/\eps)$ is covered by the concentration theorem of Erd\H{o}s and K\'atai \cite{EK,K}. Here we study the leading constant and the location of the maximising intervals. A close precedent is Toulmonde's work \cite{T} on the relative modulus for $\varphi(n)/n$, involving the additive increments $-\log(1-1/p)$. Agreement of the asymptotics for large primes alone gives no information about exact coincidences among finite sums.
+
+\textbf{Theorem 1.} For each fixed $k>0$, as $\eps\downarrow0$,
+\[
+ Q_k(\eps)\sim\frac{k e^{-\gamma}}{\log(1/\eps)}\,\mk,\qquad
+ \boxed{\displaystyle \mk=1+\sum_{\substack{E\text{ finite set of odd primes}\\
+                        \sum_{p\in E}(2/p)^k=1}}
+                          \prod_{p\in E}\frac1{p-1}.}
+ \tag{1}
+\]
+Here $\gamma$ is Euler's constant. For instance the unique root of $(2/3)^k+(2/5)^k=1$ in $(1,2)$ gives $\mk\ge9/8$. The sum includes all representations. At every positive integer $k$ it is empty, since after division by $2^k$ the sum over odd primes has odd reduced denominator, whereas $2^{-k}$ has even denominator.
+
+\newpage
+\parthead{2. The parameter and the maximisers}
+There is a unique $\st\in(7/4,2)$ such that
+\[
+ \sum_{p>2}(2/p)^{\st}=1. \tag{2}
+\]
+Existence and the numerical bounds are proved in Section 6. Put $a=\peak$, $F_k(t)=\PP(Z_k\le t)$.
+
+\textbf{Theorem 2.} The exponents with $\mk>1$ are countable, dense in $(0,\st)$ and confined to that interval. For any $\eta>0$ there are only finitely many $k>0$ with $\mk\ge1+\eta$. At each $k>0$ the punctured limit of $m$ is one. The function has infinite total variation on every nondegenerate interval in $(0,\st)$ and finite $r$-variation on $(0,\infty)$ for every $r>1$.
+
+\textbf{Theorem 3.} We use closed intervals throughout. Fix $k>0$. For every sufficiently small $\eps>0$ the following hold.
+\begin{itemize}
+\item If $k\ge\st$, the only closed intervals of length $\eps$ with probability $Q_k(\eps)$ are
+\[
+             [0,\eps]\quad\text{and}\quad[a,a+\eps].
+\]
+In particular $Q_k(\eps)=F_k(\eps)$ exactly.
+\item If $0<k<\st$, then $Q_k(\eps)>F_k(\eps)$ and every maximising interval has left endpoint in $(a-\eps,a]$. For $k=1$ the strict difference has upper bound $O(\sqrt{\eps})$, as shown in the accompanying divisor argument.
+\end{itemize}
+
+\subhead{The weights of coincident sums}
+For a finite prime set $E$ put $s(E)=\sum_{p\in E}p^{-k}$ and $w(E)=\prod_{p\in E}(p-1)^{-1}$. Define
+\[
+ A(t)=\sum_{s(E)=t}w(E),\qquad
+ A_y(t)=\sum_{\substack{s(E)=t\\p\le y\ (p\in E)}}w(E),\qquad
+ M_y=\prod_{p\le y}(1-1/p).
+\]
+Include the empty set. The sum truncated at $y$ has mass $M_y A_y(t)$ at $t$. We first show
+\[
+ A(0)=1,\qquad A(a)=\mk,\qquad
+ A(t)\le79/80\quad(t\ne0,a). \tag{3}
+\]
+The gap below one will be used to compare windows at different scales. We then show how the weights describe the limiting probabilities, including a uniform estimate for moving windows. The estimates that involve $\eps$ allow constants depending on the fixed $k$.
+
+\newpage
+\parthead{3. A uniform bound at all other levels}
+This step works with any strictly decreasing positive weights $a_p$ in place of $p^{-k}$. Write $w_q(t)$ for the sum of $w(E)$ over finite sets of primes $p\ge q$ with $\sum_{p\in E}a_p=t$. Thus $A=w_2$ in the original problem. Work first with an arbitrary finite upper cutoff on the primes. For odd $q\ge3$ let $U_j(q)$ be the largest such sum of weights at a single level restricted to sets with at least $j$ members.
+
+At most one singleton represents a level. For all larger sets remove their least member $p$. The remainder is nonempty, has prescribed sum and uses primes at least $p+2$. Backward induction from beyond the cutoff gives
+\[
+ U_1(q)\le\frac1{q-1}+\sum_{p\ge q}\frac{U_1(p+2)}{p-1}
+ \le\frac1{q-1}+\sum_{\substack{n\ge q\\ n\ \od}}\frac2{(n-1)(n+1)}
+ =\frac2{q-1}.
+\]
+The first sum over $p$ can be stopped at the cutoff. The last identity is telescoping. Omitting the singleton gives $U_2(q)\le1/(q-1)$, and a further removal gives $U_3(q)\le1/(2(q-1))$. At $q=3$ the term $n=9$ cannot occur, so
+\[
+ U_2(3)\le\frac12-\frac1{40}=\frac{19}{40},\qquad
+ U_3(3)\le\frac14-\frac1{80}=\frac{19}{80}.
+\]
+If a level has singleton $p$, every multiple representation uses primes strictly larger than $p$. The odd weight is at most $1/(p-1)+1/(p+1)$. Thus $w_3(t)\le3/4$ for $t>0$ and $w_3(t)\le19/40$ for $t>0$ other than $a_3$. Passage to unrestricted finite sets is by monotone limits.
+
+Splitting according to whether $2$ occurs gives $w_2(t)=w_3(t)+w_3(t-a_2)$. For $t>a_2$ the two terms are at most $19/40$ each unless $t=a_2+a_3$. At that level every odd representation of $t$ requires at least three primes. Hence the sum is at most $19/80+3/4=79/80$. The cases $t<a_2$ and $t=a_2$ are immediate, proving (3).
+
+For $y\ge2$ let $q$ be the least odd integer greater than $y$. Split a representation at $y$. For each prefix a nonempty remainder of given value has total weight at most $2/(q-1)$. Summing over prefixes, whose weights total $1/M_y$, gives
+\[
+ 0\le A(t)-A_y(t)\le\frac2{(q-1)M_y}\ll\frac{\log y}{y}. \tag{4}
+\]
+This estimate is uniform in $k$ and $t$. In the sum in (1) only odd prefixes occur, saving an additional factor of two.
+
+\newpage
+\parthead{4. A bound for intermediate primes}
+In Sections 4 and 5 let $\lambda=\eps^{-1/k}$, $L=\log\lambda$, $Q=Q_k(\eps)$, $Z=Z_k$. Set
+\[
+ R_y=\sum_{p>y}B_pp^{-k},\qquad q(y)=\sup_{|I|=\eps}\PP(R_y\in I).
+\]
+We use Mertens' product theorem $M_y\sim e^{-\gamma}/\log y$ and the elementary bound $\pi(y)\ll y/\log y$. In particular $\EE R_y\ll_k y^{-k}/\log y$ by dyadic summation. Requiring absence of all primes up to $y$ gives $M_y q(y)\le Q$.
+
+If $X$ is a sum of the terms $B_q q^{-k}$ over a deterministic set of primes containing $p$, then
+\[
+ \PP(B_p=1,X\in I)=\frac1{p-1}\PP(B_p=0,X+p^{-k}\in I).
+ \tag{5}
+\]
+This follows by holding all other coordinates fixed. Therefore
+\[
+ \PP(R_y\in I,\ R_y\ge h)
+ \le\frac{\EE[R_y{\bf1}_{R_y\in I}]}h
+ \le\frac{q(y)}h\sum_{p>y}\frac{p^{-k}}{p-1}
+ \ll_k\frac{y^{-k}q(y)}h.
+ \tag{6}
+\]
+Expand the expectation with nonnegative terms, apply (5) and drop the condition $B_p=0$.
+
+Choose a fixed $B>2$ with $Bk>2(k+1)+1$, and put $z=\lambda^{1/B}$. For $2\le b<z$ and all sufficiently large $\lambda$ we claim
+\[
+ \PP(Z\in I,\ B_p=1\text{ for some }b<p\le z)
+ \ll_k\frac{\log b}b Q\qquad(|I|=\eps).
+ \tag{7}
+\]
+Use blocks $(u,\min(u^2,z)]$ with $u=b^{2^j}<z$. For a block, (5) and a union bound give an upper bound $\sum_p(p-1)^{-1}\PP(Z\in I-p^{-k})$ summed over its primes. Condition on the same coordinates up to $v=u^B$ in each summand. The remaining variable $R_v$ is independent of their sum $T$. Its candidate intervals $I-T-p^{-k}$ have left endpoints separated by at least $\Delta=k u^{-2(k+1)}$ by the mean value theorem. We have $\eps<\Delta/3$ uniformly for large $\lambda$.
+
+At most one interval meets $[0,\Delta/3]$. Its contribution is at most $2q(v)/u$. For the others use (6) with $h=\Delta/3$. Their weights sum to $O(1)$ by partial summation on $(u,u^2]$, and $v^{-k}/\Delta\ll_k1/u$. The whole block costs $O_k(q(v)/u)=O_k(Q(\log u)/u)$. Summing over $j$ gives (7).
+
+\newpage
+\parthead{5. The limiting coefficient}
+For any interval $J$ of length $\eps$,
+\[
+ \PP(R_z\in J,\ B_p=1\text{ for some }z<p\le\lambda)\ll_k L^{-1}.
+ \tag{8}
+\]
+Indeed by (5) the left side is at most the expectation of the sum of $1/(p-1)$ over primes $z<p\le\lambda$ with $p^{-k}\in J-R_z$. For each realisation these candidate values are at least $\eps$ and span an interval of length $\eps$. Their ratio is at most two. All the primes thus lie in $[P,2^{1/k}P]$ for some $P\ge z$, if there are any. The prime counting bound gives $O_k(1/\log z)$.
+
+Fix $b$ and take $\lambda$ large in terms of $b,k$. When no prime in $(b,z]$ is selected, the prefix up to $b$ and the tail $R_z$ retain their independent laws. Let $\rho=z^{-k/2}$. By Markov's inequality $\PP(R_z>\rho)=o(M_\lambda)$. For $I=[x,x+\eps]$ at most one value $s$ of the finite prefix lies in $[x-\rho,x+\eps]$. This value, when present, is determined before sampling the tail.
+
+The contribution with this prefix and a selection in $(z,\lambda]$ is at most $M_b A_b(s)(M_z/M_b)O_k(1/L)=o_b(M_\lambda)$ by (8). In the absence of all primes between $b$ and $\lambda$ the remaining tail is $R_\lambda$. Thus (7) gives, uniformly in $I$,
+\[
+ \PP(Z\in I)\le c_b Q+M_\lambda A_b(s)\PP(R_\lambda\in I-s)+o_b(M_\lambda),
+ \quad c_b=C_k(\log b)/b. \tag{9}
+\]
+The middle term vanishes without a candidate. Conversely each fixed $s$ gives
+\[
+ \PP(Z\in[s,s+\eps])\ge M_\lambda A_b(s)(1-O_k(1/L))
+\]
+by imposing the prefix and absence conditions and using $\EE R_\lambda\ll_k\eps/L$. Taking the supremum in (9), then letting $b\to\infty$, proves $Q/M_\lambda\to \mk$ by (3)--(4) and the lower bound at $s=a$. This proves Theorem 1. In particular there are no atoms, since $Q_k(\eps)\to0$. The same argument gives $F_k(\eps)\sim M_\lambda$. At any fixed $s$, the right interval has mass $(A(s)+o(1))M_\lambda$ and the left interval has mass $o(M_\lambda)$. In the latter case the only possible fixed prefix value is $s$, requiring $R_\lambda=0$, an event of probability zero.
+
+\textbf{A uniform consequence.} For $x\ge\eps$ with either $x+\eps\le a$ or $x\ge a+\eps$,
+\[
+ \PP(Z\in[x,x+\eps])\le (79/80+o(1))M_\lambda. \tag{10}
+\]
+Indeed the candidate $0$ or $a$ would require $R_\lambda\ge\eps$ or $R_\lambda=0$. All other candidates satisfy (3). In (9) take the limit superior of the normalised supremum before letting $b$ tend to infinity.
+
+\newpage
+\parthead{6. The critical exponent}
+The sum $D(k)=\sum_{p>2}(2/p)^k$ is continuous and strictly decreasing for $k>1$ by locally uniform convergence. It tends to infinity as $k$ decreases to one by monotone convergence and divergence of the reciprocal prime sum. For $k=2$,
+\[
+ D(2)\le 4\sum_{j\ge1}\frac1{(2j+1)^2}
+ \le 4\left(\sum_{j\ge1}\frac1{4j(j+1)}-\frac1{72}\right)=\frac{17}{18}.
+\]
+The saving comes from $1/8-1/9$ at $j=1$. For a lower bound at $7/4$ the primes $3\le p\le97$ in order admit the following numerators $b_p$:
+\[
+\begin{array}{rrrrrrrr}
+49185&20118&11165&5062&3779&2363&1945&1392\\
+928&825&605&506&465&398&323&267\\
+252&214&193&184&160&147&130&112
+\end{array}
+\]
+The integer checks $b_p^4p^7\le 2^7\,10^{20}$ and $\sum b_p=100718$ imply $D(7/4)\ge1.00718$. They are included in the Lean certificate. This proves (2) and the asserted bounds.
+
+For $1<k\le\st$, every odd prime contributes strictly less than the sum of the later terms. For $3$ this follows first at $\st$, since $(2/3)^{\st}<(2/3)^{7/4}<1/2$, and then for smaller exponents by dividing by $3^{-k}$ and comparing ratios. For primes $q\ge5$ it suffices to check $\sum_{p>q}(q/p)^2>1$. For $5\le q\le23$ primes through $31$ suffice, by direct rational arithmetic. For $q\ge25$ apply Nagura's theorem \cite{N} twice. There are primes $q<p_1<p_2$ with $p_1\le6q/5$ and $p_2\le6p_1/5$. Their terms sum to at least $(5/6)^2+(5/6)^4>1$.
+
+Consequently every target $0<x\le D(k)$ can be approximated strictly from below by finite sums of the $(2/p)^k$ for odd $p$. Inspect the terms in order and accept a term precisely when it is strictly smaller than the residual. The residual stays positive and never exceeds the sum of all remaining terms. If a term is skipped this uses the strict tail inequality just proved. The residual thus tends to zero.
+
+In particular apply this to $x=1$. For any $0<u<k$ each summand increases by a factor at least $(3/2)^{k-u}$ at exponent $u$. A finite sum sufficiently close to one from below at $k$ therefore exceeds one at $u$. Its crossing lies strictly between $u$ and $k$.
+
+\newpage
+\parthead{7. Dense exceptions and variation}
+Every finite set $E$ of at least two odd primes contributes its weight to $\mk-1$ at exactly one exponent $k_E>0$. This follows from strict monotonicity, the limit $|E|$ at zero and the limit zero at infinity. There is no such equality at or above $\st$ since even at $\st$ every finite sum is strictly below the full sum. Section 6 proves density from one up to $\st$.
+
+For $0<r\le1$ choose primes above $P>2$ in order until
+\[
+ 1< g(r)=\sum_{p\in E}(2/p)^r\le 1+(2/P)^r .
+\]
+This is possible by divergence of the sum of reciprocal primes. Since $g(r+d)\le(2/P)^d g(r)$ for $d>0$, the crossing satisfies
+\[
+ 0<k_E-r\le\frac{\log(1+(2/P)^r)}{\log(P/2)}\longrightarrow0 .
+\]
+Together these arguments prove the claimed density. The exceptional set is countable. By (4) any excess at least $\eta$ requires a representation using primes up to a bound depending only on $\eta$. There are only finitely many such sets, each yielding at most one exponent. Thus the punctured limit is one everywhere.
+
+\subhead{The size of the oscillations}
+Write $J(k)=\mk-1\ge0$. In any open subinterval of $(0,\st)$ choose one crossing $k_E$ in its interior. Adjoining one sufficiently large prime $p$ to $E$ gives distinct crossings tending to $k_E$ from above, by continuity and strict monotonicity of the original finite sum. Their excesses are at least $w(E)/(p-1)$, whose sum diverges. Between any two one can insert a point with zero excess. Finite partitions therefore give unbounded total variation.
+
+For the other direction group representations by their largest prime in $(2^j,2^{j+1}]$, $j\ge1$, and let $J_j(k)$ be the contribution of this group. Equation (4) and Mertens' theorem give
+\[
+ \sup_k J_j(k)\ll j2^{-j},\qquad
+ \sum_{k>0} J_j(k)\le\prod_{p\le 2^{j+1}}(1-1/p)^{-1}\ll j+1.
+\]
+The second bound counts each finite set just once, even in the presence of coincident crossings. For $r>1$ it follows that $\sum_j\|J_j\|_{\ell^r}<\infty$, since each norm is $O_r((j+1)2^{-j(1-1/r)})$. Thus $\sum_k J(k)^r<\infty$. Along any finite increasing partition the sum of the $r$th powers of the absolute increments of $m$ is at most twice this last series by nonnegativity of $J$. This proves Theorem 2.
+
+\newpage
+\parthead{8. Exact location of the windows}
+Let $T=Z_k-aB_2$ and write $W(x,h)=F_k(x+h)-F_k(x)$. The law has no atoms, so this is the mass of the closed interval. Its maximum over $x$ exists by continuity and decay at both ends. For $0<h<a$, independence and the fair choice at $2$ give
+\[
+ W(0,h)=\tfrac12\PP(T\le h),\qquad
+ W(a,h)=W(0,h)+\tfrac12\PP(a<T\le a+h).
+ \tag{11}
+\]
+For $1<k\le\st$ the odd sum has support $[0,aD(k)]$ by the approximation in Section 6. Every finite choice of a prefix has positive probability and the sum of the available later terms tends to zero. For $0<k\le1$ the support is $[0,\infty)$: use a block of sufficiently small terms to approximate any interior target from below, impose the finite prefix, and control the independent remainder by its expectation. Thus for $k<\st$ the last term in (11) is positive. At $k\ge\st$ it vanishes.
+
+For later use the law of $T$ charges every open subinterval sufficiently close to zero, also for $k>\st$. Indeed for every fixed $k>1$ the prime number theorem gives $\sum_{p>q}p^{-k}>q^{-k}$ for all sufficiently large $q$, by counting primes up to $2q$. Apply Section 6 to that tail with the earlier coordinates absent. Hence $F_k$ is strictly increasing near zero on the right.
+
+By (10) and $F_k(h)\sim M_{h^{-1/k}}$, there is $\delta>0$ with $3\delta<a$ such that
+\[
+ W(x,h)<W(0,h)\quad\text{if }0<h\le\delta,\quad
+ x\ge h,\quad (x+h\le a\text{ or }x\ge a+h).
+ \tag{12}
+\]
+Shrink $\delta$ so that the strict increase holds up to $\delta$. For $c=0$ or $a$, $0<t\le\eps\le\delta$, the increment from moving to the right is
+\[
+ W(c+t,\eps)-W(c,\eps)=W(c+\eps,t)-W(c,t)<0,
+\]
+by (12) and (11). Negative starting points lose by strict increase at zero and nonnegativity of the series. Applying (12) to the remaining intervals leaves only $0$ and $a-\eps<x\le a$ as possible starting points. For $k<\st$ equation (11) now proves Theorem 3 in this range.
+
+For $k>\st$ the gap $(aD(k),a)$ has positive length. Take $\eps$ smaller than that length. Shifting $[a,a+\eps]$ left by any $0<t<\eps$ gains no mass and loses positive mass by strict increase. This proves the assertion for $k>\st$.
+
+\newpage
+\parthead{9. When the two supports touch}
+Let $k=\st$. The maximum possible odd sum is now $a$. A left shift by $0<t<\eps$ gains mass $\tfrac12\PP(T\ge a-t)$ and loses $\tfrac12\PP(\eps-t<T\le\eps)$. We compare them uniformly in $t$.
+
+The gain requires every odd prime $p<t^{-1/k}$ to be selected. By the prime number theorem the probability is at most $\exp(-c t^{-1/k})$ for some $c>0$, by multiplying $1/p$ over the upper half of that range. For the loss we claim
+\[
+ \PP(\eps-t<T\le\eps)\ge
+ \exp\big(-C\log^2(1/t)\big)
+ \tag{13}
+\]
+for small enough $\eps$, with $C$ independent of $t$.
+
+Begin with residual $r=\eps-t/2$. While $r>t/4$ choose the least prime $p>r^{-1/k}$ and subtract $p^{-k}$. As $k<2$, Nagura's theorem yields $25r/36\le p^{-k}<r$ when $\eps$ is sufficiently small. Each new residual is positive and at most $11r/36$, smaller than the term just chosen. Thus all chosen primes are distinct and increasing. We stop after $O(\log(1/t))$ steps. Each chosen prime is below $y=(8/t)^{1/k}$, since $(6/5)^k<2$.
+
+Impose these selections and omit all other odd primes up to $y$. This costs a probability at least $M_y y^{-O(\log(1/t))}$. Independently the remaining sum is at most $t/4$ with probability at least $1/2$ by the expectation estimate. The combined sum lies in $(\eps-t,\eps]$, proving (13). The gain is strictly smaller than the loss, uniformly for $0<t<\eps$ as $\eps\downarrow0$. This completes Theorem 3.
+
+\subhead{The ordinary reciprocal case}
+For $k=1$, any maximising interval starts in $(1/2-\eps,1/2]$. Its part with $B_2=1$ is at most $F_1(\eps)$. The companion note on weighted divisor exchange bounds the other part by
+$\PP(|Z_1-1/2|\le\eps,B_2=0)\ll\sqrt\eps$. In particular
+\[
+ 0<Q_1(\eps)-F_1(\eps)\ll\sqrt\eps.
+\]
+For every positive integer $k$, combining the preceding estimate and Theorem 3 with the companion expansion at zero gives, with $A=\log(1/\eps)$,
+\[
+ Q_k(\eps)=\frac{k e^{-\gamma}}{A}
+ \left(1-\frac{\pi^2}{12A^2}+\frac{4\zeta(3)}{3A^3}+O_k(A^{-4})\right).
+\]
+The two companion notes are needed only for these quantitative refinements.
+
+\newpage
+\parthead{10. Scope and reproducibility}
+The results are presented for independent review. The variable $k$ is fixed before $\eps$ tends to zero. The asymptotic concentration estimate is not asserted uniformly in a varying exponent. The change of the leading coefficient at the exceptional exponents is one reason to distinguish these limits.
+
+\textbf{Formal results.} The accompanying Lean 4.36.0 archive verifies the finite equal-sum bound $79/80$ for arbitrary strictly decreasing positive prime weights, the comparison of windows under explicit local hypotheses, and the selection gap for integer $k\ge2$ even for infinite sums. It verifies the rational lower certificate in Section 6, reductions of tail coverage to an explicit prime-interval hypothesis, the strictly one-sided approximation lemma and its real-exponent crossing argument. It also proves finite weighted deletion and exchange identities for the companion estimate. The arithmetic checks use kernel reduction.
+
+\textbf{Paper results.} The passage to an infinite probability law, the uniform estimates of Sections 4--5, the analytic input from prime distribution, the dependence on $k$, and the complete proofs of the three theorems have not been formalised in full. The record of the Lean checks lists the precise declarations and their dependencies. No priority claim is made.
+
+\textbf{Supplement.} The proof of the rational-centre estimate is in the note \emph{A weighted divisor exchange near a rational centre}. The lower endpoint expansion and coefficient recursion are in \emph{A prime tail and its expansion at the lower endpoint}. For $k=1$ the expansion at zero can also be transferred from the Euler totient law using $1-e^{-Z_1}\le1-\prod_p(1-B_p/p)\le Z_1$ and the endpoint expansion in \cite{T,T2}.
+
+OpenAI Codex assisted with mathematical exploration, drafting, formalisation and verification.
+
+\begingroup\small
+\begin{thebibliography}{9}
+\bibitem{EK} P. Erd\H{o}s and I. K\'atai. \href{https://acta.bibl.u-szeged.hu/14725/1/math_041_fasc_003_004_295-305.pdf}{On the concentration of distribution of additive functions}. Acta Sci. Math. (Szeged) \textbf{41} (1979), 295--305.
+\bibitem{K} D. Koukoulopoulos. \href{https://arxiv.org/abs/1111.1040}{On the concentration of certain additive functions}. Theorem 1.1.
+\bibitem{N} J. Nagura. \href{https://doi.org/10.3792/pja/1195570997}{On the interval containing at least one prime number}. Proc. Japan Acad. \textbf{28} (1952), 177--181.
+\bibitem{T} V. Toulmonde. \href{https://www.impan.pl/shop/en/publication/transaction/download/product/83896}{Module de continuit\'e de la fonction de r\'epartition de $\varphi(n)/n$}. Acta Arith. \textbf{121} (2006), 367--402.
+\bibitem{T2} V. Toulmonde. \href{https://doi.org/10.1142/S1793042109001414}{Comportement au voisinage de 1 de la fonction de r\'epartition de $\varphi(n)/n$}. Int. J. Number Theory \textbf{5} (2009), 1347--1384.
+\end{thebibliography}
+\endgroup
+{\small\sffamily\href{https://github.com/CherryRum/math-results/tree/studies-v1.4.0/results/concentration}{Proof archive, companion notes and verification log on GitHub}}
+\end{document}

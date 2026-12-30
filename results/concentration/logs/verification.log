@@ -1,0 +1,131 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Compiling Separation
+Compiling Mass
+'ReciprocalLaw.totient_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Recovery
+'ReciprocalLaw.weighted_recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReciprocalLaw.large_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReciprocalLaw.half_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling AllDivisors
+'ReciprocalLaw.all_divisors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReciprocalLaw.score_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Exchange
+Compiling Gap
+Compiling Location
+'Peak.alternatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Peak.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Peak.two_maxima' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Classification
+'Peak.touching' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Peak.fibre_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Greedy
+'Peak.strict_approx' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Roots
+'Peak.roots_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Peak.collision_35' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling Critical
+Compiling OddWeights
+'Peak.OddWeights.odd_weight_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Peak.OddWeights.multiple_weight_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Peak.OddWeights.fibre_estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling FullWeights
+'Peak.OddWeights.full_weight_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+ReciprocalLaw.S_mul true
+ReciprocalLaw.numerator_ratio true
+ReciprocalLaw.numerator_coprime true
+ReciprocalLaw.S_den true
+ReciprocalLaw.S_num true
+ReciprocalLaw.S_injective true
+ReciprocalLaw.separation true
+ReciprocalLaw.S_sub_mul true
+ReciprocalLaw.separation_mul true
+ReciprocalLaw.unique_factor true
+ReciprocalLaw.unique_in_interval true
+ReciprocalLaw.total true
+ReciprocalLaw.mass_formula true
+ReciprocalLaw.erase_weight true
+ReciprocalLaw.weight_gap true
+ReciprocalLaw.totient_lower true
+ReciprocalLaw.middle_factor true
+ReciprocalLaw.weighted_recovery true
+ReciprocalLaw.large_mass true
+ReciprocalLaw.half_peak true
+ReciprocalLaw.all_divisors true
+ReciprocalLaw.score_bound true
+ReciprocalLaw.image_totient true
+ReciprocalLaw.multiples_totient true
+ReciprocalLaw.missing_totient true
+ReciprocalLaw.exchange_lt true
+ReciprocalLaw.exchange_bound true
+ReciprocalLaw.exchange true
+ReciprocalLaw.exchange_all true
+ReciprocalLaw.exchange_exact true
+ReciprocalLaw.complement_split true
+ReciprocalLaw.small_mass true
+ReciprocalLaw.exchange_surplus true
+ReciprocalLaw.exchange_sharp true
+ReciprocalLaw.odd_squares true
+ReciprocalLaw.finite_odd_squares true
+ReciprocalLaw.finite_odd_gap true
+ReciprocalLaw.finite_even_gap true
+ReciprocalLaw.scaled_S true
+ReciprocalLaw.odd_gap_strong true
+ReciprocalLaw.odd_gap true
+ReciprocalLaw.even_gap true
+ReciprocalLaw.selection_bounds true
+ReciprocalLaw.selection_gap true
+Peak.right_loss true
+Peak.zero_left true
+Peak.alternatives true
+Peak.overlap true
+Peak.two_maxima true
+Peak.touching true
+Peak.fibre_bound true
+Peak.collision_gain true
+Peak.strict_prefix true
+Peak.strict_approx true
+Peak.power_continuous true
+Peak.roots_below true
+Peak.collision_35 true
+Peak.mem_primesBetween true
+Peak.root_certificate true
+Peak.root_sum true
+Peak.squares_certificate true
+Peak.fourth_pow true
+Peak.third_lt_half true
+Peak.root_lower true
+Peak.root_margin true
+Peak.critical_lower true
+Peak.small_tail true
+Peak.small_tail_primes true
+Peak.pair_tail true
+Peak.large_tail true
+Peak.prime_tail_square true
+Peak.prime_tail_real true
+Peak.third_bound true
+Peak.third_tail true
+Peak.third_tail_exists true
+Peak.tail_antitone true
+Peak.threshold_lower true
+Peak.prime_tail_exists true
+Peak.OddWeights.telescope true
+Peak.OddWeights.odd_weight_bound true
+Peak.OddWeights.multiple_weight_bound true
+Peak.OddWeights.fibre_estimates true
+Peak.OddWeights.full_weight_bound true
+ReciprocalLaw.S true
+ReciprocalLaw.mass true
+ReciprocalLaw.score true
+Peak.OddWeights.weight true
+Peak.window true
+Peak.scaledRoot true
+Peak.primesBetween true
+Lean.ofReduceBool false
+Lean.ofReduceNat false
+RiemannHypothesis false
+riemannHypothesis false
+sorryAx false
+Dependency closure of 83 targets, 20520 declarations
+Axioms [Quot.sound, Classical.choice, propext]
+Empty kernel replay and declaration comparison passed for 20520 entries

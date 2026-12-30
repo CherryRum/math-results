@@ -2,6 +2,12 @@
 
 **Yulin Liu** · Independent researcher · [中文](README.zh-CN.md) · [Releases](https://github.com/CherryRum/math-results/releases)
 
+## Concentration of sums of reciprocal prime powers
+
+[Research note](results/concentration) · [Paper](results/concentration/paper/Concentration.pdf) · [Download the Lean archive](https://github.com/CherryRum/math-results/releases/tag/studies-v1.4.0)
+
+Given strictly decreasing positive weights $a_p$ on the primes, how many ways can a single sum occur? Score each finite prime set $E$ by $\prod_{p\in E}1/(p-1)$. Outside $0$ and $a_2$ the combined score is at most $79/80$. [Lean verifies this bound](results/concentration/proofs/FullWeights.lean) for every finite family. The draft studies the resulting concentration constant as a function of the real exponent in $a_p=p^{-k}$. The limiting probability statements await independent review.
+
 ## Local counts, extremal sets and absolute differences
 
 [Research drafts and Lean archives](https://github.com/CherryRum/math-results/releases/tag/studies-v1.3.0) · [Publication order](PUBLISHING.md)

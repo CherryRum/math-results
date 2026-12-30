@@ -2,6 +2,12 @@
 
 **Yulin Liu**　独立研究者　[English](README.md)　[全部版本](https://github.com/CherryRum/math-results/releases)
 
+## 素因子倒数幂和最常落在哪个区间？
+
+[中文说明](results/concentration/README.zh-CN.md)　｜　[英文研究稿](results/concentration/paper/Concentration.pdf)　｜　[下载 Lean 复验包](https://github.com/CherryRum/math-results/releases/tag/studies-v1.4.0)
+
+给素数分配严格递减的正权重，把凑出同一个数的每种素数集合 $E$ 按 $\prod_{p\in E}1/(p-1)$ 计分。除零和素数 $2$ 的权重外，其他目标的总分不超过 $79/80$。[这个有限定理](results/concentration/proofs/FullWeights.lean)已经通过 Lean。英文稿进一步研究实数指数的变化、临界点以及最优区间的位置。涉及极限概率的结论仍待独立审阅。
+
 ## 素因子倒数和、两平方之间的极值与绝对差分
 
 [下载研究稿和 Lean 复验包](https://github.com/CherryRum/math-results/releases/tag/studies-v1.3.0)　｜　[成果发布顺序](PUBLISHING.md)
