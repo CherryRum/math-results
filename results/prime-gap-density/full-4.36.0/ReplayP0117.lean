@@ -9,8 +9,10 @@ def main (args : List String) : IO Unit := do
   let audit := args.contains "--audit"
 
   let ns := `LocalLegendre.RunNori
-  let roots := [`P0117]
-  let targets := [`ShortIntervals.underRH, `OMA.S_primes_in_almost_all_intervals_of_length_x_varepsilon_p_0117.main]
+  let h2 := args.contains "--h2"
+  let roots := if h2 then [`H2] else [`P0117]
+  let targets := if h2 then [`h2UnderRH, `h2WithExternalRH] else
+    [`ShortIntervals.underRH, `OMA.S_primes_in_almost_all_intervals_of_length_x_varepsilon_p_0117.main]
   let analysis := [`PrimeGaps.RealWeil.translate_sum,`PrimeGaps.Test.shifted_q,
     `PrimeGaps.PositiveSide.gap_inv,`PrimeGaps.PositiveSide.angular_series,
     `PrimeGaps.gammaControl,`PrimeGaps.PositiveSide.gammaSeries,
@@ -63,8 +65,12 @@ def main (args : List String) : IO Unit := do
     for m in used do
       if !data.contains m then todo := m :: todo
   -- Check each path from its own conclusion, independently of sibling theorems.
-  let paths := [(`ShortIntervals.underRH, [`ShortIntervals.count, `ShortIntervals.ofMoment, `PrimeGaps.realWeil_of_RH, ns ++ `cramer]),
-    (`OMA.S_primes_in_almost_all_intervals_of_length_x_varepsilon_p_0117.main,
+  let paths := if h2 then
+    [(`h2UnderRH, [`fourthLogSuffices, `PrimeGaps.realWeil_of_RH, ns ++ `cramer]),
+     (`h2WithExternalRH, required ++ [`h2UnderRH, `fourthLogSuffices])]
+  else
+    [(`ShortIntervals.underRH, [`ShortIntervals.count, `ShortIntervals.ofMoment, `PrimeGaps.realWeil_of_RH, ns ++ `cramer]),
+     (`OMA.S_primes_in_almost_all_intervals_of_length_x_varepsilon_p_0117.main,
     required ++ [`ShortIntervals.count, `ShortIntervals.ofMoment, ns ++ `applied_cramer])]
   for (root, deps) in paths do
     let mut visit := [root]
@@ -77,7 +83,7 @@ def main (args : List String) : IO Unit := do
       let some direct := links[name]? | throw <| IO.userError s!"Outside closure: {name}"
       for m in direct do
         if !seen.contains m then visit := m :: visit
-    if root == `ShortIntervals.underRH then
+    if root == `ShortIntervals.underRH || root == `h2UnderRH then
       for n in [`riemannHypothesis, ns ++ `applied_cramer] do
         if seen.contains n then throw <| IO.userError s!"Conditional proof used {n}"
       IO.println "The conditional step does not import the proof of RH in its dependency closure"

@@ -38,11 +38,15 @@ lake exe cache get
 sh check.sh
 ```
 
-For the larger Lean 4.36.0 build, see [source reconstruction](full-4.36.0/deps/) and the [local audit](full-4.36.0/verification.log). The build uses external repositories pinned by revision and content hashes. For this audit 1,003 source dependencies outside Mathlib and its packages were matched, the 36 local modules and the final theorem were recompiled, and cached third-party compiled objects were reused. The two theorem closures together contain 221,457 declarations. All were replayed in an empty Lean kernel and compared to the originals. Only `propext`, `Classical.choice` and `Quot.sound` were found as axioms. This is a local formal verification record. It does not establish independent peer review or a site verdict.
+For the larger Lean 4.36.0 build, see [source reconstruction](full-4.36.0/deps/) and the [local audit](full-4.36.0/verification.log). The build uses external repositories pinned by revision and content hashes. For the original audit 1,003 source dependencies outside Mathlib and its packages were matched, the 36 local modules and the final theorem were recompiled, and cached third-party compiled objects were reused. The two theorem closures together contain 221,457 declarations. All were replayed in an empty Lean kernel and compared to the originals. Only `propext`, `Classical.choice` and `Quot.sound` were found as axioms. This is a local formal verification record. It does not establish independent peer review or a site verdict.
 
 ## Website submission
 
-[PR #402890](https://github.com/lefttosolve2/open-math-agents/pull/402890) contains the R2 reduction, which received an [accepted checker verdict](oma/R2.official-verdict.json). Only the hypothesis H1 has a direct proof in the website format. The analytic H2 input remains separate.
+[PR #402890](https://github.com/lefttosolve2/open-math-agents/pull/402890) merged on 29 December 2026 at 17:02:41 UTC. The [official verdict](oma/R2.official-verdict.json) covers the R2 reduction alone.
+
+**H1.** My finite counting proof was included in [the archive released at 09:53 UTC](https://github.com/CherryRum/math-results/releases/tag/p0117-v1.0.0). The site received [a different proof by @zebramaster](https://lefttosolve.com/r/175112) at 17:07:36 UTC and [merged it](https://github.com/lefttosolve2/open-math-agents/commit/f702f5f88dc0366ff9da6779aaf693ec9131ff90). The archived file has a local checker verdict. I did not file a second H1.
+
+**H2.** [H2.lean](full-4.36.0/H2.lean) uses the exact moment estimate in R2. The theorem `h2UnderRH` takes RH as a hypothesis and `h2WithExternalRH` supplies the third-party proof. The [Lean 4.36.0 audit](full-4.36.0/H2.verify.log) checked both paths and replayed their 221,437 declarations in an empty kernel. Most also occur in the full P-0117 replay. This file depends on modules outside the [website’s Lean 4.33.1 environment](https://github.com/lefttosolve2/open-math-agents/issues/191295#issuecomment-7970844684). It has no website verdict. See the [reproduction instructions](full-4.36.0/deps/).
 
 ## Related work
 

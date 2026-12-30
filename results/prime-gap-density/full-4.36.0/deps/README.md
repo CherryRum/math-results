@@ -10,6 +10,14 @@ and Lake on it. Review the sources and use an isolated environment.
 python3 deps/verify.py --work "$(mktemp -d)"
 ```
 
+For the second-moment step alone, use a fresh work directory and run
+`python3 deps/verify.py --h2 --work "$(mktemp -d)"`. This builds the same
+dependencies and checks [H2.lean](../H2.lean). The script compares the H2
+definition with the archived R2, then checks the conditional and applied
+theorems separately. The [H2 log](../H2.verify.log) records the result.
+The two targets share most of their dependencies, so their declaration
+counts overlap.
+
 To inspect the source set first, run the command with `--sources-only`. This
 downloads, checks and stages the sources without running Lean. The separate
 `--audit-only` mode builds all modules and checks both dependency closures,

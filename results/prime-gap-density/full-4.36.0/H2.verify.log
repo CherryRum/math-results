@@ -1,0 +1,97 @@
+a1efe3d236b719ab8e1ceec22bc354672c0a8ca93d05cd0c988fa7b5db9c0c76  H2.lean
+a1d53bb652895d28d6a0178a5ce96bcde7e75fafc5e7ad04b3054943375ae3f2  ReplayP0117.lean
+803 GRH source files match. Tree SHA-256 1f197f6826d1d9a1362f88d4c6d3887fdc5f125e692ae253f855c33123472c8f
+200 analytic dependency sources match the pinned manifest including local adaptations.
+Mathlib commit fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Matched P-0117 and the R1.H2 conditional target.
+Matched the R2.H2 definition to the website and the merged R2.
+Used existing dependency objects and recompiled the target files.
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+'fourthLogSuffices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'h2UnderRH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'h2WithExternalRH' depends on axioms: [propext, Classical.choice, Quot.sound]
+The conditional step does not import the proof of RH in its dependency closure
+Verified dependency chain of h2UnderRH
+Verified dependency chain of h2WithExternalRH
+h2UnderRH true
+h2WithExternalRH true
+PrimeGaps.RealWeil.translate_sum true
+PrimeGaps.Test.shifted_q true
+PrimeGaps.PositiveSide.gap_inv true
+PrimeGaps.PositiveSide.angular_series true
+PrimeGaps.gammaControl true
+PrimeGaps.PositiveSide.gammaSeries true
+PrimeGaps.PositiveSide.formula true
+PrimeGaps.Fourier.smooth_ft true
+PrimeGaps.Fourier.conj_ft_even true
+LocalLegendre.RunClove.poles_only true
+LocalLegendre.RunClove.diagonal true
+LocalLegendre.RunTulsi.gram true
+LocalLegendre.RunTulsi.bessel true
+LocalLegendre.RunTulsi.uniform_diag true
+LocalLegendre.RunTulsi.permute true
+Chebyshev.psi_sub_theta_le_mul_sqrt true
+Chebyshev.psi_sub_theta_eq_sum_not_prime true
+LocalLegendre.RunNori.total_width true
+LocalLegendre.RunNori.volume_bound true
+LocalLegendre.RunNori.pair_estimate true
+LocalLegendre.RunNori.frame true
+LocalLegendre.RunNori.detect true
+LocalLegendre.RunNori.signal true
+LocalLegendre.RunNori.budget true
+LocalLegendre.RunNori.chosen true
+LocalLegendre.RunNori.summed true
+LocalLegendre.RunNori.triangle_scaled true
+LocalLegendre.RunNori.recover true
+LocalLegendre.RunNori.step true
+LocalLegendre.RunNori.telescope true
+LocalLegendre.RunNori.integrated true
+LocalLegendre.RunNori.total_atoms true
+LocalLegendre.RunNori.net true
+LocalLegendre.RunNori.bill_limit true
+LocalLegendre.RunNori.stage true
+PrimeGaps.realWeil_of_RH true
+Zeta23.WeilEF.EF_lit_zeta true
+riemannHypothesis true
+LocalLegendre.RunNori.coarse true
+LocalLegendre.RunNori.scales true
+LocalLegendre.RunNori.affordable true
+LocalLegendre.RunNori.normalized true
+Nat.exists_prime_lt_and_le_two_mul true
+LocalLegendre.RunNori.relative true
+LocalLegendre.RunNori.length_bound true
+LocalLegendre.RunNori.shell_bound true
+LocalLegendre.RunNori.double true
+LocalLegendre.RunNori.high true
+LocalLegendre.RunNori.low true
+LocalLegendre.RunNori.all_x true
+LocalLegendre.RunNori.global_bound true
+LocalLegendre.RunNori.packed true
+LocalLegendre.RunNori.prime_sum true
+LocalLegendre.RunNori.prime_bound true
+Nat.isEquivalent_primeCounting true
+LocalLegendre.RunNori.count_limit true
+LocalLegendre.RunNori.nth_limit true
+LocalLegendre.RunNori.indexed true
+LocalLegendre.RunNori.cramer true
+Lean.ofReduceBool false
+PrimeGaps.arithmetic_cost false
+PrimeGaps.gapProved false
+PrimeGaps.Fourier.certified_witness false
+PrimeGaps.Rosser.short false
+PrimeGaps.Fourier.round_witness false
+LocalLegendre.RunTong.gap_limit false
+LocalLegendre.RunTong.majorize false
+LocalLegendre.RunThyme.packing false
+LocalLegendre.RunThyme.joint false
+LocalLegendre.RunClove.uniform false
+LocalLegendre.RunClove.sharp false
+LocalLegendre.RunClove.few false
+LocalLegendre.RunTulsi.budget false
+LocalLegendre.RunTulsi.sharp false
+LocalLegendre.RunKombu.moment false
+PrimeGaps.Wings.high_small false
+sorryAx false
+Dependency closure of 2 targets, 221437 declarations
+Axioms [Quot.sound, Classical.choice, propext]
+Empty kernel replay and declaration comparison passed for 221437 entries

@@ -27,5 +27,12 @@ $$
 ## 复验范围
 
 - 在 `lean-4.33.1` 或 `lean-4.36.0` 内运行 `lake exe cache get`，再运行 `sh check.sh`。两个版本的数学源码相同。独立版分别在空内核中重放并核对了 [18,766](lean-4.33.1/replay.log) 和 [19,119](lean-4.36.0/replay.log) 个声明。
-- 完整版中的 `ShortIntervals.underRH` 明示假设 RH。最终 `main` 通过 [applied_cramer](full-4.36.0/deps/src/RunNoriApplied.lean) 调用上游的 `riemannHypothesis`。两条定理合计涉及的 221,457 个声明已全部通过空内核重放和比对，[公理审计](full-4.36.0/verification.log)只发现三项标准公理。本次核对了 Mathlib 及其依赖之外的 1,003 个源文件，重新编译了 36 个本地模块和终点定理，部分第三方编译产物沿用缓存。
-- 网站已有[从 RH 推出原题的证明](https://lefttosolve.com/r/156598)。本项目保留了素数间隔计数路线及其依赖，[PR #402890](https://github.com/lefttosolve2/open-math-agents/pull/402890) 提交的 R2 归约已通过[官方检查](oma/R2.official-verdict.json)，合并状态请看 PR。该检查只针对归约。[来源与 AI 辅助说明](NOTICE.md)
+- 完整版中的 `ShortIntervals.underRH` 明示假设 RH。最终 `main` 通过 [applied_cramer](full-4.36.0/deps/src/RunNoriApplied.lean) 调用上游的 `riemannHypothesis`。两条定理合计涉及的 221,457 个声明已全部通过空内核重放和比对，[公理审计](full-4.36.0/verification.log)只发现三项标准公理。初次复验时核对了 Mathlib 及其依赖之外的 1,003 个源文件，重新编译了 36 个本地模块和终点定理，部分第三方编译产物沿用缓存。
+
+## 网站收录记录
+
+[第 402890 号 PR](https://github.com/lefttosolve2/open-math-agents/pull/402890) 于北京时间 2026 年 12 月 30 日 01:02:41 合并。[官方检查](oma/R2.official-verdict.json)只覆盖 R2 归约。网站另有[在 RH 假设下推出原题的证明](https://lefttosolve.com/r/156598)。
+
+**H1　有限计数。** 我的证明已收进 [12 月 29 日 17:53 发布的压缩包](https://github.com/CherryRum/math-results/releases/tag/p0117-v1.0.0)。网站于次日 01:07:36 收到 [@zebramaster 的另一份证明](https://lefttosolve.com/r/175112)，并已[合入主分支](https://github.com/lefttosolve2/open-math-agents/commit/f702f5f88dc0366ff9da6779aaf693ec9131ff90)。仓库保留我的源码和本地检查记录，未向网站重复提交。
+
+**H2　二阶矩估计。** [H2.lean](full-4.36.0/H2.lean) 按照 R2 的原命题写了两条定理。`h2UnderRH` 以 RH 为假设，`h2WithExternalRH` 调用第三方 RH 证明。[本地核验记录](full-4.36.0/H2.verify.log)分别检查了两条依赖链，空内核重放的 221,437 个声明逐项比对一致。它们与原题复验的声明大多重合。这个文件依赖[网站 Lean 4.33.1 环境以外的模块](https://github.com/lefttosolve2/open-math-agents/issues/191295#issuecomment-7970844684)，目前仅供本地复验。[复验说明](full-4.36.0/deps/) · [来源与 AI 辅助说明](NOTICE.md)

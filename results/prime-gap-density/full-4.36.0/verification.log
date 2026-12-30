@@ -1,7 +1,11 @@
 283617183432f549417795ea050a6392e39d4fb54d7b682815aa807488695636  P0117.lean
-df61b2539c3092e39f0fa757159e250d17b7c484e118cc9f92082dd02197bf91  ReplayP0117.lean
-Matched official conditional step R1.H2 verbatim
-Matched official theorem statement verbatim: OMA.S_primes_in_almost_all_intervals_of_length_x_varepsilon_p_0117.main
+a1d53bb652895d28d6a0178a5ce96bcde7e75fafc5e7ad04b3054943375ae3f2  ReplayP0117.lean
+803 GRH source files match. Tree SHA-256 1f197f6826d1d9a1362f88d4c6d3887fdc5f125e692ae253f855c33123472c8f
+200 analytic dependency sources match the pinned manifest including local adaptations.
+Mathlib commit fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Matched P-0117 and the R1.H2 conditional target.
+Matched the R2.H2 definition to the website and the merged R2.
+Used existing dependency objects and recompiled the target files.
 Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
 'ShortIntervals.underRH' depends on axioms: [propext, Classical.choice, Quot.sound]
 'OMA.S_primes_in_almost_all_intervals_of_length_x_varepsilon_p_0117.main' depends on axioms: [propext,

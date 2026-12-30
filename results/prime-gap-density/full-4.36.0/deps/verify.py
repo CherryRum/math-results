@@ -105,7 +105,11 @@ def prepare(work):
     for config in (HERE / "project").iterdir():
         if config.is_file():
             shutil.copyfile(config, work / config.name)
-    for source in ["P0117.lean", "ReplayP0117.lean"]:
+    reduction = HERE.parent.parent / "oma" / "reductions" / (
+        "primes-in-almost-all-intervals-of-length-x-varepsilon-p-0117.R2.lean")
+    expected = "def H2 : Prop :=" + reduction.read_text().split("def H2 : Prop :=")[1].split("\n\n")[0]
+    check(expected in (HERE.parent / "H2.lean").read_text(), "H2 disagrees with R2")
+    for source in ["P0117.lean", "H2.lean", "ReplayP0117.lean"]:
         shutil.copyfile(HERE.parent / source, stage / source)
     return list(modules)
 
@@ -138,11 +142,13 @@ def compile_modules(stage, modules, env):
                         "-o", name + ".olean", name + ".lean"], cwd=directory, env=env, check=True)
 
 
-def verify(stage, env, audit_only):
+def verify(stage, env, audit_only, h2=False):
     lean = ["lean", "-s131072", "-j1"]
-    subprocess.run(lean + ["-DwarningAsError=true", "-o", "P0117.olean", "P0117.lean"],
+    target = "H2" if h2 else "P0117"
+    subprocess.run(lean + ["-DwarningAsError=true", "-o", target + ".olean", target + ".lean"],
                    cwd=stage, env=env, check=True)
-    subprocess.run(lean + ["--run", "ReplayP0117.lean"] + (["--audit"] if audit_only else []),
+    flags = (["--h2"] if h2 else []) + (["--audit"] if audit_only else [])
+    subprocess.run(lean + ["--run", "ReplayP0117.lean"] + flags,
                    cwd=stage, env=env, check=True)
 
 
@@ -152,6 +158,7 @@ def main():
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--sources-only", action="store_true", help="Skip all Lean checks")
     mode.add_argument("--audit-only", action="store_true", help="Skip only the extra kernel replay")
+    parser.add_argument("--h2", action="store_true", help="Check the R2.H2 estimate as the target")
     args = parser.parse_args()
     work = args.work.resolve()
     work.mkdir(exist_ok=True, parents=True)
@@ -162,7 +169,7 @@ def main():
         return
     env = build_env(work)
     compile_modules(work / "src", modules, env)
-    verify(work / "src", env, args.audit_only)
+    verify(work / "src", env, args.audit_only, args.h2)
 
 
 if __name__ == "__main__":

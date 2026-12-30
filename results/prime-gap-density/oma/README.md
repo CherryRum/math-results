@@ -19,6 +19,8 @@ bash tools/check.sh proofs/primes-in-almost-all-intervals-of-length-x-varepsilon
 
 The bridge is an additional theorem for the archive. It needs the compiled reduction module and leaves the moment bound as a hypothesis. The [full project](../full-4.36.0/deps/) supplies that estimate using an external RH development. Those dependencies lie outside the one-file submission. See [P-0117 on Left to Solve](https://lefttosolve.com/p/primes-in-almost-all-intervals-of-length-x-varepsilon-p-0117) for the site's record.
 
+R2 has [merged](https://github.com/lefttosolve2/open-math-agents/pull/402890). The H1 file in this folder is the archived proof by @CherryRum. The site accepted [another H1 by @zebramaster](https://lefttosolve.com/r/175112). The [Lean 4.36.0 verification of H2](../full-4.36.0/H2.lean) needs external modules and is kept outside the submission folder.
+
 ## Replaying the implication locally
 
 Prepare the Mathlib cache once in the sibling Lean project with `cd lean-4.33.1 && lake exe cache get` from the result directory. Then run `sh oma/check.sh` from that result directory. The script fetches the pinned question template, checks its SHA-256 digest and builds R2, H1, [the bridge](FromFourthLog.lean) and [the composition](Combined.lean). The [log](combined.log) includes a placeholder warning from the unmodified website question. The script treats warnings in all four contributed files as errors. It checks that the combined theorem, whose conclusion spells out P-0117, depends on just `propext`, `Classical.choice` and `Quot.sound`. Its explicit argument is the fourth-logarithm estimate.
