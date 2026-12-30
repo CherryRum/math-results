@@ -1,0 +1,30 @@
+Verified dependency chain of Toad.transfer
+Verified dependency chain of Toad.analytic_cap
+Verified dependency chain of Toad.sparse_maxima
+Toad.admits_iff true
+Toad.even_top true
+Toad.forced_width true
+Toad.obstruction true
+Toad.prime_count true
+Toad.transfer true
+Toad.analytic_cap true
+Toad.sparse_maxima true
+LocalLegendre.RunKazan.joint true
+LocalLegendre.RunKitaioto.bounds true
+LocalLegendre.RunYomejima.bounds true
+LocalLegendre.RunKazan.cost true
+LocalLegendre.Hybrid.charge_total true
+LocalLegendre.Hybrid.by_length true
+LocalLegendre.Hybrid.charge_mono true
+AnalyticNumberTheory.PrimeDistribution.theta_interval_primePi_comparison true
+Lean.ofReduceBool false
+Lean.ofReduceNat false
+RiemannHypothesis false
+riemannHypothesis false
+New.grh false
+PrimeGaps.realWeil_of_RH false
+OMA.solution false
+sorryAx false
+Dependency closure of 8 targets, 74410 declarations
+Axioms [Quot.sound, Classical.choice, propext]
+Empty kernel replay and declaration comparison passed for 74410 entries

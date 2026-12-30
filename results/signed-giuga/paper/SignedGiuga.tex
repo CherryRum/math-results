@@ -1,0 +1,399 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[margin=27mm,top=24mm,bottom=25mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,xcolor,fancyhdr}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,citecolor=teal]{hyperref}
+\hypersetup{pdftitle={Signed Giuga congruences in long intervals}}
+\pagestyle{plain}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\setlength{\abovedisplayskip}{8pt}
+\setlength{\belowdisplayskip}{8pt}
+\renewcommand{\baselinestretch}{1.075}
+\definecolor{ink}{HTML}{112C42}
+\definecolor{sea}{HTML}{00665F}
+\newcommand{\parttitle}[2]{\par{\sffamily\bfseries\color{sea}#1\quad}{\Large\bfseries\color{ink}#2}\par\medskip}
+\newcommand{\claim}[1]{\par\smallskip{\bfseries\color{sea}#1.}\enspace}
+\newcommand{\ee}{\mathrm e}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\sg}{\varepsilon}
+\newcommand{\gcdp}{\operatorname{gcd}}
+\newcommand{\graph}{\mathcal G}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Signed Giuga congruences}
+\fancyhead[R]{\small\color{sea}Research draft \enspace / \enspace 30 December 2026}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\begin{document}
+\raggedbottom
+\thispagestyle{plain}
+{\sffamily\bfseries\color{sea} ANALYTIC NUMBER THEORY \quad / \quad DRAFT FOR VERIFICATION}\par
+\vspace{7pt}
+{\fontsize{23}{27}\selectfont\bfseries\color{ink}Counting signed Giuga congruences\\in long intervals\par}
+{\color{sea}\rule{\linewidth}{1pt}}\par
+Yulin Liu \hfill 30 December 2026
+
+Let $S(n)=\sum_{p\mid n}1/p$, where the sum runs over distinct prime divisors.
+For $\sg\in\{1,-1\}$ let $\graph_\sg$ contain the \emph{composite} integers $n$ satisfying
+\[
+                         S(n)-\sg/n\in\Z.                         \tag{1}
+\]
+The choice $\sg=1$ gives the weak Giuga numbers. For $\sg=-1$, the solutions with
+integer value one are the composite primary pseudoperfect numbers. The prime
+$2$ also satisfies the latter identity. In the terminology of~\cite{sondow}
+the parameter is $\mu=-\sg$.
+
+\claim{Proposed bound}
+Put $L=\log X$, $T=\log L$, $M=\lfloor (L/T)^{1/3}\rfloor$ and
+$F(X)=(LT^2)^{1/3}$. For all sufficiently large $X$ and
+$X\exp(-L/(24M))\le Y\le X$, the argument below gives, with an absolute $c>0$,
+\[
+ \boxed{\ \#(\graph_\sg\cap(X,X+Y])\ll \sqrt Y\exp(-cF(X)).\ }       \tag{2}
+\]
+In particular the corresponding bound up to $x$ is
+$\ll \sqrt x\exp(-c'F(x))$ for some $c'>0$. The proposed estimate implies for every fixed $A>0$ that
+\[
+                 \sum_{n\in\graph_\sg}
+            \frac{\exp(A(\log\log n)^2)}{\sqrt n}<\infty.           \tag{3}
+\]
+The global estimate is smaller than $\sqrt x/(\log x)^B$ for every fixed $B$,
+but gives no fixed saving in the exponent of $x$.
+
+\claim{Context}
+Theorem 1.3 in~\cite{hex} gives $O(\sqrt x)$ for both signs. Theorem 1 of
+Grau and S\'anchez Gal\'an~\cite{grau} gives this bound for the weak Giuga
+condition. Those papers obtain stronger counts for a narrower family
+satisfying additional congruences. Our comparison concerns (1) alone.
+Yu~\cite{yu} studies primary pseudoperfect numbers in intervals with a prescribed
+divisor and a restriction on the number of prime factors. Formula (2) concerns
+long intervals and has no such restriction. It does not replace bounds valid
+for arbitrary interval lengths.
+
+\claim{Idea and status}
+A fixed divisor $d$ puts all admissible integers in one class modulo $d^2$.
+A second use of that class puts a varying prime on a translated modular
+hyperbola. This allows the determinant argument from our local work on
+Lehmer's congruence to apply. Sections 1--5 give the counting proof.
+The accompanying Lean files check the arithmetic and finite reductions.
+The complete asymptotic argument remains a paper proof for independent review.
+
+\newpage
+\parttitle{1}{The divisor and the common translation}
+
+Write $A(n)=nS(n)=\sum_{p\mid n}n/p$. For any solution, $A(n)\equiv\sg\pmod n$.
+Reduction modulo each prime divisor gives
+\[
+                   n/p\equiv\sg\pmod p\qquad(p\mid n).              \tag{4}
+\]
+These congruences force $n$ to be squarefree and imply (1) by the Chinese
+remainder theorem. For each divisor $d\mid n$, the same calculation gives
+\[
+       (A(d),d)=1,\qquad A(d)(n/d)\equiv\sg\pmod d.                 \tag{5}
+\]
+Indeed $A(d)\equiv d/p\not\equiv0\pmod p$ for $p\mid d$. Thus for fixed
+$d,\sg$, the cofactor $n/d$ belongs to just one residue class modulo $d$.
+Any interval of length $Y$ contains at most $1+\lfloor Y/d^2\rfloor$
+such integers divisible by $d$.
+
+\claim{A divisor at every scale}
+Let $K=\omega(n)$ and $k=S(n)-\sg/n$.
+For a proper divisor $D$ of $n$ let $p$ be the smallest prime divisor of $n/D$.
+Then
+\[
+  \frac1D\le k-S(D)=S(n/D)-\sg/n\le\frac{K+1}p.                    \tag{6}
+\]
+The difference is positive since $p<n$, and multiplication by $D$ gives
+an integer. In increasing order, each new prime is therefore at most $K+1$
+times the preceding product. For every initial product $P$ the intervals
+$[w,(K+1)w]$, $w\mid P$, cover $[1,(K+1)P]$. This holds at $P=1$.
+Adjoining the next prime adds a dilated copy overlapping the previous cover.
+
+\claim{The lift}
+Fix $d$ and $\sg$, and choose any solution $dR$ as a reference.
+For every solution $n=dqm$ with $q$ prime, set
+\[
+             z=(dm-\sg)/q,\qquad a=\sg dR.
+\]
+By (4), $z$ is integral. Since $dm>1$, we have $0<zq^2<2n$. Equation (5)
+gives $R\equiv qm\pmod d$. It follows that
+\[
+\begin{aligned}
+ (q+a)z+\sg &=d(m+\sg Rz),\\
+ m+\sg Rz &\equiv m(1+\sg qz)=\sg d m^2\equiv0\pmod d .
+\end{aligned}
+\]
+Hence every such completion lies on the same graph
+\[
+             (q+a)z\equiv-\sg\pmod{d^2},\qquad
+             0<\frac z{d^2}<\frac{2n}{(dq)^2}.                     \tag{7}
+\]
+The translation is fixed before $q$ is specified. It requires no common value
+of $k$ among the completions. In particular, whenever $dq>\sqrt Y$, each
+$q$ admits at most one solution in $(X,X+Y]$, by (5) with divisor $dq$.
+
+\newpage
+\parttitle{2}{The prime crossing the square root of the length}
+
+Throughout the proof of (2), use
+\[
+ U=\frac{L}{4M},\quad r=32M,\quad H=\left\lfloor\exp\frac{L}{10^5 M^2}\right\rfloor,
+ \qquad G=\frac{\log H}{10^4}.
+\]
+We have $G\asymp F(X)$, $T=o(G)$, $G=o(L/M)$, and $K,|k|=O(L)$.
+Let $q$ be the first prime in increasing order for which the product through
+$q$ exceeds $\sqrt Y$. With $n=dqm$ and $d$ the product before $q$, put
+\[
+ b=\log q,\qquad t=\log(dq/\sqrt Y).
+\]
+Then $0<t\le b$, $d=\sqrt Y\exp(t-b)$, and $dq=\sqrt Y\exp t$.
+
+\claim{Small crossing prime}
+Suppose $b<L/(3M)$. Apply the divisor cover to $dq$ to select
+$D\mid dq$ satisfying $\sqrt Y/(K+1)\le D\le\sqrt Y$. Therefore
+\[
+  \log D\ge L/2-L/(48M)-O(T)>L/3.
+\]
+Every prime dividing $D$ is at most $q$, so $D$ has at least $M$ prime
+divisors. By (5), each $D$ contributes $O(L^2)$ completions. Counting
+multiples of products of $M$ distinct primes bounds the number of possible
+$D$ by
+\[
+ \frac{\sqrt Y}{M!}\left(\sum_{p\le\sqrt Y}\frac1p\right)^M
+     \le \sqrt Y\left(\frac{O(T)}{M}\right)^M
+     \le \sqrt Y\exp(-c_1 MT)
+\]
+for some $c_1>0$, since $\log(M/T)\sim T/3$. For the reciprocal prime
+sum take $s=1+1/\log Y$ and use
+$\sum_{p\le Y}1/p\le\ee\log\zeta(s)\le\ee\log(1+\log Y)$.
+The factor $O(L^2)$ is absorbed since $MT\asymp F(X)$.
+
+\claim{Recovering a small factor}
+Now $b\ge L/(3M)$. Group solutions by $j=\lfloor b\rfloor$,
+$\lfloor t\rfloor$ and $k$. There are $O(L^3)$ groups. Set
+$y=\exp(j/2-4T)$ and choose $W\mid n$ with $y/(K+1)\le W\le y$.
+Since $W<q$, necessarily $W\mid d$. Take $D=d$ or $D=dq$, always with
+$D<n$, and write $D=CW$. As $n$ is squarefree, (6) gives
+\[
+          0< k-S(C)-S(W) \le (K+1)\exp(-j)< y^{-2}.                \tag{8}
+\]
+Two different reduced fractions with denominators at most $y$ are at
+least $y^{-2}$ apart. By (5), $S(W)$ has reduced denominator $W$,
+also for $W=1$. Hence at most one $W$ is possible for each $C$ in a
+group, and $D$ is recovered without specifying $q$.
+
+\newpage
+\parttitle{3}{Counting the large crossing primes}
+
+All bounds in this section are uniform in a group. Replacing $b,t$
+by their integer parts in any exponent below costs a bounded factor.
+When multiplying bounds that vary in a group, we take the maximum of
+each one separately with this convention.
+
+\claim{The two unequal ranges}
+If $t<b/2-G$, use $D=dq$. Here $m>1$, since $m=1$ would imply
+$t=\log n-\tfrac12\log Y\ge\tfrac12\log n\ge b/2$.
+For each
+\[
+             C\le\sqrt Y\exp(t-b/2+O(T))
+\]
+we recover $D$ by (8). Since $D>\sqrt Y$, (5) gives at most one solution.
+
+If $t>b/2+G$, take $D=d$. This time there are at most
+$\sqrt Y\exp(t-3b/2+O(T))$ choices of $C$, and each recovered $D$
+allows at most $1+Y/d^2\le 2\exp(2b-2t)$ completions.
+The resulting exponent is $b/2-t+O(T)$. Together, these two ranges
+contribute $\ll\sqrt Y\exp(-G+O(T))$ even after summing over all groups.
+
+\claim{The balanced range}
+It remains to treat $|t-b/2|\le G$. Take $D=d$. There are at most
+\[
+                    \sqrt Y\exp(-j+G+O(T))                           \tag{9}
+\]
+choices for $C$. For each one, recover $d$ by (8) and, if any solution
+exists, use (7). With $N=d^2\le Y$ it gives
+\[
+ \frac zN < \frac{4X}Y\exp(-2t)
+ \le 4\exp\left(\frac{L}{24M}-\frac{L}{3M}+2G\right)\le\exp(-U).
+\]
+The last comparison uses $G=o(L/M)$. We shall prove in Sections 4--5
+that for $1\le N\le\exp(3L)$ and arbitrary integers $a',f$, the relation
+\[
+     (a'+h)z\equiv f\pmod N,\quad 0\le h\le H,\quad
+               0<|z|\le N\exp(-U)                                  \tag{10}
+\]
+has at most $H^{1-1/400}$ distinct integer abscissas $h$.
+
+Split $[\ee^j,\ee^{j+1})$ into $O(\ee^j/H)$ intervals of length at most $H$,
+translating the abscissa in (7) and adjusting $a'$ in each interval. This is
+valid since $H<\ee^j$. There are $O(\ee^j H^{-1/400})$ choices for $q$ at
+fixed $C$. Each gives at most one completion. Multiplying by (9) and
+summing over groups gives
+\[
+       \ll\sqrt Y\exp\left(G-\tfrac1{400}\log H+O(T)\right)
+       \ll\sqrt Y\exp(-G).
+\]
+Together with Section 2 this proves (2), subject to the estimate for (10).
+
+\newpage
+\parttitle{4}{Divisors of polynomial values}
+
+Here is the counting lemma used in the proof of (10). We include the
+argument because the polynomial degree grows and the modulus need not
+be prime. Set $B=\lfloor H^{1/3}\rfloor$.
+
+\claim{Lemma}
+Let $Q\in\Z[X]$ be primitive of degree $s$ with $1\le s\le r$.
+If $R$ is a positive integer with $\log R\le L^8$, then
+\[
+ \#\{h\in[0,H]\cap\Z:\gcdp(R,Q(h))>B^s\}
+                    \le H^{1-1/300+o(1)}.                           \tag{11}
+\]
+All error terms are uniform in the indicated ranges.
+
+\claim{Proof}
+We first allow any polynomial of degree at most $s$ whose coefficients
+together with $R$ have gcd one. At most $s$ nonnegative integers $a_i$
+can be chosen so that
+\[
+                    \gcdp(R,Q(h))\mid\prod_i(h-a_i)                 \tag{12}
+\]
+for every nonnegative integer $h$. When $s=0$ or $R=1$ take the empty
+product. Otherwise choose $a$ so that every $\gcdp(R,Q(h))$ divides
+$g=\gcdp(R,Q(a))$. For each prime power exactly dividing $R$ choose a
+residue maximizing the gcd with that prime power. Combine the residues
+by the Chinese remainder theorem.
+
+Write $Q(X)-Q(a)=(X-a)Q_1(X)$. The coefficients of $Q_1$ and $g$ have
+gcd one, since a common prime factor would divide every coefficient of
+$Q$ and $R$. If $g=1$, there is nothing further to prove. Otherwise
+apply induction to $Q_1,g$. For $u=\gcdp(R,Q(h))$ we have $u\mid g$
+and $u\mid (h-a)Q_1(h)$. Dividing $u$ by $\gcdp(u,h-a)$ leaves a
+divisor of $\gcdp(g,Q_1(h))$. This proves (12) after adjoining $a$.
+
+If the left side of (12) exceeds $B^s$, assign its prime powers, with
+multiplicities split if necessary, to the factors on the right. One
+difference has a divisor $v\mid R$ exceeding $B$. A smallest divisor
+$w$ of $v$ exceeding $B$ is either prime or at most $B^2$, by factoring
+a composite $w$ into two proper divisors. For each $a_i,w$ there are at
+most $\lfloor H/w\rfloor+1$ choices for $h$. Primes $w>B^2$ dividing $R$ number at most $\log R/\log 2$ and contribute
+$O(s L^8 H^{1/3})$. For the other divisors use $2H/w$ and, with
+$\eta=1/100$, the estimate
+\[
+ \sum_{w\mid R,\ w>B}\frac1w\le B^{-\eta}
+ \prod_{p\mid R}(1-p^{-1+\eta})^{-1}
+ \le B^{-\eta}\exp\big(O(1+L^{8\eta})\big).
+\]
+Indeed the $i$th prime divisor is at least $i+1$ and there are $O(L^8)$
+of them. Since $\log H\gg L^{1/3}$ and $\log s=O(\log L)$, the total
+is bounded as in (11). \hfill$\square$
+
+\newpage
+\parttitle{5}{A uniform estimate for the translated graph}
+
+Put $Z=\lfloor N\exp(-U)\rfloor$. We may assume $Z\ge1$ and that more
+than $2r$ distinct $h$ occur in (10). Keep just one $z$ per $h$. Form
+a matrix whose rows are
+\[
+              1,h,\ldots,h^{r-1},\qquad z,zh,\ldots,zh^r.
+\]
+Every minor of order $2r+1$ $\Delta$ is divisible by $N^r$. For $j=r,\ldots,1$
+replace the column $zh^j$ by $zh^j+a'zh^{j-1}-fh^{j-1}$. Each new
+column is divisible by $N$. On the original matrix we have
+\[
+  |\Delta|\le (2r+1)!H^{r(2r+1)} Z^{r+1}<N^r .
+\]
+Indeed $r(2r+1)\log H\le 0.021L$, $\log N\le3L$, $rU=8L$, and
+$\log((2r+1)!)=o(L)$. Thus the rank is at most $2r$.
+
+There are integral polynomials $A,B_0$ with $A(h)=zB_0(h)$,
+$\deg A\le r-1$, $\deg B_0\le r$, and coefficients of modulus at most
+$\exp(L^2)$. For rank $v$ take a nonsingular minor of order $v$ and
+one further column. The signed maximal minors of this $v$-by-$(v+1)$ block give a relation on the chosen rows and
+hence on all rows. Entries have modulus at most $\exp(4L)$, so
+$v!\exp(4vL)$ suffices. Neither polynomial vanishes identically since
+$z\ne0$ and there are more than $2r$ abscissas. Cancel a primitive gcd,
+losing at most $r$ abscissas, to obtain $P(h)=zQ_0(h)$ with $P,Q_0$
+integral and coprime over $\Q$. Gauss's lemma and the root bound
+$1+\exp(L^2)$ for the original polynomials give a coefficient bound
+$\exp(L^3)$ for both quotients, by expanding the factors over $\mathbb C$.
+
+\claim{Nonconstant denominator}
+Let $s=\deg Q_0\ge1$ and $v=\deg P$. An integral linear combination
+of $P,Q_0$ with polynomial coefficients equals an integer $R>0$ with
+$\log R\le L^8$. Indeed the map $(C,D)\mapsto CP+DQ_0$ with
+$\deg C<s$, $\deg D<v$ is invertible over $\Q$ onto polynomials of
+degree below $s+v$ by coprimality. For $v=0$ take $D=0$. Apply the
+adjugate to the constant polynomial one and take the absolute determinant,
+at most $(2r)!\exp(2rL^3)$. Thus $Q_0(h)\mid R$. Its primitive part $Q$
+has $|Q(h)|>B^s$ except within distance $B$ of one of its complex roots.
+The exceptions number at most $s(2B+1)$. Use (11) on the rest.
+
+\claim{Constant denominator}
+Now $z=J(h)$, $J=P/Q_0\ne0$, and $s=1+\deg J\le r$. If at least $s$
+points remain, interpolation at $s$ integer abscissas gives
+$|\operatorname{lc}(J)|\le sZ$ since the differences are nonzero integers.
+The polynomial $((a'+X)J(X)-f)/N$ has degree $s$ and integer values at
+these points. Write it as $(u/R)Q$ with $Q$ primitive integral and
+$u,R$ coprime, $R>0$. Then $R\mid Q(h)$, $R\mid N|Q_0|$ and
+$R\ge N/(sZ)\ge\exp(U)/s>B^s$ by its leading coefficient and
+$r\log H/3\le32L/(3\cdot 10^5 M)$. Apply (11). In either case
+the bound is at most $H^{1-1/400}$ for sufficiently large $X$.
+
+\newpage
+\parttitle{6}{Consequences and verification}
+
+\claim{Global count}
+Apply (2) to intervals $(X,2X]$ down to $X\ge x^{1/3}$, starting
+at $X=x/2$ and halving at each stage. On these intervals $F(X)\gg F(x)$.
+The square roots form a geometric progression, and the remaining integers
+contribute $O(x^{1/3})$. This gives the claimed global bound.
+On $(2^j,2^{j+1}]$, the contribution to (3) is
+$\ll \exp(O_A((\log j)^2)-c_2(j(\log j)^2)^{1/3})$ with $c_2>0$.
+The resulting series converges.
+
+\claim{Erd\H{o}s problem 313}
+Suppose $P$ is a nonempty finite set of primes and
+$\sum_{p\in P}1/p=1-1/m$ with $m\ge2$. Put $D=\prod_{p\in P}p$.
+The fraction $A(D)/D$ is reduced by (5)'s coprimality argument,
+which holds for every squarefree $D$. The right side has reduced
+denominator $m$, so $D=m$. Thus $m$ determines $P$ uniquely. Apart from
+$m=2$, all solutions have $m\in\graph_{-1}$ and $S(m)+1/m=1$.
+Consequently (2) bounds the number of solution \emph{pairs} in the same
+range of $m$. This leaves their infinitude open.
+
+\claim{Verification boundary}
+The Lean 4.36.0 files check the equivalence between integrality and
+(4), the divisor cover, recovery of the omitted divisor, the lift (7),
+injectivity of the surviving primes, the determinant criterion, and
+finite polynomial divisibility and counting lemmas. They also check
+the reduction from the exact solution set of problem 313. In particular
+the file \texttt{Counting.lean} proves the bound
+$1+\lfloor Y/D^2\rfloor$ for a finite family of solutions with $D\mid m$.
+
+The asymptotic size comparisons and summations, the linear algebra
+and coefficient estimates following rank deficiency, and the two branches
+of the rational function argument still require human review. The Lean
+verification does not certify (2) or (3) as a whole. No priority claim is made.
+
+\claim{Provenance}
+The counting method and graph lemma adapt the local draft
+\emph{Greedy partitions and the Lehmer totient congruence},
+Sections on modular graphs. OpenAI Codex assisted with the derivation,
+literature search, formalization and drafting. This is a working document.
+
+\begingroup\small
+\begin{thebibliography}{9}
+\bibitem{hex} \emph{Size and counting bounds for Giuga--Agoh counterexamples,
+after Borwein, Hughes, Luca, Pomerance and Shparlinski}, Theorem 1.3.
+\href{https://hexagonmath.org/pdf/2612.00263v1\#page=2}{Hexagon 2612.00263v1} (2026).
+\bibitem{grau} J. M. Grau and R. S\'anchez Gal\'an,
+\emph{Size and counting bounds for Giuga's primality conjecture}, Theorem 1.
+\href{https://arxiv.org/abs/2612.08266}{arXiv:2612.08266} (2026).
+\bibitem{sondow} J. M. Grau, A. M. Oller-Marc\'en and D. Sadornil,
+\emph{On $\mu$-Sondow numbers}. \href{https://arxiv.org/abs/2111.14211}{arXiv:2111.14211}.
+\bibitem{yu} Y. Yu, \emph{Primary pseudoperfect numbers (OEIS A054377):
+a logarithmic saving in a short-interval bound}.
+\href{https://doi.org/10.5281/zenodo.24720979}{Zenodo 24720979} (2026).
+\end{thebibliography}
+\endgroup
+\end{document}

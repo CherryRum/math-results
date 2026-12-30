@@ -1,0 +1,9 @@
+A358691, proposed example (1) in the comments
+
+The proposed identity fails at k = 7. The progression starts with the primes 2 and 23, so the first difference is 21. Even if k + 2 is prime, take k = 11. The first three primes are 2, 13, 79 and the second absolute difference is 55.
+
+In fact, given an odd r >= 1 and M >= r, arbitrarily large odd k make kj + 2 prime at precisely j = r among 1 <= j <= M. Thus the first difference can be any prescribed odd multiple of k while the second difference divided by k is arbitrarily large.
+
+To see this, choose a prime p0 = ur + 2 > 2M + 2 by Dirichlet's theorem. Let Q be the product of uj + 2 over 1 <= j <= M with j distinct from r. Then p0 is coprime to rQ, since a common factor with uj + 2 would divide 2(r - j). Take arbitrarily large primes p = p0 + vrQ, again by Dirichlet's theorem. Now k = u + vQ is odd, kr + 2 = p and all the other kj + 2 in the given range have uj + 2 as a proper factor.
+
+The assertion concerns only the first additional example, with j = 0 included in the progression. The main sequence and the original Gilbreath conjecture are unaffected.

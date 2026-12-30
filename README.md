@@ -2,6 +2,16 @@
 
 **Yulin Liu** · Independent researcher · [中文](README.zh-CN.md) · [Releases](https://github.com/CherryRum/math-results/releases)
 
+## Prime differences, possible maxima and signed Giuga congruences
+
+[Source archives and verification records](https://github.com/CherryRum/math-results/releases/tag/studies-v1.2.0) · [Publication order](PUBLISHING.md)
+
+**[The first two Gilbreath differences](results/gilbreath-progressions)**　Additional conjecture (1) in the comments to OEIS A358691 fails already at $k=7$. More generally, for every prescribed positive odd $r$ there are arbitrarily large odd $k$ with $G_1(k)=rk$ and $G_2(k)/k$ as large as desired. Lean checks both the counterexamples and the general theorem.
+
+**[Possible maxima of Toad sets](results/toad-maxima)**　Suppose $A+A\subseteq A\cdot A$ and at most $t$ odd integers up to $\max A$ are missing. For fixed $t$, there are $O(X^{0.895})$ distinct possible maxima in $[X,2X]$. Among primes the bound is $O((t+1)X^{0.395})$. Lean checks the explicit bounds, including a range where $t$ can grow.
+
+**[Signed Giuga congruences](results/signed-giuga) · [Research draft](results/signed-giuga/paper/SignedGiuga.pdf)**　A common translation places prime factors on a modular hyperbola. Lean checks the finite reductions and the connection to Erdős problem 313. The proposed improvement over the square-root count still needs independent verification.
+
 ## Three notes on primes and permutations
 
 [Bilingual PDF](results/independent/Three-notes.pdf) · [Eleven independent proofs](results/independent) · [Source and verification archives](https://github.com/CherryRum/math-results/releases/tag/studies-v1.1.0)

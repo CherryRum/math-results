@@ -1,0 +1,98 @@
+Compiling RunHahajimaBasis
+'LocalLegendre.RunHahajima.cofactor' depends on axioms: [propext]
+'LocalLegendre.RunHahajima.basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunHahajima.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling RunHahajimaFamily
+'LocalLegendre.RunHahajima.top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunHahajima.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunHahajima.last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunHahajima.kept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunHahajima.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunHahajima.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunHahajima.sum_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling RunHahajimaEven
+'LocalLegendre.RunHahajima.double' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunHahajima.even_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling RunHahajimaOdd
+'LocalLegendre.RunHahajima.odd_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunHahajima.no_extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunHahajima.missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling RunHahajimaResult
+'LocalLegendre.RunHahajima.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunHahajima.equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunHahajima.maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunHahajima.default_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling RunImotojimaBase
+'LocalLegendre.RunImotojima.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunImotojima.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunImotojima.standard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunImotojima.required' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling RunImotojimaFactor
+'LocalLegendre.RunImotojima.even_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunImotojima.odd_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling RunImotojimaResult
+'LocalLegendre.RunImotojima.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunImotojima.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunImotojima.equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling RunYomejimaBarrier
+'LocalLegendre.RunYomejima.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunYomejima.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunYomejima.large' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling RunYomejimaResult
+'LocalLegendre.RunYomejima.forbidden' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunYomejima.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunYomejima.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunYomejima.enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling RunIotoProduct
+'LocalLegendre.RunIoto.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunIoto.step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunIoto.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunIoto.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunIoto.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunIoto.pad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunIoto.prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunIoto.clean' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling RunIotoValuation
+'LocalLegendre.RunIoto.cop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunIoto.peel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunIoto.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunIoto.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling RunIotoResult
+'LocalLegendre.RunIoto.evens_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunIoto.forbidden' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunIoto.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunIoto.ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling RunNishijimaLow
+'LocalLegendre.RunNishijima.push' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunNishijima.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling RunNishijimaTable
+'LocalLegendre.RunNishijima.repeat_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunNishijima.force' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunNishijima.even' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling RunNishijimaResult
+'LocalLegendre.RunNishijima.build' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunNishijima.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunNishijima.two_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunNishijima.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling RunKitaiotoCut
+'LocalLegendre.RunKitaioto.subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunKitaioto.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunKitaioto.spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunKitaioto.minimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunKitaioto.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunKitaioto.prime_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunKitaioto.exact_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling RunKitaiotoResult
+'LocalLegendre.RunKitaioto.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunKitaioto.two_factors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunKitaioto.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling RunKazanReflect
+'LocalLegendre.RunKazan.reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling RunKazanShadow
+'LocalLegendre.RunKazan.shadow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunKazan.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunKazan.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling RunKazanResult
+'LocalLegendre.RunKazan.coarse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunKazan.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalLegendre.RunKazan.joint' depends on axioms: [propext, Classical.choice, Quot.sound]

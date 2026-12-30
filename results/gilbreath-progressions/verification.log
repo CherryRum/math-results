@@ -1,0 +1,45 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+3ac69b7bbd65a5d61bb805f94208d02c025b9fce6b0167b77a74342f219192f1 AbsoluteDifferences.lean
+'PrimeRows.isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+fe3d9975871cc1556d0a43410245cef78b4319aa487c4bc93904722389151198 Isolated.lean
+'PrimeRows.term_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeRows.increasing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeRows.start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeRows.prefix_isolated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeRows.prescribe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeRows.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeRows.first_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeRows.seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeRows.eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeRows.refute' depends on axioms: [propext, Classical.choice, Quot.sound]
+c576e90aa8a71957a0df034e75b2d8a5b3b3de88b05c995d11c18d95cbd8b5d9 Progression.lean
+PrimeRows.term_iff true
+PrimeRows.increasing true
+PrimeRows.start true
+PrimeRows.isolated true
+PrimeRows.prefix_isolated true
+PrimeRows.prescribe true
+PrimeRows.classify true
+PrimeRows.first_correct true
+PrimeRows.seven true
+PrimeRows.eleven true
+PrimeRows.refute true
+Nat.forall_exists_prime_gt_and_modEq true
+ConjectureLab.row true
+PrimeRows.distinct_terms true
+PrimeRows.unbounded true
+Lean.ofReduceNat false
+RiemannHypothesis false
+Lean.ofReduceBool false
+riemannHypothesis false
+New.grh false
+PrimeGaps.realWeil_of_RH false
+PrimeGaps.gapProved false
+LocalLegendre.RunHanda.source false
+LocalLegendre.RunTokoname.disk false
+sorryAx false
+Dependency closure of 11 targets, 67764 declarations
+Axioms [Quot.sound, Classical.choice, propext]
+Empty kernel replay and declaration comparison passed for 67764 entries
+PASS 3 proof modules, 1 replay

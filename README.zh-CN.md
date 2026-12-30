@@ -2,6 +2,16 @@
 
 **Yulin Liu**　独立研究者　[English](README.md)　[全部版本](https://github.com/CherryRum/math-results/releases)
 
+## 素数差分、集合最大值与 Giuga 同余
+
+[下载本版源码和核验记录](https://github.com/CherryRum/math-results/releases/tag/studies-v1.2.0)　｜　[成果发布顺序](PUBLISHING.md)
+
+**[等差数列中素数的前两阶绝对差](results/gilbreath-progressions/README.zh-CN.md)**　取 $k=7$ 就能推翻 OEIS A358691 注释中的附加猜想（1）。更一般地，对任意指定的正奇数 $r$，都能找到任意大的奇数 $k$，使 $G_1(k)=rk$，同时让 $G_2(k)/k$ 任意大。反例与一般定理均已通过 Lean 核验。
+
+**[和集包含于积集时的最大值](results/toad-maxima/README.zh-CN.md)**　设 $A+A\subseteq A\cdot A$，从 $1$ 到 $\max A$ 最多缺少固定的 $t$ 个奇数。区间 $[X,2X]$ 内能作为最大值的不同整数有 $O(X^{0.895})$ 个，其中素数有 $O((t+1)X^{0.395})$ 个。Lean 证明给出了允许 $t$ 随 $X$ 增长的精确范围。
+
+**[两类 Giuga 同余的计数](results/signed-giuga/README.zh-CN.md)　｜　[研究草稿](results/signed-giuga/paper/SignedGiuga.pdf)**　利用同一个平移量，把素因子计数转化为模双曲线上的点计数。有限步骤及其与 Erdős 第 313 题的联系已通过 Lean 核验。低于平方根量级的候选上界仍待独立复核。
+
 ## 素数与排列三则
 
 [中英对照 PDF](results/independent/Three-notes.pdf)　[十一组证明目录](results/independent/README.zh-CN.md)　[下载本版源码和核验记录](https://github.com/CherryRum/math-results/releases/tag/studies-v1.1.0)

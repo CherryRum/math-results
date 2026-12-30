@@ -1,0 +1,26 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+6f452f76a4809d69158910dfd07ab6bbae001bcd
+fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+06c861d1e8ddde32d03c7e5a33a8b5aa394e3b01602faaef3d294ab099233ef0  proofs/A111252.lean
+06c861d1e8ddde32d03c7e5a33a8b5aa394e3b01602faaef3d294ab099233ef0  ../portfolio-20261229/squares/clean/A111252.lean
+Source matched RunHahajimaBasis
+Source matched RunHahajimaFamily
+Source matched RunHahajimaEven
+Source matched RunHahajimaOdd
+Source matched RunHahajimaResult
+Source matched RunImotojimaBase
+Source matched RunImotojimaFactor
+Source matched RunImotojimaResult
+Source matched RunYomejimaBarrier
+Source matched RunYomejimaResult
+Source matched RunIotoProduct
+Source matched RunIotoValuation
+Source matched RunIotoResult
+Source matched RunNishijimaLow
+Source matched RunNishijimaTable
+Source matched RunNishijimaResult
+Source matched RunKitaiotoCut
+Source matched RunKitaiotoResult
+Source matched RunKazanReflect
+Source matched RunKazanShadow
+Source matched RunKazanResult
