@@ -1,0 +1,80 @@
+// Run locally with Node. The browser uses the same inline arithmetic functions.
+const fs = require('node:fs'), vm=require('node:vm'), assert=require('node:assert/strict');
+const script=fs.readFileSync(__dirname+'/calculator.html','utf8').split('<script id="math">')[1].split('</script>')[0];
+const {testCase,leanSnippet,num,capacity,choose,cellsRequired}=vm.runInNewContext(script+'\n;({testCase,leanSnippet,num,capacity,choose,cellsRequired})');
+const ex={d:'.25',eps:'.00625',e:'.500001'};
+const v=testCase(ex);
+assert.equal(cellsRequired(num('.25'),num('1.25'),num('.00625')),19069n);
+assert.throws(()=>cellsRequired(num('0.25'),num('.25'),num('.00625')),/range/);
+assert.equal(v.pass,true);
+assert.equal(v.D.exact(),'(1 / 1000000)');
+assert.equal(v.e.exact(),'(1 / 160)');
+assert.equal(testCase({...ex,eps:'.006'}).pass,false);
+assert.equal(testCase({...ex,e:'.500002'}).pass,false);
+assert.throws(()=>testCase({...ex,e:'.499999'}),/inconsistent/);
+assert.throws(()=>testCase({...ex,d:'.5'}),/range/);
+assert.throws(()=>testCase({...ex,eps:'0'}),/range/);
+for(const x of ['','.','Infinity','0e-4','1/2','0.0000000000000000001'])assert.throws(()=>num(x),/decimal/);
+for(const a of ['0.001','0.11','0.125','0.247','0.25','0.4','0.4999']){
+ const d=num(a), e=num('.01'), b=capacity(d,e);
+ assert(b.n>0n);assert.equal(b.exact(),capacity(num('.5').sub(d),e).exact());
+ const s=Math.sin(2*Math.PI*d.value());assert(b.value()<=.0001*s**3/(12*Math.PI*(1+s*.01)));
+}
+const sample={...ex,mode:'rows',R:'1.25',A:'0.125',L:'2',delta:'.01',csv:'1, -1\n.5  .125'};
+const q=testCase(sample);
+assert.equal(q.mass.exact(),'(13 / 16)');assert.equal(q.padding.exact(),'(13 / 25)');
+assert.equal(q.tail.exact(),'(1 / 5)');assert.equal(q.U.exact(),'(613 / 400)');
+assert.equal(q.pass,false);assert.equal(leanSnippet(q),'');
+assert.throws(()=>testCase({...sample,csv:'1,2,3'}),/csv/);
+assert.throws(()=>testCase({...sample,L:'-2'}),/range/);
+assert.throws(()=>testCase({...sample,L:''}),/spacing/);
+const dense={...sample,R:'.35',A:'.09',L:'',delta:'0',eps:'1.9',csv:Array(256).fill('0.5 0.5').join('\n')};
+const w=testCase(dense);
+assert(w.eta.n>0n);
+const works=t=>{
+ const b=capacity(w.d,t);
+ const cost=w.m.mul(num('1').add(t));
+ return !b.le(w.m.mul(t)) && w.Q0.add(cost).le(w.floor.add(b))
+};
+assert.equal(works(w.eta),true);
+assert.equal(works(w.eta.sub(num('.000000000001'))),false);
+assert.equal(w.U.exact(),w.Q0.add(w.slopeCost).exact());
+assert.equal(w.U.exact(),w.Q0.add(w.m.mul(num('1').add(w.eta))).exact());
+assert.throws(()=>testCase({...dense,csv:'0 0',R:'.251',A:'0'}),/inconsistent/);
+const best=choose(v);
+assert.equal(testCase({...ex,eps:best.dec(true,12)}).pass,true);
+assert.equal(testCase({...ex,eps:best.sub(num('.000000000001')).dec(true,12)}).pass,false);
+assert.equal(testCase({...ex,eps:choose(q).dec(true,12),e:q.U.dec()}).pass,true);
+// Exercise the input and output handlers without a browser or third-party packages.
+const source=fs.readFileSync(__dirname+'/calculator.html','utf8');
+const elems={};
+function element(){return {style:{},append(){},replaceChildren(){this.innerHTML=''}}}
+for(const id of source.matchAll(/ id="([^"]+)"/g))elems[id[1]]=element();
+const enter=vals=>{for(const [k,v] of Object.entries(vals))elems[k].value=v};
+enter({...ex,mode:'bound'});
+const doc={documentElement:{},getElementById:x=>elems[x],createElement:element,querySelectorAll:()=>[]};
+const ui=vm.runInNewContext(script+'\n'+source.split('<script>')[1].split('</script>')[0]+'\n;({update})',{document:doc});
+assert.equal(elems.time.textContent,'0.0125');
+elems.auto.onclick();
+assert.equal(elems.time.textContent,'0.012317678158');
+enter({...ex,d:'0.499999999999999999',e:'.000000000000000002'});
+ui.update();
+assert(elems.plot.innerHTML.includes('polygon'));
+assert(!/NaN|Infinity/.test(elems.plot.innerHTML));
+enter({...sample,L:'',csv:'',A:'',delta:''});ui.update();
+assert.equal(elems.plan.hidden,false);
+assert.match(elems.perSide.textContent,/19,069/);
+assert.equal(elems.status.textContent,'准备采样数据');
+enter({...sample,L:''});ui.update();
+assert.equal(elems.out.className,'results unsure');
+assert.equal(elems.lean.textContent,'');
+elems.lang.onclick();assert.match(elems.status.textContent,/inconclusive/);
+enter(dense);ui.update();
+assert.match(elems.raw.textContent,/mη = /);
+assert.equal(elems.out.className,'results unsure');
+elems.auto.onclick();assert.equal(elems.out.className,'results');
+assert.match(elems.lean.textContent,/rationalCertificate/);
+elems.demo.onclick();assert.equal(elems.time.textContent,'0.0125');
+if(process.argv.includes('--tight'))process.stdout.write(leanSnippet(testCase({...ex,eps:best.dec(true,12)})));
+else if(process.argv.includes('--lean'))process.stdout.write(leanSnippet(v));
+else console.log('Passed decimal, threshold, symmetry, midpoint, tail, slope-free, mesh planning, rejection and UI handler tests.');

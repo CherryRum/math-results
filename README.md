@@ -2,6 +2,12 @@
 
 **Yulin Liu** · Independent researcher · [中文](README.zh-CN.md) · [Releases](https://github.com/CherryRum/math-results/releases)
 
+## How far can a bandlimited signal be from optimal?
+
+[Research note](results/uniform-stability) · [Five-page paper](results/uniform-stability/paper/Uniform.pdf) · [Offline calculator](https://github.com/CherryRum/math-results/releases/download/studies-v1.6.0/calculator.html) · [Lean archive](https://github.com/CherryRum/math-results/releases/tag/studies-v1.6.0)
+
+An upper bound on exterior positive mass controls the largest spectral and pointwise errors. The calculator also accepts two columns of noisy midpoint readings. With a sufficiently fine mesh, the band constraint lets us dispense with an independent slope bound. Lean checks the estimates and a sample-size threshold.
+
 ## Exterior positive mass with prescribed Fourier samples
 
 [Research note](results/exterior-samples) · [Paper](results/exterior-samples/paper/Exterior.pdf) · [Lean archive](https://github.com/CherryRum/math-results/releases/tag/studies-v1.5.0)

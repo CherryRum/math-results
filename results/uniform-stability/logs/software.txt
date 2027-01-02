@@ -1,0 +1,2 @@
+Passed decimal, threshold, symmetry, midpoint, tail, slope-free, mesh planning, rejection and UI handler tests.
+Both generated Lean files match the archived sources byte for byte.

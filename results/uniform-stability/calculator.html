@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<title>带限信号误差估计 · Uniform stability</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f5f0;color:#142b37;font:16px/1.55 system-ui,"PingFang SC",sans-serif}main{max-width:1130px;margin:auto;padding:27px 28px 42px}
+header,.row,.between{display:flex;align-items:center;justify-content:space-between;gap:12px}.row{justify-content:flex-start;flex-wrap:wrap}header{border-bottom:1px solid #bac8c6;padding-bottom:15px}
+.brand,small,.hint,summary{font-size:13px;color:#47616a}.brand{letter-spacing:.08em;font-weight:650}h1{font-size:clamp(26px,3.8vw,40px);letter-spacing:-.02em;line-height:1.24;margin:23px 0 9px}p{margin:8px 0 17px}
+.layout{display:grid;grid-template-columns:minmax(325px,4fr) minmax(0,6fr);gap:20px;align-items:start}
+.panel{background:white;padding:22px;border:1px solid #d4dfdc;border-radius:13px}.stack{display:grid;gap:14px}h2{font-size:18px;margin:0 0 12px}button,select,input,textarea{font:inherit;color:inherit}
+button,select{border:1px solid #b7c7c5;background:white;padding:7px 12px;border-radius:8px;cursor:pointer;font-size:14px}
+button:hover{background:#eff5ef}select{width:100%;background:#f2f6f6}label{display:block;font-size:14px;font-weight:550;margin:13px 0 4px}input,textarea{width:100%;border:1px solid #c1cfce;background:#fffeff;border-radius:6px;padding:9px 11px;font-family:ui-monospace,monospace;font-variant-numeric:tabular-nums}
+:focus-visible{outline:2px solid #13796f;outline-offset:2px}textarea{resize:vertical;font-size:13px}.tiny{font-size:12px;color:#4a656b}.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.results{background:#113846;color:white;padding:22px 24px;border-radius:13px;overflow-wrap:anywhere}.results.unsure{background:#523e28}.results.error{background:#633832}
+#status{font-size:18px;color:#a5ebdb;font-weight:650}.unsure #status,.error #status{color:#ffdab1}.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
+.stat span{display:block;color:#c9dcdd;font-size:13px}.stat b{font-size:clamp(21px,2.3vw,29px);font-variant-numeric:tabular-nums;font-weight:560}
+#message{font-size:14px;margin:9px 0 0}#items{border-top:1px solid #ffffff36;padding-top:9px;font-size:14px}#items div{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:4px}#items b{font-variant-numeric:tabular-nums;font-weight:500}
+svg{display:block;width:100%;height:auto;margin:12px auto 6px}svg text{font:12px system-ui;fill:#516971}.key{width:12px;height:12px;display:inline-block;border-radius:3px;background:#137765;margin-right:4px}.key.bg{background:#c9e1db}
+summary{cursor:pointer;font-weight:600}details{margin-top:14px}.note{margin-top:18px;padding:14px 0;border-top:1px solid #b9c8c5;font-size:14px;color:#405760}.note p{margin:5px 0}.term{font:15px/1.5 Georgia,serif}pre{overflow:auto;font-size:12px;background:#eff4f3;padding:12px;border-radius:7px}
+@media(max-width:770px){main{padding:16px}.layout{grid-template-columns:1fr}.panel,.results{padding:16px}.stats{gap:6px}.brand{font-size:11px}}
+#plan{margin-top:16px;background:#edf5f3;border-left:3px solid #167465;padding:13px 15px;overflow-wrap:anywhere}#plan p{margin:6px 0 0}#planTitle{font-size:14px;color:#105650}#perSide{display:block;font-size:22px;color:#12433d;font-variant-numeric:tabular-nums}
+button{max-width:100%;overflow-wrap:anywhere}
+.panel,.stack,.results,.between>*,.pair>*,.stats>*{min-width:0}
+.cells{display:grid;grid-template-columns:1fr 1fr;gap:10px;line-height:1.65;font-variant-numeric:tabular-nums}
+.cells div{background:#f1f5f4;border-radius:6px;padding:9px 13px;overflow-wrap:anywhere}
+.stat b{overflow-wrap:anywhere}
+@media(max-width:770px){.layout{grid-template-columns:minmax(0,1fr)}.stat b{font-size:19px}.between{flex-wrap:wrap;gap:8px}button,select{font-size:13px}.pair{gap:8px}.term{overflow-wrap:anywhere}.panel{overflow-wrap:anywhere}}
+@media(max-width:470px){.stats{grid-template-columns:1fr;gap:14px}.pair label{font-size:13px}.cells{font-size:14px}.cells div{padding:8px}.brand{max-width:62%}}
+</style>
+<main>
+<header><span class="brand">YULIN LIU　/　FOURIER ANALYSIS</span><button id="lang">English</button></header>
+<h1 data-en="How far can the signal be from optimal?">信号离最优解还有多远？</h1>
+<p class="hint" data-en="Enter a bound on exterior positive mass. The test covers every frequency and every point, including those between samples.">输入区间外正部积分的可靠上界，检查整个频带和所有位置的误差，包括没有采样的地方。</p>
+<div class="layout">
+<section class="panel">
+<div class="between"><h2 style="margin:0" data-en="Inputs">已知条件</h2><button id="demo" data-en="Lean example">恢复 Lean 算例</button></div>
+<label for="d" data-en="Radius d　·　0 < d < 0.5">区间半径 d　·　0＜d＜0.5</label><input id="d" inputmode="decimal" value="0.25">
+<label for="eps" data-en="Target spectral error ε">允许的频谱误差 ε</label><input id="eps" inputmode="decimal" value="0.00625">
+<label for="mode" data-en="Source of the upper bound">上界的来源</label>
+<select id="mode"><option value="bound" data-en="Known upper bound on the integral">已有积分上界</option><option value="rows" data-en="Midpoint readings and a tail bound">中点采样与尾部界</option></select>
+<div id="known"><label for="e" data-en="Upper bound U on the exterior positive mass">区间外正部积分上界 U</label><input id="e" inputmode="decimal" value="0.500001"><p class="hint" data-en="Use a guaranteed upper bound, including all integration and truncation errors.">须计入数值积分和截断误差。仅有近似值时，结论只是试算。</p></div>
+<div hidden id="sample">
+<div class="pair"><div><label for="R" data-en="Cutoff R > d">截断半径 R＞d</label><input id="R" value="1.25"></div><div><label for="A" data-en="Tail coefficient A">尾部系数 A</label><input id="A" placeholder="A"></div></div>
+<div class="pair"><div><label for="L" data-en="Slope bound L (optional)">斜率上界 L（可留空）</label><input id="L" placeholder="L"></div><div><label for="delta" data-en="Reading error δ">读数误差 δ</label><input id="delta" placeholder="δ"></div></div>
+<div id="plan" hidden><div id="planTitle" data-en="Mesh test with η = ε · cells per side">按 η＝ε 估算每侧所需格数</div><strong id="perSide"></strong><p class="hint" data-en="This meets only the spacing condition at the selected target. It does not certify the readings. The full test may use another η.">仅保证所选目标下的间距条件，还须检验读数。完整检验可能采用另一个 η。</p><p class="hint" id="overLimit"></p></div>
+<label for="csv" data-en="Paste two columns of readings, no header">粘贴两列读数，不含表头</label>
+<textarea id="csv" rows="4" spellcheck="false" placeholder="left, right"></textarea>
+<p class="hint" data-en="Row i contains the two midpoint readings in increasing x on [−R,−d] and [d,R]. Split each side into n equal cells, one row per cell. At most 50,000 rows. If given, L must satisfy |f(x)−f(y)| ≤ L|x−y|. Always require reading errors ≤ δ, and f(x) ≤ A/x² for |x| > R.">左右两段 [−R,−d]、[d,R] 各等分为 n 格，每行填一对中点读数，两列各自按横坐标递增排列。最多 5 万行。填写 L 时须保证 |f(x)−f(y)|≤L|x−y|。每个读数误差≤δ，且 |x|＞R 时 f(x)≤A/x²。</p>
+</div>
+<p class="tiny" data-en="Use base-10 decimals. The comparison uses exact fractions. No data leave your device.">仅填十进制小数。比较用精确分数完成，数据留在本机。</p>
+<details><summary data-en="How the test works">查看计算规则</summary>
+<p class="hint" data-en="Write u = min(d, ½−d), y = 2 × 3.141592 × u, z = 3.141593 × (½−2u). The quantity r = max(y−y³/6, 1−z²/2) underestimates sin(2πd).">令 u＝min(d, ½−d)，y＝2×3.141592×u，z＝3.141593×(½−2u)。取 r＝max(y−y³/6, 1−z²/2)，它不超过 sin(2πd)。</p>
+<div class="term">U ≤ 1 − 2d + ε²r³ / [12 × 3.141593 × (1 + rε)]</div>
+<p class="hint" data-en="For samples, h = (R−d)/n. Multiply the sum of all positive readings by h, then add the two error terms 2nh(δ + Lh/4) and 2A/R.">若用采样，令 h＝(R−d)/n。两列所有正读数相加再乘 h，最后加上 2nh(δ＋Lh/4) 和 2A/R。</p>
+<p class="hint" data-en="Leave L empty to try the slope-free test. Set m = 3.141593 n h². Replace the slope term by m(1/r + η). The tool finds a positive η for which this upper bound passes the test above at η and mη is strictly below its permitted excess.">若留空 L，取 m＝3.141593 n h²，用 m(1/r＋η) 代替斜率项。程序会寻找正数 η，使所得上界通过以 η 为目标的检验，并且 mη 严格小于该目标允许的超额。</p></details>
+</section>
+<div class="stack">
+<section class="results" id="out" aria-live="polite"><div id="status"></div>
+<div class="stats" id="stats"><div class="stat"><span data-en="Spectral error at most">频谱误差不超过</span><b id="freq"></b></div><div class="stat"><span data-en="Pointwise error at most">信号逐点误差不超过</span><b id="time"></b></div></div>
+<div id="items"></div><p id="message"></p><button hidden id="auto" style="margin-top:12px;color:#113846;font-weight:550"></button>
+</section>
+<section id="guide" class="panel" hidden>
+<h2 data-en="Reading positions">读数取在哪里？</h2>
+<p class="hint" data-en="Split each side into n cells of width h = (R−d)/n. Use one row for each i from 0 to n−1.">两侧各分成 n 格，格宽 h＝(R−d)/n。按 i 从 0 到 n−1 的顺序，每行填两个位置的读数。</p>
+<div class="cells"><div><small data-en="Left column">左列</small><br>−R＋(i＋½)h</div><div><small data-en="Right column">右列</small><br>d＋(i＋½)h</div></div>
+<p class="hint" data-en="Paste readings only. Both columns run from smaller to larger positions. Keep negative readings. The calculator takes the positive part.">只粘贴读数，两列都按横坐标递增排列。负读数可以原样保留，计算器会取正部。</p>
+</section>
+<section class="panel" id="chart">
+<div class="between"><h2 style="margin:0" data-en="Reference signal and error band">最优信号与误差带</h2><span class="term">g<sub>d</sub>(x)</span></div>
+<svg viewBox="0 0 540 220" id="plot" role="img" aria-label="reference"></svg>
+<div id="plotkey" class="row hint"><span><i class="key"></i><span data-en="Reference signal">最优信号</span></span><span><i class="key bg"></i><span data-en="Admissible deviation">允许的偏差</span></span></div>
+<div id="graphNote" class="tiny" data-en="Only the reference and guaranteed band are drawn. The original signal is unknown. The guarantee extends beyond the plot.">图中只画最优信号及可保证的范围。原信号未知，结论也覆盖图外的位置。</div>
+</section>
+</div></div>
+<section class="note"><b data-en="Assumptions">使用前提</b>
+<p data-en="The underlying signal must be real, continuous and integrable, with integral 1, Fourier transform zero at |t| ≥ 1, and decay O(|x|⁻ᵇ) for some b > 1. The Fourier phase is −2πixt. Errors are absolute.">原信号必须为连续、可积的实函数，总积分为 1，傅里叶变换在 |t|≥1 时为零，在无穷远满足 O(|x|⁻ᵇ)，其中 b＞1。傅里叶相位为 −2πixt。误差均为绝对误差。</p>
+<p data-en="Lean checks the mathematical implication. This offline calculator cannot infer the assumptions from samples. Its interface and plot have separate software tests.">Lean 核验了数学推论。这个离线工具无法从有限读数判断上述前提是否成立。页面程序和图形另作软件测试。</p>
+<details id="exact"><summary data-en="Exact comparison and the Lean statement">精确比较与 Lean 命题</summary><pre id="raw"></pre><p class="hint" data-en="The Lean snippet assumes the displayed bound U. The sampling bound follows from sampledUpper with L, or slopeFreeUpper without it.">下列 Lean 代码把显示的上界 U 当作前提。用中点采样时，填写 L 可由 sampledUpper 推出上界，留空 L 则用 slopeFreeUpper。</p><pre id="lean"></pre></details>
+</section>
+</main>
+<script id="math">
+"use strict";
+function gcd(a,b){a=a<0n?-a:a;while(b){[a,b]=[b,a%b]}return a}
+class Q{
+ constructor(n,d=1n){if(d<=0n)throw Error("range");const g=gcd(n,d);this.n=n/g;this.d=d/g}
+ static read(v){v=v.trim();if(!/^[+-]?(?:\d{1,14}(?:\.\d{0,18})?|\.\d{1,18})$/.test(v))throw Error("decimal");
+ const [a,b=""]=v.split(".");return new Q(BigInt(a+b),10n**BigInt(b.length))}
+ add(v){return new Q(this.n*v.d+v.n*this.d,this.d*v.d)}
+ sub(v){return new Q(this.n*v.d-v.n*this.d,this.d*v.d)}
+ mul(v){return new Q(this.n*v.n,this.d*v.d)}
+ div(v){return new Q(this.n*v.d,this.d*v.n)}
+ sq(){return this.mul(this)}
+ le(v){return this.n*v.d<=v.n*this.d}
+ exact(){return this.d===1n?String(this.n):'('+this.n+' / '+this.d+')'}
+ value(){return Number(this.n)/Number(this.d)}
+ dec(up=true,p=14){let m=10n**BigInt(p), k=(this.n*m+(up?this.d-1n:0n))/this.d;
+ let v=(k/m)+'.'+(k%m).toString().padStart(p,'0');return v.replace(/0+$/,'').replace(/\.$/,'')}
+}
+const num=v=>Q.read(String(v)),zero=num(0),one=num(1),two=num(2),half=num('.5'),piLo=num('3.141592'),piHi=num('3.141593');
+function sineFloor(d){
+ const v=half.sub(d),u=d.le(v)?d:v,y=two.mul(piLo).mul(u),z=piHi.mul(half.sub(two.mul(u)));
+ const a=y.sub(y.sq().mul(y).div(num(6))), b=one.sub(z.sq().div(two)),r=a.le(b)?b:a;
+ return r
+}
+function capacity(d,e){
+ const r=sineFloor(d);
+ return e.sq().mul(r.sq()).mul(r).div(num(12).mul(piHi).mul(one.add(r.mul(e))))
+}
+function cellsRequired(d,R,e){
+ if(d.n<=0n||half.le(d)||R.le(d)||e.n<=0n)throw Error('range');
+ const v=piHi.mul(R.sub(d).sq()).mul(e).div(capacity(d,e));
+ return v.n/v.d + 1n // The mesh inequality is strict, even at integer ratios.
+}
+function readingCap(v,d){
+ const [R,A,delta]=['R','A','delta'].map(k=>num(v[k]));
+ const infer=!v.L.trim(), L=infer?zero:num(v.L);
+ if(R.le(d)||[A,L,delta].some(a=>a.n<0n))throw Error('range');
+ const rows=v.csv.trim().split(/\r?\n/);if(!v.csv.trim()||rows.length>50000)throw Error('csv');
+ let sum=zero;
+ for(const row of rows){let cols=row.trim().split(/\s*[,，]\s*|\s+/);if(cols.length!==2)throw Error('csv');
+ for(const col of cols){const a=num(col);if(a.n>0n)sum=sum.add(a)}}
+ const span=R.sub(d),h=span.div(num(rows.length)),mass=h.mul(sum),padding=two.mul(span).mul(delta.add(L.mul(h).div(num(4)))),tail=two.mul(A).div(R);
+ const Q0=mass.add(padding).add(tail);
+ if(!infer)return {mass,padding,tail,U:Q0};
+ const r=sineFloor(d),m=piHi.mul(num(rows.length)).mul(h.sq()),floor=one.sub(two.mul(d));
+ const cost=e=>m.mul(one.div(r).add(e));
+ // B(e)/e is strictly increasing. Once B(e)>me, B(e)-me increases too.
+ const eta=firstPassing(e=>{
+   const b=capacity(d,e);
+   return !b.le(m.mul(e)) && Q0.add(cost(e)).le(floor.add(b))
+ });
+ if(!eta)throw Error('spacing');
+ const slopeCost=cost(eta);
+ return {mass,padding,tail,eta,slopeCost,m,Q0,U:Q0.add(slopeCost)}
+}
+function testCase(v){
+ const d=num(v.d),e=num(v.eps);if(d.n<=0n||half.le(d)||e.n<=0n)throw Error('range');
+ const obs=v.mode==='rows'?readingCap(v,d):{U:num(v.e)};
+ const floor=one.sub(two.mul(d)),D=obs.U.sub(floor),limit=capacity(d,e);
+ if(D.n<0n)throw Error('inconsistent');
+ const pass=D.le(limit);
+ return {...obs,d,e,floor,D,limit,pass}
+}
+// The first passing positive target on a 10^(-12) grid. All decisions are rational.
+function firstPassing(valid){
+ const scale=10n**12n,mx=(10n**14n-1n)*scale;
+ let lo=0n,hi=mx;
+ const ok=i=>valid(new Q(i,scale));
+ if(!ok(hi))return null;
+ while(hi-lo>1n){let m=(lo+hi)/2n;if(ok(m))hi=m;else lo=m}
+ return new Q(hi,scale)
+}
+function choose(r){return firstPassing(e=>r.D.le(capacity(r.d,e)))}
+function leanSnippet(r){
+ if(!r.pass)return '';
+ return 'import RationalCap\nopen Real\nopen scoped FourierTransform\nopen ConjectureLab.Brocard.Spill\n\nexample {f : ℝ → ℂ} (F : UnitBand f)\n    (cap : outerMass '+r.d.exact()+' f ≤ '+r.U.exact()+') :\n    ∀ x, ‖f x - window '+r.d.exact()+' x / ↑(sin (2*π*'+r.d.exact()+'))‖ ≤ 2*'+r.e.exact()+' := by\n  apply (rationalCertificate F (by norm_num : (0:ℝ) < '+r.d.exact()+')\n    (by norm_num) (by norm_num : (0:ℝ) < '+r.e.exact()+') (cap.trans (by\n      norm_num [safeBudget,safeSine,min_def,max_def]))).2\n'
+}
+</script>
+<script>
+const $=id=>document.getElementById(id);
+let en=false;const tr=(a,b)=>en?b:a;
+const labels=[...document.querySelectorAll('[data-en]')];for(const el of labels)el.dataset.zh=el.textContent;
+function plot(radius,eps){
+ const d=radius.value(), v=half.sub(radius), u=(radius.le(v)?radius:v).value();
+ const p=Math.PI, sc=x=>Math.abs(x)<1e-9?1:Math.sin(p*x)/(p*x);
+ const ref=x=>(2*p*d/Math.sin(2*p*u))*sc(x-d)*sc(x+d);
+ const px=x=>41+(x+2)*121, peak=ref(0), ys=y=>21+168*(peak+eps-y)/(1.4*peak+2*eps);
+ const xs=Array.from({length:481},(_,i)=>i/120-2),xy=(x,b)=>px(x).toFixed(3)+','+ys(ref(x)+b).toFixed(3);
+ const line=b=>xs.map(x=>xy(x,b)).join(' '),bottom=xs.slice().reverse().map(x=>xy(x,-eps)).join(' ');
+ let s='<rect x="'+px(-d)+'" y="18" width="'+(px(d)-px(-d))+'" height="175" fill="#f4f1e4"/>';
+ for(const x of [-2,-1,0,1,2])s+='<path d="M'+px(x)+' 18V193" stroke="#dfe5e4"/><text x="'+px(x)+'" y="211" text-anchor="middle">'+x+'</text>';
+ for(const y of [0,peak])s+='<path d="M41 '+ys(y)+'H525" stroke="#cbd7d5" stroke-dasharray="4 3"/><text x="36" y="'+(ys(y)+4)+'" text-anchor="end">'+y.toPrecision(3)+'</text>';
+ s+='<polygon points="'+line(eps)+' '+bottom+'" fill="#a9d9d0"/><polyline points="'+line(0)+'" fill="none" stroke="#0c705f" stroke-width="1.6" stroke-linejoin="round"/>';
+ $('plot').innerHTML=s
+}
+function update(){
+ const v={};for(const k of ['d','eps','mode','e','R','A','L','delta','csv'])v[k]=$(k).value;
+ $('known').hidden=v.mode!=='bound';$('sample').hidden=v.mode!=='rows';
+ const blank=()=>{$('chart').hidden=true;$('guide').hidden=v.mode!=='rows';$('auto').hidden=true; $('plot').replaceChildren();$('items').replaceChildren();$('stats').style.display='none';$('lean').textContent='';$('exact').hidden=true;$("graphNote").hidden=true;$("plotkey").style.display="none";$("plot").style.display="none"};
+ blank();
+ $('plan').hidden=true;
+ try{
+  if(v.mode==='rows'&&!v.L.trim()){
+   const count=cellsRequired(num(v.d),num(v.R),num(v.eps));
+   $('perSide').textContent=tr('至少 ','At least ')+count.toLocaleString('en-US');
+   $('overLimit').textContent=count>50000n?tr('超过本页面 5 万行的上限。可提供已知斜率，或另行处理更多读数。','Exceeds the 50,000-row limit. Supply a slope bound or process a larger dataset separately.'):'';
+   $('plan').hidden=false;
+  }
+  if(v.mode==='rows'&&[v.csv,v.A,v.delta].some(x=>!(x||'').trim())){
+   $('out').className='results';$('status').textContent=tr('准备采样数据','Preparing midpoint data');
+   $('message').textContent=tr('填写尾部系数、读数误差和两列数据后，才能判断误差。','Enter the tail coefficient, reading error and two columns of data to test the bound.');return
+  }
+  const r=testCase(v);$('out').className='results'+(r.pass?'':' unsure');
+  $('status').textContent=r.pass?tr('满足充分条件','Sufficient condition met'):tr('当前上界不足以保证目标','Target not certified');
+  const add=(k,u)=>{const div=document.createElement('div'),b=document.createElement('b');b.textContent=u;div.append(k,b);$('items').append(div)};
+  if(r.mass){add(tr('读数正部加权和','Weighted positive readings'),r.mass.dec(true,18));add(tr('读数与分段误差','Reading and quadrature errors'),r.padding.dec(true,18));add(tr('尾部上界','Tail bound'),r.tail.dec(true,18))}
+  if(r.eta){
+    add(tr('辅助误差 η','Auxiliary tolerance η'),r.eta.dec(true,12));add(tr('从带宽得到的分段误差','Spacing cost from bandwidth'),r.slopeCost.dec(true,18))
+  }
+  if(r.mass)add(tr('正部积分上界 U','Upper bound U'),r.U.dec(true,18));
+  add(tr('正部积分下限','Minimum mass'),r.floor.dec(false,18));add(tr('超额上界','Excess at most'),r.D.dec(true,18));add(tr('允许超额','Permitted excess'),r.limit.dec(false,18));
+  $('message').textContent=r.pass?tr('在下列使用前提成立时，误差界对所有频率和所有位置同时成立。','Under the assumptions below both bounds hold everywhere.'):tr('可以收紧积分上界或放宽目标。此结果不能说明信号一定超差。','Tighten the upper bound or relax the target. The actual error may still meet your target.');
+  if(r.pass){
+    $('chart').hidden=false;$('guide').hidden=true;$('stats').style.display='grid';$('freq').textContent=r.e.dec(true,18);$('time').textContent=two.mul(r.e).dec(true,18);
+    plot(r.d,2*r.e.value());$("graphNote").hidden=false;$("plotkey").style.display="flex";$("plot").style.display="block";
+  }
+  const best=choose(r);
+  if(best && (best.le(r.e)!==r.e.le(best)) && (!r.pass||best.le(r.e))){
+    $('auto').textContent=tr('换用可保证的频谱误差 ','Use certified spectral target ')+best.dec(true,12);
+    $('auto').hidden=false;$('auto').onclick=()=>{$('eps').value=best.dec(true,12);update()}
+  }
+  $('exact').hidden=false;$('raw').textContent='U = '+r.U.exact()+'\nD ≤ '+r.D.exact()+'\nB = '+r.limit.exact()+'\n'+tr('上界向上取整，允许超额向下取整，比较使用原分数。','Bounds round up and allowance rounds down. Fractions decide the test.');
+  if(r.eta)$('raw').textContent+='\nQ = '+r.Q0.exact()+'\nm = '+r.m.exact()+'\nη = '+r.eta.exact()+'\nmη = '+r.m.mul(r.eta).exact()+' < '+capacity(r.d,r.eta).exact();
+  $('lean').textContent=leanSnippet(r)||tr('条件未满足，不生成证明。','No proof text when the test fails.');
+ }catch(e){
+  blank();$('out').className='results error';$('status').textContent=tr('请检查输入','Check the inputs');
+  if(e.message==='spacing'){
+    $('out').className='results unsure';$('status').textContent=tr('采样不足以省略斜率上界','The slope-free test was inconclusive');
+    $('message').textContent=tr('在当前计算范围内，未找到满足两项条件的辅助误差。可增加每侧的采样点数，或填写有依据的斜率上界 L。','No auxiliary tolerance met both tests in range. Use more samples on each side or provide a justified slope bound L.');return
+  }
+  const codes={inconsistent:tr('输入的上界低于理论下限。请核对归一化、积分范围和误差估计。','The bound is below the theoretical minimum. Check normalization, domain and measurement errors.'),range:tr('需要 0＜d＜0.5、ε＞0、R＞d，误差和斜率、尾部系数非负。','Require 0 < d < 0.5, ε > 0, R > d and nonnegative error, slope and tail bounds.'),csv:tr('每行恰好两个数字，逗号或空格分隔。','Enter exactly two numbers per row, separated by spaces or a comma.')};
+  $('message').textContent=codes[e.message]||tr('请填写完整的十进制数，最多 14 位整数与 18 位小数。','Use decimal inputs with up to 14 integer and 18 fractional digits.')
+ }
+}
+$('lang').onclick=()=>{en=!en;document.documentElement.lang=en?'en':'zh-CN';$('lang').textContent=en?'中文':'English';for(const el of labels)el.textContent=en?el.dataset.en:el.dataset.zh;update()};
+$('demo').onclick=()=>{$('d').value='0.25';$('eps').value='0.00625';$('e').value='0.500001';$('mode').value='bound';update()};
+document.querySelectorAll('input,select,textarea').forEach(el=>el.addEventListener('input',update));update();
+</script>
+</html>

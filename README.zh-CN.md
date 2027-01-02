@@ -2,6 +2,12 @@
 
 **Yulin Liu**　独立研究者　[English](README.md)　[全部版本](https://github.com/CherryRum/math-results/releases)
 
+## 带限信号离最优解还有多远？
+
+[中文说明](results/uniform-stability/README.zh-CN.md)　｜　[五页英文稿](results/uniform-stability/paper/Uniform.pdf)　｜　[离线计算器](https://github.com/CherryRum/math-results/releases/download/studies-v1.6.0/calculator.html)　｜　[Lean 复验包](https://github.com/CherryRum/math-results/releases/tag/studies-v1.6.0)
+
+已知区间外正部积分的上界，就能估算频谱和整条信号的最大偏差。手里只有两列中点读数时，计算器会计入测量、分段和尾部误差。采样足够密时可以省去斜率上界。误差公式和一个采样格数的精确分界均已通过 Lean。
+
 ## 给定傅里叶系数后，区间外至少留下多少正部积分？
 
 [中文说明](results/exterior-samples/README.zh-CN.md)　｜　[英文稿](results/exterior-samples/paper/Exterior.pdf)　｜　[Lean 复验包](https://github.com/CherryRum/math-results/releases/tag/studies-v1.5.0)

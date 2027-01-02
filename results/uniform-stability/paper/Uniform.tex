@@ -1,0 +1,217 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25mm,top=24mm,bottom=25mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,lmodern,mathtools,xcolor,fancyhdr}
+\usepackage[unicode]{hyperref}
+\definecolor{ink}{HTML}{163854}
+\definecolor{teal}{HTML}{006860}
+\hypersetup{colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,pdftitle={Uniform stability from exterior positive mass},pdfauthor={Yulin Liu}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{ink}Yulin Liu \quad / \quad Uniform stability}
+\fancyhead[R]{\small\sffamily\color{ink}2 January 2027}
+\fancyfoot[L]{\small\sffamily\color{teal}Research draft \quad / \quad For independent review}
+\fancyfoot[R]{\small\sffamily\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt minus 1pt}
+\newcommand{\parthead}[1]{\section*{\sffamily\color{ink}#1}}
+\newcommand{\subhead}[1]{\subsection*{\sffamily\color{ink}#1}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\HH}{\mathcal B}
+\newcommand{\sgn}{\operatorname{sgn}}
+\newcommand{\wh}{\widehat}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\qedx}{\hfill\ensuremath{\square}}
+\newcommand{\sinc}{\operatorname{sinc}}
+\newcommand{\dd}{\,\mathrm d}
+\linespread{1.07}\raggedbottom
+\emergencystretch=1.8em
+\clubpenalty=9000\widowpenalty=9000
+\begin{document}
+{\sffamily\color{teal}\small HARMONIC ANALYSIS \quad / \quad RESEARCH NOTE}\par
+{\sffamily\bfseries\LARGE\color{ink}Uniform stability from exterior positive mass\par}
+\smallskip
+{\sffamily Yulin Liu \quad \textperiodcentered\quad Independent researcher}\par\medskip
+
+\textbf{Abstract.} A signed bandlimited signal with integral one has a prescribed minimum for its exterior positive mass. We give an explicit bound on both the spectral and the pointwise deviation from the minimizer in terms of the excess over this minimum. The proof averages the two surviving Fourier modes on adjacent intervals. Pairing the intervals removes an unknown central sample. A rational test and a sufficient condition based on finitely many noisy readings are verified in Lean. With sufficiently fine spacing the test needs no slope bound.
+
+\parthead{1. A test with observable inputs}
+Let $f$ be real, continuous, integrable and $O(|x|^{-b})$ at infinity for some $b>1$. Assume
+\[
+ \wh f(t)=\int_{\R} f(x)e^{-2\pi ixt}\dd x,\qquad
+ \wh f(0)=1,\qquad \wh f(t)=0\quad(|t|\ge1).
+\]
+For $0<d<1/2$ put $s=\sin(2\pi d)$, $y_+=\max(y,0)$ and
+\[
+ E_d(f)=\int_{|x|>d} f(x)_+\dd x,\qquad D_f=E_d(f)-(1-2d).
+\]
+Our reference signal and its transform are
+\begin{equation}\label{reference}
+ g(x)=\frac{d(\cos(2\pi d)-\cos(2\pi x))}{\pi s(x^2-d^2)},\qquad
+ \wh g(t)=\frac{\sin(2\pi d(1-|t|)_+)}s .
+\end{equation}
+The values at $\pm d$ are one by continuity. The formula follows by integrating the inverse transform over $[-1,1]$. Section 2 recalls why $D_f\ge0$ and $D_g=0$.
+
+\textbf{Theorem 1.} For every $\eps>0$,
+\begin{equation}\label{test}
+ \boxed{\quad D_f\le\frac{\eps^2s^3}{12\pi(1+s\eps)}
+ \quad\Longrightarrow\quad
+ \|\wh f-\wh g\|_\infty\le\eps,\qquad
+ \|f-g\|_\infty\le 2\eps.\quad}
+\end{equation}
+Equivalently, for any known upper bound $D\ge D_f$ one may use
+\begin{equation}\label{direct}
+ \eps=\frac{6\pi D+\sqrt{(6\pi D)^2+12\pi sD}}{s^2}.
+\end{equation}
+This includes $D=0$ by continuity. The constants are explicit sufficient bounds.
+
+\textbf{Example.} Take $d=1/4$. An upper bound $E_d(f)\le0.500001$ gives spectral error at most $1/160$ and pointwise error at most $1/80$. The rational test in Section 4 also works with $\eps=0.006158839079$. Neither estimate requires evenness.
+
+\newpage
+\parthead{2. A budget shared by two sampling lattices}
+Let $S=\bigcup_{n\in\Z}(n+d,n+1-d)$ and $\Omega=\{x:|x|>d\}$. The decay assumption makes all the lattice sums below absolutely convergent, uniformly on bounded intervals. Periodization and uniqueness of Fourier coefficients give
+\[
+ \sum_{n\in\Z} f(x+n)=1,\qquad
+ P_t(x):=\sum_{n\in\Z}e^{-2\pi i t n}f(x+n)
+ =e^{2\pi itx}\wh f(t)+e^{-2\pi i(1-t)x}\wh f(t-1)
+\]
+for $0\le t\le1$. For the second identity periodize $f(x)e^{-2\pi itx}$ and multiply by $e^{2\pi itx}$. The band edges contribute zero.
+
+Integrating the first identity on $(d,1-d)$ gives $\int_S f=1-2d$. Define
+\[
+ w(x)=\mathbf1_{\Omega}(x) f(x)_+-\mathbf1_S(x) f(x),\qquad
+ W(x)=\sum_{n\in\Z} w(x+n).
+\]
+Since $S\subseteq\Omega$, $w$ is nonnegative. Its integral is $D_f$, as is the integral of $W$ over a period. For $g$ the exterior sign is positive precisely on $S$ up to zeros. Thus $D_g=0$. Also $g(a+n)=0$ for $a=\pm d$ and $n\ne0$, so $P_t$ for $g$ equals one at both nodes.
+
+\subhead{A local inequality}
+For $|x|\le1/2$ and $|x|\ne d$ put $\sigma(x)=1$ if $|x|>d$ and $-1$ otherwise. The central copy cancels in $P_t(x)-1$. All copies with $n\ne0$ are exterior, and their membership in $S$ depends only on $x$. For each of them
+\[
+ |f(x+n)|=2w(x+n)+\sigma(x) f(x+n).
+\]
+Consequently
+\begin{equation}\label{row}
+ |P_t(x)-1|\le 2\sum_{n\ne0}|f(x+n)|
+       \le 4W(x)+2\sigma(x)(1-f(x)).
+\end{equation}
+This isolates the central sample without estimating a sum of absolute derivatives.
+
+Let $B=\|\wh f\|_\infty$. Fourier inversion and $\int_{-1}^1|t|\dd t=1$ give
+$|f(x)-f(a)|\le2\pi B|x-a|$. The same bound holds for $P_t$ because the two absolute frequencies add to one. Writing $R_a=|P_t(a)-1|$, we obtain from \eqref{row}
+\[
+ R_a\le 4W(x)+2\sigma(x)(1-f(a))+6\pi B|x-a|.
+\]
+Choose $0<h\le\min(d,1/2-d)$. On the two sides of each $a=\pm d$, the signs $\sigma$ are opposite. Integration from $a-h$ to $a+h$ cancels the entire middle term. The two intervals have disjoint interiors, so
+\begin{equation}\label{traces}
+ 2h(R_d+R_{-d})\le4D_f+12\pi B h^2 .
+\end{equation}
+
+\newpage
+\parthead{3. Recovering a uniform bound}
+Set $V=\wh f-\wh g$ and $Y=\|V\|_\infty$. The complex discrepancies at the two nodes are the entries of
+\[
+ \begin{pmatrix}
+ e^{2\pi itd}&e^{-2\pi i(1-t)d}\\
+ e^{-2\pi itd}&e^{2\pi i(1-t)d}
+ \end{pmatrix}
+ \binom{V(t)}{V(t-1)} .
+\]
+The determinant is $2i\sin(2\pi d)$ and every entry has modulus one. Thus
+\[
+ 2s\max\{|V(t)|,|V(t-1)|\}\le R_d+R_{-d}.
+\]
+Both halves of the band are covered by $0\le t\le1$. Combining this with \eqref{traces} and $B\le Y+1/s$ yields
+\begin{equation}\label{free}
+ h(s-3\pi h)Y\le D_f+3\pi h^2/s.
+\end{equation}
+This is useful with any admissible $h$ for which the left coefficient is positive.
+
+To prove \eqref{test}, take
+\[
+ h=\frac{\eps s^2}{6\pi(1+s\eps)}.
+\]
+It satisfies $6\pi h<s\le2\pi\min(d,1/2-d)$, by applying $\sin u\le u$ on either side of $\pi/2$. Direct substitution gives
+\[
+ h(s-3\pi h)\eps-3\pi h^2/s=\frac{\eps^2s^3}{12\pi(1+s\eps)}.
+\]
+Equation \eqref{free} gives $Y\le\eps$. The inversion integral on a band of length two gives the claimed bound on $f-g$. Solving the quadratic for the positive root gives \eqref{direct} when $D>0$. At $D=0$ apply \eqref{test} with every positive tolerance. \qedx
+
+\subhead{What the integral measures}
+In an ideal two-sided filtering model consider a real input $u$ supported outside $[-d,d]$ with $0\le u\le1$. The maximum possible upward shift of the output at the origin equals
+\[
+ \sup_u (f*u)(0)=E_d(f).
+\]
+Indeed one can choose $u(y)$ equal to one precisely where $|y|>d$ and $f(-y)>0$. Theorem 1 therefore controls the response of any filter whose worst upward shift is close to the smallest possible one. Bipolar inputs and a causal implementation impose different conditions.
+
+\textbf{Related work.} Malykhin and Ryutin \cite{MR} and Zhu \cite[Section 8]{Zhu} study concentration of the absolute integral. The half-mass profile has a common special case with \eqref{reference} after scaling. Our assumptions fix signed mass and charge only the exterior positive part. The argument above uses two finite Fourier modes to give constants for each $0<d<1/2$.
+
+\newpage
+\parthead{4. A rational test and finite measurements}
+For rational $d$ and $\eps$ the following sufficient test avoids rounding a trigonometric function. Put $u=\min(d,1/2-d)$ and
+\[
+ y=2(3.141592)u,\qquad z=3.141593(1/2-2u),\qquad
+ r=\max\{y-y^3/6,1-z^2/2\}.
+\]
+Then $0<r\le s$. Indeed $y\le2\pi u\le\pi/2$ and $z\ge\pi/2-2\pi u\ge0$. Apply the elementary lower bounds for sine at $y$ and cosine at $\pi/2-2\pi u$. Since $r^3/(1+r\eps)$ increases for $r>0$, it suffices to show
+\begin{equation}\label{rational}
+ E_d(f)\le 1-2d+\frac{\eps^2 r^3}{12(3.141593)(1+r\eps)}.
+\end{equation}
+
+\subhead{A sufficient upper bound from readings}
+Let $R>d$ and partition $[-R,-d]$ and $[d,R]$ into $n\ge1$ equal cells each, of width $h=(R-d)/n$. Let $y_i^-,y_i^+$ be the midpoint readings in increasing order on the two intervals, with absolute errors bounded by $\delta$. Assume $f$ is $L$-Lipschitz and $f(x)\le A/x^2$ for $|x|>R$, with $A\ge0$. Then
+\begin{equation}\label{reads}
+ E_d(f)\le h\sum_{i=0}^{n-1}\{(y_i^-)_++(y_i^+)_+\}
+         +2nh(\delta+Lh/4)+2A/R.
+\end{equation}
+On each cell of midpoint $m$, the integrand is bounded above by $y_++\delta+L|x-m|$. The integral of the last distance is $h^2/4$. Summing and integrating $A/x^2$ over the tails proves \eqref{reads}. Substitution into \eqref{rational} completes the test. A failure is inconclusive. A bound below $1-2d$ contradicts the assumptions. A large tail allowance or coarse spacing can dominate the estimate even if the signal itself is nearly optimal.
+
+\subhead{How fine is fine enough?}
+Suppose that $L$ is unknown. Define
+\[
+ Q=h\sum_i\{(y_i^-)_++(y_i^+)_+\}+2nh\delta+2A/R,\quad
+ m=3.141593\,nh^2,\quad b(v)=\frac{v^2 r^3}{12(3.141593)(1+rv)} .
+\]
+The next page gives sufficient conditions on the readings and the mesh alone, with the same assumptions on the band, integral, tail and noise. In particular, the mesh condition $m\eta<b(\eta)$ at a chosen tolerance $\eta>0$ requires
+\[
+ n>3.141593\,(R-d)^2\eta/b(\eta).
+\]
+At $d=1/4$, $R=5/4$ and $\eta=1/160$ this condition is exactly $n\ge19069$ per side (\texttt{quarterSpacing}). The mass check is separate. Increasing $n$ reduces the spacing cost but leaves the allowances for measurement noise and the unobserved tails unchanged.
+
+\newpage
+\parthead{5. Removing the slope assumption}
+\textbf{Theorem 2.} Under the sampling hypotheses of Section 4, omit the Lipschitz assumption. Suppose that for some $\eta>0$,
+\begin{equation}\label{unknown}
+ m\eta<b(\eta),\qquad U:=Q+m(1/r+\eta)\le 1-2d+b(\eta).
+\end{equation}
+Then $E_d(f)\le U$. In particular Theorem 1 applies at $\eps=\eta$, and $U$ can also be used to test other tolerances.
+
+\textbf{Proof.} Write $B=\|\wh f\|_\infty$. Band limitation gives a Lipschitz bound $2\pi B$ by Section 2. Substituting in \eqref{reads} gives $E_d(f)\le Q+m B$. We must still bound $B$ without using the desired conclusion.
+
+Write $b_s(v)=v^2s^3/(12\pi(1+sv))$ for the exact allowance. Put
+\[
+ a=\frac{\eta s^2}{6\pi(1+s\eta)},\quad B_0=1/s+\eta,\qquad
+ b_s(\eta)=as\eta/2=3\pi B_0 a^2.
+\]
+The same choice as in Section 3 gives $6\pi a<s$. Before substituting $B\le Y+1/s$ in \eqref{free}, the argument there gives $asY\le D_f+3\pi B a^2$. Since $B-1/s\le Y$, we obtain
+\[
+ as(B-1/s)\le Q-(1-2d)+mB+3\pi B a^2.
+\]
+By \eqref{unknown} and $r\le s$, we have $Q-(1-2d)+mB_0\le b_s(\eta)$. Hence
+\[
+ (as-3\pi a^2-m)(B-B_0)\le 2 b_s(\eta)-as\eta=0.
+\]
+Both $3\pi a^2$ and $m$ are strictly smaller than $as/2$. Thus $B\le B_0$, proving $E_d(f)\le Q+mB_0\le U$. \qedx
+
+The calculator searches for $\eta$ by bisection. Indeed $b(\eta)/\eta$ increases for $\eta>0$. Once the first test passes, $b(\eta)-m\eta$ is positive and increasing. A failed search says nothing about the true error.
+
+\subhead{Verification and scope}
+Lean checks \eqref{test} and \eqref{direct} in \texttt{uniformStability} and \texttt{directStability}. The declarations \texttt{rationalCertificate}, \texttt{sampledUpper} and \texttt{slopeFreeUpper} cover \eqref{rational}, \eqref{reads} and Theorem 2. The interface, filter interpretation and the multiple-sample problem of \cite{prior} lie outside this verification. Finite readings alone cannot establish all the hypotheses.
+
+\textbf{Acknowledgment.} OpenAI Codex assisted with the arguments, formalization, literature searches, software and drafting. This is a research draft for independent review.
+
+\begin{thebibliography}{3}\footnotesize
+\bibitem{prior} Y. Liu, \href{https://github.com/CherryRum/math-results/releases/tag/studies-v1.5.0}{Exterior positive mass with prescribed Fourier samples}, research draft (2027).
+\bibitem{MR} Yu. V. Malykhin and K. S. Ryutin, \href{https://www.mathnet.ru/eng/sm8332}{Concentration of the $L^1$-norm of trigonometric polynomials and entire functions}, Sb. Math. 205 (2014), 1620--1649.
+\bibitem{Zhu} Y. Zhu, \href{https://hexagonmath.org/pdf/2701.00495v1}{Point evaluation and concentration in Paley--Wiener spaces}, Hexagon 2701.00495v1 (2027).
+\end{thebibliography}
+\end{document}
