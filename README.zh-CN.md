@@ -2,6 +2,12 @@
 
 **Yulin Liu**　独立研究者　[English](README.md)　[全部版本](https://github.com/CherryRum/math-results/releases)
 
+## 给定傅里叶系数后，区间外至少留下多少正部积分？
+
+[中文说明](results/exterior-samples/README.zh-CN.md)　｜　[英文稿](results/exterior-samples/paper/Exterior.pdf)　｜　[Lean 复验包](https://github.com/CherryRum/math-results/releases/tag/studies-v1.5.0)
+
+临界半径为 $1/2$ 时，原来的半频系数估计可以改写为精确的两段公式。对 $0<\eta\le 1/2$，最小值、取到等号的构造和曲线参数的唯一性均通过 Lean。新稿第 5 节进一步分析零点的位置和重数如何决定稳定性指数，这部分仍待独立审阅。
+
 ## 素因子倒数幂和最常落在哪个区间？
 
 [中文说明](results/concentration/README.zh-CN.md)　｜　[英文研究稿](results/concentration/paper/Concentration.pdf)　｜　[下载 Lean 复验包](https://github.com/CherryRum/math-results/releases/tag/studies-v1.4.0)

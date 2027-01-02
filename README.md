@@ -2,6 +2,12 @@
 
 **Yulin Liu** · Independent researcher · [中文](README.zh-CN.md) · [Releases](https://github.com/CherryRum/math-results/releases)
 
+## Exterior positive mass with prescribed Fourier samples
+
+[Research note](results/exterior-samples) · [Paper](results/exterior-samples/paper/Exterior.pdf) · [Lean archive](https://github.com/CherryRum/math-results/releases/tag/studies-v1.5.0)
+
+At the critical radius, the earlier half-frequency estimate admits an exact two-branch minimum. Lean verifies the value and attainment for $0<\eta\le 1/2$ and uniqueness of the curve parameter in the original class. The draft also relates sharp stability exponents to the positions and multiplicities of zeros. That argument awaits independent review.
+
 ## Concentration of sums of reciprocal prime powers
 
 [Research note](results/concentration) · [Paper](results/concentration/paper/Concentration.pdf) · [Download the Lean archive](https://github.com/CherryRum/math-results/releases/tag/studies-v1.4.0)

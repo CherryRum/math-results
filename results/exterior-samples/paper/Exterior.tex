@@ -1,0 +1,345 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=25mm,top=24mm,bottom=25mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,lmodern,mathtools,xcolor,fancyhdr}
+\usepackage[unicode]{hyperref}
+\definecolor{ink}{HTML}{163854}
+\definecolor{teal}{HTML}{006860}
+\hypersetup{colorlinks=true,linkcolor=teal,citecolor=teal,urlcolor=teal,pdftitle={Exterior positive mass with prescribed Fourier samples},pdfauthor={Yulin Liu}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{ink}Yulin Liu \quad / \quad Exterior positive mass}
+\fancyhead[R]{\small\sffamily\color{ink}2 January 2027}
+\fancyfoot[L]{\small\sffamily\color{teal}Research draft \quad / \quad For independent review}
+\fancyfoot[R]{\small\sffamily\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt minus 1pt}
+\newcommand{\parthead}[1]{\section*{\sffamily\color{ink}#1}}
+\newcommand{\subhead}[1]{\subsection*{\sffamily\color{ink}#1}}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\HH}{\mathcal B}
+\newcommand{\sgn}{\operatorname{sgn}}
+\newcommand{\wh}{\widehat}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\qedx}{\hfill\ensuremath{\square}}
+\newcommand{\sinc}{\operatorname{sinc}}
+\newcommand{\dd}{\,\mathrm d}
+\linespread{1.07}\raggedbottom
+\emergencystretch=1.8em
+\clubpenalty=9000\widowpenalty=9000
+\begin{document}
+{\sffamily\color{teal}\small HARMONIC ANALYSIS \quad / \quad RESEARCH NOTE}\par
+{\sffamily\bfseries\LARGE\color{ink}Exterior positive mass with prescribed\\[3pt]Fourier samples\par}
+\smallskip
+{\sffamily Yulin Liu \quad \textperiodcentered\quad Independent researcher}\par\medskip
+\textbf{Abstract.}
+We minimize the integral of the positive part of a real bandlimited function outside a fixed interval, subject to equally spaced samples of its Fourier transform.
+The answer is a single integral of a trigonometric polynomial. A finite construction realizes the bound, including when the polynomial changes sign in the central interval. We characterize uniqueness by counting zeros with multiplicities. We obtain the sharp local $L^1$ stability exponent from the orders of the interior and boundary zeros. Simple interior zeros give a square root, while a simple boundary zero can force a fourth root. At the critical radius for the mass constraint alone, we compute the least real half-frequency coefficient for every positive exterior budget.
+
+\parthead{1. The interpolation problem}
+Let $\HH$ be the real continuous functions in $L^1(\R)$ with
+\[
+ \wh f(t)=\int_{\R} f(x)e^{-2\pi ixt}\dd x=0\quad (|t|\ge1).
+\]
+Fix an integer $N\ge1$ and complex numbers $c_{-j}=\overline{c_j}$ for $|j|<N$.
+Write $m=N-1$ and prescribe $\wh f(j/N)=c_j$ for all these indices. Put
+\[
+ P(x)=\frac1N\sum_{j=-m}^{m}c_j e^{2\pi ijx/N},\qquad
+ E_d(f)=\int_{|x|>d} f(x)_+\dd x,\qquad y_+=\max(y,0).
+\]
+No positivity condition is imposed on $f$ or on its transform.
+
+\textbf{Theorem 1.} Suppose $0<d<N/2$. With $U=[d,N-d]$ one has
+\begin{equation}\label{minimum}
+ \boxed{\displaystyle\min_{f\in\HH,\ \wh f(j/N)=c_j} E_d(f)
+             =\int_U P(x)_+\dd x.}
+\end{equation}
+For $P\not\equiv0$ the minimizer is unique exactly when $P$ has $2m$ zeros on $U$ counted with multiplicity and $P>0$ on $(-d,d)$. In every other nonzero case a continuous family of distinct minimizers exists. For $P\equiv0$ the unique minimizer is zero.
+
+\textbf{Theorem 2.} For $d\ge N/2$ the infimum is zero. It is attained if $d>N/2$, and at equality precisely when $P(N/2)\le0$. In every attained case there are infinitely many minimizers.
+
+For $N=1$ and $c_0=1$, the value is $(1-2d)_+$. With extra samples the zeros of $P$ determine whether the answer specifies a single function. Sections 5 and 6 treat stability and the cost of imposing a small exterior budget, respectively.
+
+\newpage
+\parthead{2. Periodization and two interpolation kernels}
+Fix a Schwartz function $\psi$ with $\wh\psi=1$ on $[-1,1]$. Then $f=f*\psi$, and for every derivative order $k\ge0$,
+\begin{equation}\label{sample}
+ \sum_{n\in\Z}\ \sup_{x\in[0,N]} |f^{(k)}(x+nN)|\le C_{k,N}\|f\|_1.
+\end{equation}
+Indeed, the corresponding sum with $\psi^{(k)}(x+nN-y)$ is bounded uniformly in $y$, by rapid decay and translation by a multiple of $N$. Integrate against $|f(y)|$. The Fourier coefficients of the periodization therefore give
+\begin{equation}\label{fold}
+ \sum_{n\in\Z}f(x+nN)=P(x).
+\end{equation}
+The same argument permits termwise differentiation. Fourier inversion over $[-1,1]$ also shows that $f$ extends to an entire function.
+
+For $0<d<N/2$ the entire fiber $x+N\Z$ is exterior for $d<x<N-d$. Integrating $\sum_n f(x+nN)_+\ge P(x)_+$ gives the lower bound in \eqref{minimum}. Equality holds exactly under the following two sign conditions, interpreted first off endpoints and zeros.
+\begin{itemize}
+\item Over the interior of $U$ all copies have the sign of $P$ or vanish. In particular, $|f(x+nN)|\le |P(x)|$ there.
+\item For $-d<x<d$ all copies other than the central one are nonpositive.
+\end{itemize}
+Necessity follows by integrating nonnegative errors and then using continuity. If $P\equiv0$, equality forces every copy to vanish on an open interval, hence $f=0$.
+
+\subhead{Kernels}
+Use $\sinc(y)=\sin(\pi y)/(\pi y)$, with the continuous value at zero. For $0<s\le1/2$ put
+\begin{equation}\label{profile}
+ w_s(y)=\frac{s\{\cos(2\pi s)-\cos(2\pi y)\}}{\pi(y^2-s^2)},\qquad
+ \wh w_s(t)=\sin\big(2\pi s(1-|t|)_+\big).
+\end{equation}
+The singularities are removable. Integrating the inverse transform as
+$2\int_0^1\sin(2\pi s(1-t))\cos(2\pi yt)\dd t$ gives the displayed quotient by the product-to-sum identity. For $s=d/N<1/2$ set
+\[
+ B(x)=w_s(x/N)/\sin(2\pi s),\qquad K_\tau(x)=\sinc^2((x-\tau)/N).
+\]
+Both kernels have integral $N$, bandwidth $1/N$ and transform zero at the band edges. For the second kernel this follows by convolving two interval indicators. Their periodizations are identically one. Thus multiplying any real $N$-periodic trigonometric polynomial $Q$ of degree at most $m$ by either kernel gives an element of $\HH$ with periodization $Q$. Its Fourier samples are exactly $N$ times the coefficients of $Q$.
+
+\newpage
+\parthead{3. A finite construction and the transition}
+For exterior points $|x|>d$, the sign of $B(x)$ is the sign of
+$\cos(2\pi d/N)-\cos(2\pi x/N)$. Consequently $QB$ realizes the two sign conditions for $Q$ whenever $Q$ is nonnegative on the central arc. When $Q$ is nonpositive on that arc, $QK_\tau$ works for every real $\tau$. We give a reduction that handles all other data.
+
+\textbf{Root completion.}
+Let $P\ne0$ have $r$ zeros on $U$ counted with multiplicity. Since $z^m P(x)$ is a polynomial of degree at most $2m$ in $z=e^{2\pi ix/N}$, one has $r\le2m$. If $r=2m$, the open central arc has constant strict sign.
+
+If $r<2m$, list the $r$ roots with repetitions and add $2m-r$ copies of $d$. Form
+\[
+ Q(x)=\pm\prod_{j=1}^{2m}\sin\!\left(\frac{\pi(x-a_j)}{N}\right).
+\]
+The even number of factors gives period $N$ and degree at most $m$. Choose the sign so that $Q/P$ is nonnegative on $U$, with removable values at the roots. This works because every interior root has the same multiplicity in both polynomials. Moving one added root from $d$ to $N-d$ reverses the sign of its factor inside $U$ and preserves it on the central arc. After readjusting the overall sign we can therefore insist that $Q<0$ on the central arc.
+
+Let $M=\max_U Q/P>0$ and $P_1=P-Q/M$. Both summands $P_1,Q/M$ have the sign of $P$ wherever nonzero in $U$. All old roots retain at least their previous multiplicities in $P_1$, and at a point of maximum at least one order is gained, even if that point is an old root or an endpoint. The polynomial $P_1$ is nonzero since $Q$ has more roots on $U$ than $P$. Iterating terminates after at most $2m-r$ subtractions.
+
+Each summand now has a kernel realizing its own bound. Adding the products preserves the sign conditions, so the total attains \eqref{minimum}. If $r<2m$ the first summand can use any shift of $K_\tau$. Distinct shifts give distinct products since a nonzero integrable function cannot be periodic. This proves nonuniqueness, also immediate for $r=2m$ with negative central sign.
+
+\subhead{Proof of Theorem 2}
+Let $d$ tend to $N/2$ from below in \eqref{minimum} and use monotonicity. At $d=N/2$, attainment requires all values on $N/2+N\Z$ to be nonpositive by continuity, giving the necessary condition. For sufficiency set $y=x/N$ and take
+\[
+ f(x)=P(x)\sinc^2(y-1/2)+\lambda w_{1/2}(y).
+\]
+The last term has zero prescribed samples. Outside $|x|\le d$ the ratio of the first term to $-w_{1/2}(y)$ is $P(x)(y+1/2)/(\pi(y-1/2))$ off common zeros. It is bounded above for $d>N/2$. At equality the only possible pole from the exterior is bounded above when $P(N/2)\le0$, by differentiability in the zero case. Every sufficiently large $\lambda$ works. \qedx
+
+\newpage
+\parthead{4. Uniqueness with multiple zeros}
+It remains to prove the uniqueness assertion in Theorem 1. Suppose $P$ has $2m$ zeros on $U$ and is positive on $(-d,d)$. Let $f$ be any minimizer. An interior zero $a$ of multiplicity $k$ forces $f$ to vanish to order at least $k$ at every $a+nN$, by the bound $|f(x+nN)|\le|P(x)|$ on $U$.
+
+At either boundary take $a=d$ or $a=-d$, using the latter as the representative of $N-d$. Let $k$ be the order of $P$ there, allowing $k=0$. The one-sided bound from $U$ first kills every order below $k$ on every copy. If $n\ne0$, then
+\begin{equation}\label{jet}
+ f^{(k)}(a+nN)=0.
+\end{equation}
+Indeed, a nonzero leading coefficient would have the sign of the corresponding coefficient of $P$ by comparison on the $U$ side. Crossing to the central arc would make that copy strictly positive, contradicting the second sign condition. By \eqref{sample} and \eqref{fold}, the central derivative $f^{(k)}(a)$ equals $P^{(k)}(a)$.
+
+The difference $v$ of two minimizers thus vanishes on complete lattices with a total multiplicity of $2m+2=2N$ per period. At the two boundaries the extra order comes from \eqref{jet} and the forced central value. For $0<t<1/N$, periodize $v(x)e^{-2\pi itx}$ to obtain
+\[
+ \sum_{n\in\Z}v(x+nN)e^{-2\pi it(x+nN)}
+   =\frac1N\sum_{j=-N}^{N-1}\wh v(t+j/N)e^{2\pi ijx/N}.
+\]
+The left side has the same prescribed vanishing orders by \eqref{sample}. Multiplying the right side by $z^N$ gives a polynomial of degree at most $2N-1$ with $2N$ zeros counted with multiplicity. It vanishes identically. Varying $t$ and invoking continuity gives $\wh v=0$, completing the proof. \qedx
+
+\subhead{An example from concentration on the circle}
+For $N\ge2$, put $a=2\pi d/N$. The maximizing real trigonometric polynomial $T_a$ in Areshidze's interval problem \cite[Theorem 1.1]{Areshidze} has degree $N-1$ when that is the prescribed degree bound. It is positive on $[-a,a]$ and has $2N-2$ simple zeros outside. Take
+\[
+ P(x)=T_a(2\pi x/N),\qquad c_j=\int_0^N P(x)e^{-2\pi ijx/N}\dd x.
+\]
+Then $P(x)B(x)$ uniquely minimizes the exterior positive mass for these samples. The same data satisfy the stability theorem below. This application prescribes the periodization of a function on the line. The circle problem optimizes the fraction of an absolute integral captured by a set of prescribed measure.
+
+\newpage
+\parthead{5. Stability and the position of the zeros}
+Suppose $0<d<N/2$ and the uniqueness conditions of Theorem 1 hold with $P\ne0$. Let $k_a$ be the order of $P$ at $a$, with order zero allowed at the endpoints. Represent the right endpoint $N-d$ by $-d$. Define
+\begin{equation}\label{index}
+ L=\max\left(\{2(k_a+1):a=\pm d\}\cup
+ \{k_a+1:d<a<N-d,\ P(a)=0\}\right).
+\end{equation}
+\textbf{Theorem 3.} Put $g=PB$. For every feasible $f$ with $D=E_d(f)-E_d(g)\le1$,
+\begin{equation}\label{stable}
+ \boxed{\displaystyle \|f-g\|_1\le C_{N,d,P}\,D^{1/L}.}
+\end{equation}
+The exponent is best possible for each fixed choice of the data.
+
+Simple interior zeros and no boundary zeros give exponent $1/2$. A double interior zero with all other zeros simple and interior gives $1/3$. A simple boundary zero and no higher multiplicities give $1/4$. For instance at $N=2$ one may compare the following mass-one data.
+\[
+\begin{array}{c|c|c|c}
+ d&P(x)&\text{zeros on }U&1/L\\ \hline
+ 1/2&1/2+\cos(\pi x)&2/3,\ 4/3&1/2\\
+ 1/2&1/2+\tfrac12\cos(\pi x)&1\ \text{(double)}&1/3\\
+ 3/4&1/2+\cos(\pi x)/\sqrt 2&3/4,\ 5/4&1/4
+\end{array}
+\]
+In the last example the minimum is zero. The fourth root concerns distance to the unique minimizer with the specified samples.
+
+We adapt the sampling and cancellation argument of Zhu \cite[Section 8]{Zhu} for half-mass concentration. Here one must estimate derivatives at repeated nodes. The lower orders come from the whole periodization, while the last order comes from a local sign constraint. At a boundary node these two estimates involve different orders of vanishing.
+
+\subhead{The deficit}
+Set $v=f-g$, $Z=\|v\|_1$, $\Omega=\{x:|x|>d\}$ and
+\[
+ Q(x)=P(x)\{\cos(2\pi d/N)-\cos(2\pi x/N)\},\qquad \sigma=\sgn Q.
+\]
+By \eqref{profile}, $g(x)=cQ(x)/(x^2-d^2)$ for a positive constant $c$. The set $\{\sigma=1\}$ is exterior and periodic, and $\sigma$ agrees with the sign of $g$ on $\Omega$ off the zeros. Since $v$ has zero periodization,
+\begin{equation}\label{loss}
+ D=\int_\Omega(-\sigma f)_+\dd x,\qquad Z=2\int_\R(-\sigma v)_+\dd x.
+\end{equation}
+For the first identity subtract the integral of $f$ on $\{\sigma=1\}$ from $E_d(f)$. For the second integrate $\sigma v$ over the line.
+
+\newpage
+\subhead{Lower Taylor coefficients}
+It suffices first to treat $0<D$ sufficiently small. Put $t=D^{1/L}$ and $R=t^{-1}$. Let $\Lambda$ be the zero set of $Q$. In a given class $a+N\Z$ write $k=k_a$ and $r=\operatorname{ord}_a Q$. Thus $r=k$ in the interior and $r=k+1$ at a boundary. Write $v_j(\lambda)=v^{(j)}(\lambda)/j!$.
+
+When $k>0$, choose a side of $a$ in $U$ modulo $N$ and a segment $J$ on that side of length $u=D^{1/(k+1)}$ starting at $a$. For small $D$ it encounters no other root. Over $J$ the sum of absolute values of the copies of $f$ is $|P|$ plus twice the sum of their wrong-sign parts. The analogous sum for $g$ is $|P|$. Hence
+\[
+ \int_J\sum_n |v(x+nN)|\dd x\ll u^{k+1}+D.
+\]
+On each copy replace $v$ by the Taylor polynomial of degree $k-1$ at $\lambda=a+nN$. The integral of the absolute remainder is $O(u^{k+1}\sup_{J+nN}|v^{(k)}|)$. Rescaling to a unit interval, every coefficient of a polynomial of bounded degree is bounded by a constant times its integral norm. Summing and applying \eqref{sample} yields
+\begin{equation}\label{lower}
+ \sum_{\lambda\in a+N\Z}|v_j(\lambda)|\ll (1+Z)u^{k-j}
+       \ll (1+Z)t^{r-j}\qquad(0\le j<k).
+\end{equation}
+Indeed $u\le t$ in the interior and $u\le t^2$ at the boundary, where $2(k-j)\ge k+1-j$. In particular this controls every order below $r-1$. Constants in this section may depend on the fixed data.
+
+\subhead{The last coefficient}
+Let $W_\lambda=\log(3+\min(R,|\lambda|))$. We claim
+\begin{equation}\label{weighted}
+ \sum_{\lambda\in a+N\Z} W_\lambda |v_{r-1}(\lambda)|
+ \ll t\{1+Z\log^2(3+R)\}.
+\end{equation}
+Choose $\rho>0$ so the neighborhoods $I_\lambda=(\lambda-\rho,\lambda+\rho)$ are disjoint and, except at $\pm d$, exterior. For now exclude these two central nodes. Write
+\[
+ e_\lambda=\int_{I_\lambda}(-\sigma f)_+\dd x,\qquad
+ H_\lambda=(1+\lambda^2)^{-1}+\sup_{I_\lambda}|v^{(r)}|.
+\]
+Then $\sum e_\lambda\le D$. On each such neighborhood $g$ vanishes to order $r$ at $\lambda$ and $|g^{(r)}|\ll(1+\lambda^2)^{-1}$ by the explicit formula for $g$. Take $h=tW_\lambda<\rho$, which holds uniformly once $t$ is small.
+
+\newpage
+One of the two sides of $\lambda$ has sign $\sigma$ opposite to the sign of $v_{r-1}(\lambda)(x-\lambda)^{r-1}$ if the coefficient is nonzero, since $Q$ has order $r$. Integrate on that side where $h/2\le |x-\lambda|\le h$. Taylor's formula for $f=g+v$, with all lower terms charged in absolute value, gives
+\[
+ |v_{r-1}(\lambda)|\ll
+ e_\lambda h^{-r}+\sum_{0\le j<r-1}|v_j(\lambda)|h^{j-r+1}+h H_\lambda .
+\]
+Multiply by $W_\lambda$ and sum. The first term costs at most a constant times $Dt^{-r}\le t$, since $L\ge r+1$. For each lower term $W_\lambda^{j-r+2}\le1$ and \eqref{lower} gives $O(t(1+Z))$. Finally
+\[
+ \sum W_\lambda^2 H_\lambda\ll 1+Z\log^2(3+R)
+\]
+by \eqref{sample} and summability of $\log^2(3+|\lambda|)/(1+\lambda^2)$. This proves \eqref{weighted} for the exterior nodes. For either central endpoint the derivative is minus the sum of the other derivatives of the same order in its class by \eqref{fold}. Its weight stays bounded, so \eqref{weighted} follows in full.
+
+\subhead{Interpolation with repeated nodes}
+Let $b_{\lambda,j}$ be the coefficients of the principal part of $v/Q$ at $\lambda$, with $1\le j\le r_\lambda=\operatorname{ord}_\lambda Q$. Within each class these are fixed linear combinations of $v_i(\lambda)$ for $0\le i\le r_\lambda-j$. In particular $\sum_{\lambda\in a+N\Z} b_{\lambda,j}=0$ by the vanishing periodization of $v$ and its derivatives. Equations \eqref{lower} and \eqref{weighted} give
+\[
+ \sum_\lambda W_\lambda |b_{\lambda,1}|+
+ \sum_\lambda\sum_{j=2}^{r_\lambda}|b_{\lambda,j}|
+ \ll t\{1+Z\log^2(3+R)\},
+\]
+where $t^2\log(3+R)\ll t$ handles lower orders contributing to simple poles.
+
+We have the exact partial fraction expansion
+\begin{equation}\label{interp}
+ v(x)=Q(x)\sum_{\lambda\in\Lambda}\sum_{j=1}^{r_\lambda}
+              \frac{b_{\lambda,j}}{(x-\lambda)^j}.
+\end{equation}
+Indeed, $Q$ has degree $N$ and all $2N$ zeros per period are real, by the polynomial count. Off disjoint disks of fixed small radius about the zeros,
+$|Q(x+iy)|\gg e^{2\pi|y|}$ by periodicity and the outermost coefficients. Inversion gives $|v(x+iy)|\ll Z e^{2\pi|y|}/(1+|y|)$. Subtract the series of principal parts from $v/Q$. Absolute summability gives local normal convergence away from the poles and boundedness off the disks. The difference is entire and bounded also inside the disks by the maximum principle. It tends to zero as $|y|\to\infty$, so Liouville's theorem proves \eqref{interp}.
+
+\newpage
+\subhead{Cancellation and the tail}
+For $j\ge2$ the kernels $Q(x)/(x-\lambda)^j$ in \eqref{interp} have uniformly bounded integral norms, by removability and the finite number of classes. For $j=1$ fix $\lambda_0\in\Lambda$ and use $\sum_\lambda b_{\lambda,1}=0$ to subtract the reference kernel. Then
+\[
+ \int_{-R}^R\left|Q(x)\left(\frac1{x-\lambda}-\frac1{x-\lambda_0}\right)\right|\dd x
+ \ll W_\lambda.
+\]
+Each kernel is bounded by $C/(1+|x-\lambda|)$ with its own node, giving $O(\log(3+R))$. On $|x|\le2(1+|\lambda|+|\lambda_0|)$ this gives $O(\log(3+|\lambda|))$. Further out the difference is $O((1+|\lambda|)/x^2)$ and costs $O(1)$.
+
+It follows that $\int_{-R}^R |v|\ll t(1+Z\log^2(3+R))$. For $|x|>R>d$ the second integrand in \eqref{loss} is bounded by $(-\sigma f)_++|g|$. Hence
+\[
+ Z\ll t(1+Z\log^2(3+R))+D+R^{-1}.
+\]
+Since $t\log^2(3+t^{-1})\to0$, absorption proves \eqref{stable} for small positive $D$. Uniqueness handles zero. To cover $D\le1$ apply this result to $g+\delta(f-g)$ for a fixed sufficiently small $\delta>0$. Convexity bounds its deficit by $\delta D$.
+
+\subhead{Why the exponent is sharp}
+Write $p_{b,j}(x)=(x-b)^{-j}$. If $b$ and $b'$ are distinct nodes of the same class and $j\le r_b$, the perturbation
+\[
+ Q(x)(p_{b,j}(x)-p_{b',j}(x))
+\]
+is real and integrable with removable poles, and its periodization vanishes by telescoping. It has bandwidth at most one. Indeed, expand $Q$ in exponentials and subtract from each its Taylor polynomial of order $j-1$ about the node. Those polynomials sum to zero. Taylor's integral remainder divided by $(x-b)^j$ is a superposition of exponentials with frequencies between zero and the original frequency. This gives the asserted support and hence all the required zero samples.
+
+If an interior root of order $k$ gives $L=k+1$, take two distinct copies $b,b'$ and add $tQ(p_{b,1}-p_{b',1})$ to $g$ for $t>0$ small. The perturbation relative to $g$ is uniformly $O(t)$ outside fixed neighborhoods of those nodes, including at infinity. Near each node a sign error is possible only within $O(t)$ and costs $O(t^2 t^{k-1})$ in the integral. The distance is a positive constant times $t$. The same argument works for $L=2$ using two noncentral copies of a simple zero of $Q$ at a boundary.
+
+\newpage
+Finally let $a=\pm d$ have order $k\ge1$ for $P$, with $L=2(k+1)$, and take $b=a+N$. Both nodes have order $k+1$ for $Q$. For a large fixed $A>0$ set
+\[
+ f_t=g+Q\{t(p_{b,1}-p_{a,1})+At^2(p_{b,2}-p_{a,2})\}.
+\]
+On a fixed small neighborhood of $b$, the ratio $g/Q=c/(x^2-d^2)$ has a positive lower bound. Since
+\[
+ \frac{t}{x-b}+\frac{At^2}{(x-b)^2}\ge-\frac1{4A},
+\]
+choosing $A$ large and then $t$ small prevents any sign loss there. Away from both neighborhoods the perturbation divided by $g$ is uniformly $O(t)$, using cancellation at infinity. On the exterior side of $a$, write $s=|x-a|$. Here $g/Q\gg1/s$ and the first-order perturbation divided by $Q$ is $O(t/s)$. Only $s\ll t^2$ can contribute a wrong sign. Since $|Q|\ll s^{k+1}$ the total loss is at most
+\[
+ C t^2\int_0^{Ct^2}s^{k-1}\dd s\ll t^{2k+2}.
+\]
+The nonzero first-order term gives $\|f_t-g\|_1\asymp t$. This proves sharpness in the last case. \qedx
+
+\parthead{6. The exact cost of the half-frequency}
+Normalize $\wh f(0)=1$, set $A=\Re\wh f(1/2)$ and consider
+\[
+ C(\eta)=\inf\{\Re\wh f(1/2):f\in\HH,\ \wh f(0)=1,\ E_{1/2}(f)\le\eta\}.
+\]
+\textbf{Theorem 4.} Put $\eta_*=1/2-1/\pi$. For every $\eta>0$ the infimum is a minimum and
+\begin{equation}\label{cost}
+ C(\eta)=\begin{cases}
+  1/(2\sin(\pi h)),&0<\eta\le\eta_*,\\[2pt]
+  \pi(1/2-\eta)/2,&\eta\ge\eta_*,
+ \end{cases}
+ \qquad \eta=h-\frac{\tan(\pi h/2)}{\pi}\quad\text{on the first branch}.
+\end{equation}
+Here $0<h\le1/2$ is unique. The optimizing function is unique for $0<\eta\le\eta_*$ and nonunique for $\eta>\eta_*$.
+
+For $N=2$ the polynomial is $P(x)=1/2+A\cos(\pi x)+b\sin(\pi x)$ for a real $b$. Reflection averaging and convexity of the positive part give
+\[
+ E_{1/2}(f)\ge 2\int_{1/2}^1(1/2+A\cos(\pi x))_+\dd x=:J(A).
+\]
+The bound is achieved for every $A$ by taking $b=0$ and invoking Theorem 1.
+
+\newpage
+The function $J$ is strictly decreasing since the cosine is negative in the open interval of integration and the positive region next to $1/2$ has positive length for each finite $A$. For $A\le1/2$ it equals $1/2-2A/\pi$. For $A\ge1/2$ write $2A\sin(\pi h)=1$. Then
+\[
+ J(A)=h-\frac{2A(1-\cos(\pi h))}{\pi}
+      =h-\frac{\sin(\pi h)}{\pi(1+\cos(\pi h))}.
+\]
+As $h$ increases from zero to $1/2$ this ranges strictly increasingly from zero to $\eta_*$. Inverting gives \eqref{cost}. For $A\ge0$ an explicit mass-one witness is
+\begin{equation}\label{wave}
+ g_A(x)=\tfrac12 w_{1/4}(x/2)+A w_{1/2}(x)
+ =\frac{-\cos(\pi x)\{1/2+A\cos(\pi x)\}}{\pi(x^2-1/4)}.
+\end{equation}
+For $A>1/2$ the even polynomial has two simple interior zeros. A nonzero $b$ makes the two reflected polynomials have opposite signs near a zero, forcing strict convexity loss. For $A=1/2$ the even part has a double zero at $1$ while the sine term has a simple zero there, with the same consequence. Thus equality in these cases forces $b=0$. Theorem 1 gives uniqueness, including at the double zero. For $A<1/2$ there are no zeros on $U$ for $b=0$ and that choice already gives infinitely many optimizers. \qedx
+
+\textbf{Two consequences.} The contact value $h=1/6$ gives
+\[
+ C\left(\tfrac16-(2-\sqrt3)/\pi\right)=1.
+\]
+Taylor expansion of the first branch gives $\eta=h/2-\pi^2 h^3/24+O(h^5)$, so
+\[
+ C(\eta)=\frac{1}{4\pi\eta}+\frac{\pi\eta}{12}+O(\eta^3).
+\]
+This replaces the bounded remainder of the earlier estimate with an attained formula.
+
+\subhead{Formal scope}
+The accompanying Lean files work with continuous, real-valued integrable functions of decay $O(|x|^{-\beta})$ for some $\beta>1$, with arbitrary positive signed mass. They divide both the cost and the budget by that mass. In this class \texttt{exactSmall}, \texttt{budgetInjective} and \texttt{exactLinear} prove the value and attainment in \eqref{cost} for $0<\eta\le1/2$ and uniqueness of the parameter on the first branch. The witness in \texttt{waveData} has mass two and equals $2g_A$. The theorem \texttt{unitExample} checks the displayed value at $h=1/6$. The general interpolation, uniqueness and stability proofs, the extension beyond $\eta=1/2$, and the Taylor expansion are written arguments. No verification of those extensions is claimed.
+
+\newpage
+\parthead{7. Relation to the literature}
+Logan \cite{Logan} studies eventually negative positive-definite functions. Gorbachev, Ivanov and Tikhonov \cite{GIT} treat generalized sign conditions, and Carneiro, Ismoilov and Ramos \cite{CIR} study sign uncertainty with an integration constraint. The fixed-radius quantity here measures how much of the positive part remains in the exterior. In Fourier optimization for prime gaps, Carneiro, Milinovich and Soundararajan \cite{CMS} also use a positive-part penalty, with a different normalization and feasible class. Norvidas \cite{Norvidas} considers minimum-norm nonnegative interpolation in a Bernstein space.
+
+The half-mass concentration problem of Malykhin and Ryutin \cite{MR} and its stability theory in Zhu \cite{Zhu} concern absolute $L^1$ mass. At $N=1$ and $d=1/4$ our minimizing profile is the familiar half-mass function after scaling. The proof of Theorem 3 adapts the local control of samples, cancellation between interpolation kernels and the final absorption estimate from \cite[Section 8]{Zhu}. Equation \eqref{loss} converts the signed exterior constraint to a form where that argument applies. For several classes the interpolation polynomial $Q$ and the specified periodization supply the required cancellations. The confluent expansion and the two scales at an endpoint account for the different exponents in \eqref{index}. Areshidze's trigonometric extremizers supply concrete data for this result as explained in Section 4.
+
+The mathematical question here is whether all prescribed Fourier samples can be preserved while attaining the integrated periodization bound, and which data force the resulting function. The construction in Section 3 and the boundary multiplicities in Section 4 address those questions directly.
+
+\smallskip
+\textbf{Draft status.} OpenAI Codex assisted with mathematical arguments, literature searches, Lean code and the writing of all sections. This draft is intended for independent mathematical review. No claim of historical priority is made.
+
+\begin{thebibliography}{9}\small
+\bibitem{Areshidze} N. Areshidze, \href{https://arxiv.org/abs/2612.43261}{Sharp $L^1$ concentration inequalities for trigonometric polynomials}, arXiv:2612.43261 (2026).
+\bibitem{CIR} E. Carneiro, T. Ismoilov and A. P. Ramos, \href{https://arxiv.org/abs/2408.01186}{Sign uncertainty and de Branges spaces}, arXiv:2408.01186 (2024).
+\bibitem{CMS} E. Carneiro, M. B. Milinovich and K. Soundararajan, \href{https://arxiv.org/abs/1708.04122}{Fourier optimization and prime gaps}, Comment. Math. Helv. 94 (2019), 533--568.
+\bibitem{GIT} D. V. Gorbachev, V. I. Ivanov and S. Yu. Tikhonov, \href{https://arxiv.org/abs/1904.11328}{Uncertainty principles for eventually constant sign bandlimited functions}, arXiv:1904.11328 (2019).
+\bibitem{Logan} B. F. Logan, \href{https://doi.org/10.1137/0514023}{Extremal problems for positive-definite bandlimited functions. II. Eventually negative functions}, SIAM J. Math. Anal. 14 (1983), 253--257.
+\bibitem{MR} Yu. V. Malykhin and K. S. Ryutin, \href{https://www.mathnet.ru/eng/sm8332}{Concentration of the $L^1$-norm of trigonometric polynomials and entire functions}, Sb. Math. 205 (2014), 1620--1649.
+\bibitem{Norvidas} S. Norvidas, \href{https://doi.org/10.1007/s10986-005-0033-4}{Extremal interpolation in a Bernstein space}, Lith. Math. J. 45 (2005), 315--323.
+\bibitem{Zhu} Y. Zhu, \href{https://hexagonmath.org/pdf/2701.00495v1}{Point evaluation and concentration in Paley--Wiener spaces}, Hexagon 2701.00495v1 (2027), Theorem 1.4 and Section 8.
+\end{thebibliography}
+\end{document}
